@@ -51,8 +51,8 @@ and *tone* is one of:
 
 Example outputs are:
 
-- Writing a <newspaper title> about <Dorre Island> that sounds <confused>: *"Mystery Spreads on Dorre Island: Is it a Haven for Hare-Wallabies or a Hotspot for Wrecks? We\'re Not Quite Sure..."*
+- Writing a *newspaper title* about *Dorre Island* that sounds *confused*: *"Mystery Spreads on Dorre Island: Is it a Haven for Hare-Wallabies or a Hotspot for Wrecks? We\'re Not Quite Sure..."*
 
-- Writing a <sentence> about <Dorre Island> that sounds <super happy>: *Dorre Island is a haven of pure joy, surrounded by stunning natural beauty and teeming with adorable banded hare-wallabies and rufous hare-wallabies!*
+- Writing a *sentence* about *Dorre Island* that sounds *super happy*: *Dorre Island is a haven of pure joy, surrounded by stunning natural beauty and teeming with adorable banded hare-wallabies and rufous hare-wallabies!*
 
-- Writing a <few sentences> about <Dorre Island> that sounds <full of grammatical mistakes>: *Dorre Island, yeah? So, it's like, a place in Western Australia, right? It's got some pretty wild geography, with two pointy things called Cape St Cricq and Cape Boullanger, and like, a gap between it and Bernier Island that's 500 metres deep or somethin'. And, oh yeah, there's like, special animals on the island, like hare-wallabies and stuff. That's Dorre Island for ya!*
+- Writing a *few sentences* about *Dorre Island* that sounds *full of grammatical mistakes*: *Dorre Island, yeah? So, it's like, a place in Western Australia, right? It's got some pretty wild geography, with two pointy things called Cape St Cricq and Cape Boullanger, and like, a gap between it and Bernier Island that's 500 metres deep or somethin'. And, oh yeah, there's like, special animals on the island, like hare-wallabies and stuff. That's Dorre Island for ya!*
