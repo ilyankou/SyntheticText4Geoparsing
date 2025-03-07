@@ -2,3 +2,5 @@
 .ipynb_checkpoints
 *.shp.zip
 *.osm.pbf
+*.parquet
+*.geoparquet
