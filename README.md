@@ -2,10 +2,12 @@
 
 This repository will contain all the code (Python & Jupyter notebooks) needed for the project.
 
+Open and check `sample.gpkg` in QGIS/ArcGIS for most recent progress.
+
 ## BuildGazetteer.ipynb notebook
 
-This notebook takes an OSM PBF file as input, extracts places, and samples them using a Kontur population grid.
-It then extracts Wikipedia excerpts for each place, and rephrases them using Llama3.
+This notebook takes an OSM PBF file as input, extracts places, and samples them using a Kontur population grid. It then extracts Wikipedia excerpts for each place, and rephrases them using Llama3.
+We then use the same model to extract place names from generated texts, and use Nominatim to geocode.
 
 We define a *place* in OSM as something that:
 
