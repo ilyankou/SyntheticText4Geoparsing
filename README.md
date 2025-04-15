@@ -2,12 +2,13 @@
 
 This repository will contain all the code (Python & Jupyter notebooks) needed for the project.
 
-Open and check `sample.gpkg` in QGIS/ArcGIS for most recent progress.
+## BuildDataset.ipynb notebook
 
-## BuildGazetteer.ipynb notebook
+This notebook takes an OSM PBF file as input, extracts places, and samples them using a Kontur population grid.
 
-This notebook takes an OSM PBF file as input, extracts places, and samples them using a Kontur population grid. It then extracts Wikipedia excerpts for each place, and rephrases them using Llama3.
-We then use the same model to extract place names from generated texts, and use Nominatim to geocode.
+For each place, we locate 5 nearest/surrounding places as determined by *centroids* to avoid big polygons - eg Australia or state boundaries - being 'neighbours' as that will happen too often. We want these surrounding places for (1) better factual grounding, and (2) to increase the number of known places mentioned in a single generated piece of text.
+
+We then extracts Wikipedia excerpts for each place, and rephrase them using Llama3.
 
 We define a *place* in OSM as something that:
 
@@ -27,16 +28,25 @@ The idea behind sampling is:
 We use a locally-hosted Llama3 model (via Ollama) to rephrase Wikipedia texts (pulled using an official Wikipedia API; no sign-up required) into a more diverse corpus. The current deafult prompt is:
 
 ```
-Write a short {form} about a place using the information below.
-Make sure to mention the place name, but feel free to omit any other details.
-Make it sound {tone}.
+# Task
+Write a short {form} about the Place using the context provided.
+Make sure to mention the Place's name once.
 
-Place: {place}
+# Rules
+- Limit your output to 1 paragraph at most.
+- You must mention the Place name once.
+- You may also mention surrounding place names and information for context.
+- If you mention surrounding places, make sure to use the exact same spelling.
+- Make your output sound {tone}.
 
-Information about the place:
-{wiki_text}
+# The Place
+Name: {place_row['name']}
+Context about the place: {place_row.wiki_text}
 
-Your {form}:
+# Surrounding places
+{neighbours_context}
+
+# Your {form}:
 ```
 
 where *form* is one of:
@@ -51,10 +61,51 @@ and *tone* is one of:
 'full of grammatical mistakes', 'short and sweet', 'confused'
 ```
 
-Example outputs are:
+## Example outputs
 
-- Writing a *newspaper title* about *Dorre Island* that sounds *confused*: *"Mystery Spreads on Dorre Island: Is it a Haven for Hare-Wallabies or a Hotspot for Wrecks? We\'re Not Quite Sure..."*
+- osm id 23355003 :  West Mackay
+- review : touristy
+- neighbours: ['Mackay Gas Turbine', 'Mackay', 'Mackay', 'South Mackay', 'Racecourse']
+- appear in text: [True, True, True, True, True]
 
-- Writing a *sentence* about *Dorre Island* that sounds *super happy*: *Dorre Island is a haven of pure joy, surrounded by stunning natural beauty and teeming with adorable banded hare-wallabies and rufous hare-wallabies!*
+I recently had the pleasure of visiting West Mackay, a charming suburb in the heart of Mackay, Queensland. This hidden gem has so much to offer! With its scenic views and rich history, it's no wonder this place is a must-visit for any traveler. I was impressed by the city's vibrant atmosphere, especially around the bustling streets of Mackay itself. And let's not forget about the iconic Mackay Gas Turbine, a fascinating piece of engineering that played a crucial role in ensuring a reliable power supply to consumers. Overall, my experience in West Mackay and its surrounding areas (including South Mackay, Mackay City, and Racecourse) was truly unforgettable!
 
-- Writing a *few sentences* about *Dorre Island* that sounds *full of grammatical mistakes*: *Dorre Island, yeah? So, it's like, a place in Western Australia, right? It's got some pretty wild geography, with two pointy things called Cape St Cricq and Cape Boullanger, and like, a gap between it and Bernier Island that's 500 metres deep or somethin'. And, oh yeah, there's like, special animals on the island, like hare-wallabies and stuff. That's Dorre Island for ya!*
+-------
+
+- osm id 3781902810 :  Lakeside
+- newspaper title : confused
+- neighbours: ['Nobelius', 'Nobelius Siding', 'Wright', 'Emerald', 'Emerald']
+- appear in text: [True, False, True, True, True]
+
+LAKESIDE MYSTERY: Railway Station's Wig-Wag Woes Have Passengers Scratching Their Heads
+
+In the heart of Melbourne, Australia, Lakeside railway station is causing confusion among commuters. This Puffing Billy Railway stop, situated near Emerald Lake Park, has a peculiar working wig-wag level crossing warning signal - believed to be the only regularly operating one in Victoria! But that's not all - with surrounding places like Nobelius and Wright stations offering limited service and a history of line closures and reopenings, it's no wonder travelers are scratching their heads trying to make sense of this railway riddle.
+
+-------
+
+- osm id 700531116 :  Marree Man
+- question : touristy
+- neighbours: ['Marree', 'Elliot Price Conservation Park', 'Andamooka', 'Farina', 'Kati Thanda-Lake Eyre National Park']
+- appear in text: [True, False, False, False, False]
+
+"What secrets lie beneath the mysterious outback landscape of Finniss Springs, where the enigmatic Marree Man stands tall at 2.7 km (1.7 mi) - one of the largest geoglyphs in the world? Come and discover this ancient artwork for yourself, and unravel the mystery surrounding its creation!"
+
+-------
+
+- osm id 3926652620 :  Kondut
+- newspaper title : like a local
+- neighbours: ['Ballidu', 'Wongan Hills', 'Pithara', 'Manmanning', 'Cadoux']
+- appear in text: [False, False, False, False, False]
+- "Kondut Country: Small Town Big Heart"
+
+In this week's edition of the Wheatbelt Whirlwind, we shine the spotlight on Kondut, a small but mighty town in the heart of Western Australia. With its rich history dating back to 1884, when surveyor C Crossland first charted the area, Kondut has grown into a thriving community with a strong agricultural heritage. Surrounded by wheat and cereal crops, our local farmers work tirelessly to bring in the harvest, with Kondut serving as a key receival site for Cooperative Bulk Handling.
+
+-------
+
+- osm id 113745908 :  Eglinton
+- few sentences : full of grammatical mistakes
+- neighbours: ['Abercrombie', 'Windradyne', 'Scots All Saints College - All Saints Campus', 'West Bathurst', 'Bathurst Gaol']
+- appear in text: [True, True, True, False, False]
+
+
+Eglinton is this northern suburb thingy of Bathurst, right? It's part of the Bathurst Region and all that jazz. So yeah, it's near Abercrombie and Windradyne and stuff, you know? And if I'm not mistaken, there's this fancy school Scots All Saints College - All Saints Campus nearby too, where they teach kids and whatnot.
