@@ -86,220 +86,456 @@ output_tones = [
 
 ## Example outputs
 
-- osm id 10086635093 :  Perth
-- dialogue line : matter-of-fact
-- is_good_paragraph: ✅
+"Hey, just got back from exploring the heart of Perth and loved strolling along Forrest Place, popping into Picabar for a drink, and browsing the shops at Murray Street Mall. The city's energy is infectious! #PerthVibes"
 
-"I'm excited to explore Forrest Place and Picabar after arriving at Perth railway station," said Emma, eager to start her day in the Western Australian capital.
+- osm id 10086635093 :  Perth
+- text message : like a local
+- neighbours:  Forrest Chase, Forrest Place, Picabar, General Post Office, Murray Street Mall
+
+```
+{'checks': '🚫',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 139.78085327148438,
+ 'self_bleu': 0.06554510293342969}
+```
 
 -------
+
+"Just landed at Warraber Island Airport after a scenic flight over the Torres Strait Islands. The views of Sue Islet and Coconut Island were stunning!"
 
 - osm id 690545768 :  Warraber Island Airport
-- diary entry : sarcastic
-- is_good_paragraph: ✅
+- text message : casual
+- neighbours:  Warraber Island, Coconut Island, Coconut Island Airport, Yam Island, Yam Island Airport
 
-Ugh, another lovely adventure begins at Warraber Island Airport. I'm stuck on this tiny island with nothing but sand and sea to my name. The plane ride was rough, as usual, and the " amenities" here are basically just a glorified shed with a toilet that smells like... well, you don't want to know. At least the view of the Torres Strait is nice, I suppose. But honestly, who needs such isolation when you have Wi-Fi and Netflix?
+```
+{'checks': '🚫',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 299.0201416015625,
+ 'self_bleu': 0.0287906357945963}
+```
 
 -------
+
+Tucked away in Tasmania's picturesque South-east region, Nugent offers a serene getaway from the hustle and bustle of urban life. This rural locality is approximately 18 kilometres north-east of Sorell, boasting a marine west coast climate with mild summers and early autumn rainfall. With a population of just 101 residents, Nugent exudes a sense of tranquility, making it an ideal spot for those seeking a relaxing retreat from the world.
 
 - osm id 2968468333 :  Nugent
-- Tweet : analytical
-- is_good_paragraph: ✅
+- guidebook excerpt : journalistic
+- neighbours:  Sorell, Boomer Island, Dunalley, Lewisham, Denison Canal
 
-"Exploring the charms of Nugent, Tasmania! Located 18km north-east of Sorell, this rural locality boasts a unique marine west coast climate, with early autumn rainfall and mild temperatures. A true gem in the South-east LGA region #Nugent"
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 33.970237731933594,
+ 'self_bleu': 0.15388710850114168}
+```
 
 -------
+
+**Mystical Mataranka: A Haven of Serenity**
+
+Located 420 km southeast of Darwin, Mataranka is a tranquil town nestled beside the Roper River and renowned for its breathtaking hot springs. This charming location is steeped in history, having been the setting for Jeannie Gunn's autobiographical account of life on a pioneering station in the early 1900s. As you wander through the surrounding landscape, you'll discover a sense of peace that echoes the harmonious coexistence of nature and human endeavor.
 
 - osm id 32620998 :  Mataranka
-- postcard message : enthusiastic
-- is_good_paragraph: ✅
+- FAQ entry : poetic
+- neighbours:  Barunga, Larrimah, Birdum, Tindal, Tindal
 
-"Hey there! I'm having an amazing time in Mataranka, a beautiful town in the Northern Territory of Australia. The stunning Roper River and Mataranka Hot Springs are just a short stroll away, making this place a true oasis in the Outback. With its rich Aboriginal culture and history, Mataranka is truly a unique destination. Can't wait to explore more!"
+```
+{'checks': '🚫',
+ 'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 43.554283142089844,
+ 'self_bleu': 0.10241633461559414}
+```
 
 -------
+
+Get ready for a fun-filled day out with friends! We're thrilled to announce that Tregear's annual Community Day is just around the corner, packed with games, food trucks, and live music. Mark your calendars for [date] and come join the party in this vibrant Sydney suburb!
 
 - osm id 10941085 :  Tregear
-- email snippet : history buff
-- is_good_paragraph: ✅
+- event announcement : humorous
+- neighbours:  Lethbridge Park, North St Marys, Emerton, Whalan, Ropes Crossing
 
-Subject: A Glimpse into Tregear's Rich History
-
-Dear fellow history enthusiasts,
-
-As we venture into the suburbs of Western Sydney, I'd like to take a moment to acknowledge the charm of Tregear. This hidden gem, situated 47 kilometres west of the Sydney central business district, boasts a unique blend of privately owned housing, Department of Housing homes, and a small shopping centre.
-
-With a population of 3,700 as of the 2021 census, Tregear is more than just a quiet residential area - it's a community with its own distinct character. I hope you'll join me in exploring the fascinating history and stories that lie within this suburb.
-
-Best regards,
-[Your Name]
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 42.57021713256836,
+ 'self_bleu': 0.02006354150115793}
+```
 
 -------
+
+"Just got back from the most epic sunset at Hutt Lagoon - watching the colors change on the Indian Ocean while the salt lake sparkled like diamonds... pure magic!"
 
 - osm id 237785811 :  Hutt Lagoon
-- FAQ entry : poetic
-- is_good_paragraph: 🚫
+- dialogue line : like a local
+- neighbours:  Gregory, Hutt River, Horrocks, Bowes River, Northampton
 
-**FAQ: Hutt Lagoon**
-
-Nestled along Western Australia's Mid West coast, Hutt Lagoon is a stunning marine salt lake, its tranquility only disrupted by the occasional school of fish or seagull. This natural wonder is surrounded by the charming towns of Gregory and Horrocks, offering a unique blend of rugged coastline and serene lake life.
+```
+{'checks': '🚫',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 198.7012481689453,
+ 'self_bleu': 0.13477195735247782}
+```
 
 -------
+
+I'm thrilled to share my experience exploring the charming town of Manangatang! As I wandered through its streets, I was struck by the unique blend of old-world charm and rural beauty. With a population of just 274, this north-western Victoria gem exudes a cozy atmosphere that's perfect for those seeking an off-the-beaten-path adventure. Be sure to add Manangatang to your travel bucket list!
 
 - osm id 6221525 :  Manangatang
-- diary entry : first-time visitor
-- is_good_paragraph: ✅
+- travel note : enthusiastic
+- neighbours:  Manangatang, Chinkapook, Piangil, Natya, Kooloonong
 
-As I stepped off the train at Manangatang, I couldn't help but wonder about the curious name of this small town in north-western Victoria. The rustic charm of the old railway station, preserved through heritage funds, set the tone for my visit. With its rolling hills and vast skies, Manangatang feels like a world away from the hustle and bustle of city life.
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 31.426647186279297,
+ 'self_bleu': 0.18006272244179536}
+```
 
 -------
+
+Title: Kalkaringi Airport - A Hidden Gem in the Northern Territory
+
+Hey fellow Redditors,
+
+I just returned from a trip to the Northern Territory and wanted to share my experience with all of you. We spent some time exploring the region around Kalkgurung Airport, also known as Kalkaringi Airport (IATA: KFG, ICAO: YKKG). This airport is located in Daguragu, just west northwest of the Wave Hill police station.
+
+What struck me about this airport was its simplicity and remote location. The airport is not as bustling as some of the major airports in Australia, but it has a certain charm to it. We saw a few small planes taking off and landing, and the staff were friendly and helpful.
+
+If you're ever in the area, I would definitely recommend stopping by Kalkaringi Airport to stretch your legs and take in the beautiful views of the surrounding countryside.
+
+Edit: I hope this post is helpful for anyone planning a trip to the Northern Territory.
 
 - osm id 444577912 :  Kalkaringi Airport
-- memo : humorous
-- is_good_paragraph: ✅
+- Reddit post : minimalist
+- neighbours:  Kalkarindji, Daguragu, Pigeon Hole, Lajamanu, Yarralin
 
-**Memorandum**
-
-Subject: A Brief Sojourn at Kalkaringi Airport
-
-As I stepped off the plane at Kalkaringi Airport, the Northern Territory's rustic charm hit me right between the eyes. Located in Daguragu, this humble airport serves as a lifeline to the surrounding communities of Kalkarindji and Lajamanu. And let me tell you, it's a far cry from the hustle and bustle of city life! In fact, I found myself feeling like a fish out of water amidst the dusty red earth and sweltering heat.
-
-**End**
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 24.616491317749023,
+ 'self_bleu': 0.14280259866147763}
+```
 
 -------
+
+"As I sat by the tranquil waters of Donnelly River, the gentle lapping of the waves against the shore was all that broke the silence. The surrounding forest, with its towering trees and lush greenery, seemed to stretch on forever. It was as if time stood still in this picturesque corner of Western Australia."
 
 - osm id 260193221 :  Donnelly River
-- TikTok description : enthusiastic
-- is_good_paragraph: ✅
+- journal excerpt : minimalist
+- neighbours:  Donnelly River, Yornup, Bridgetown, Palgarup, Bridgetown High School
 
-"Woah, get ready for a real-life adventure at the Donnelly River! Imagine waking up to the sound of birds chirping and spending your days exploring the surrounding forest reserves. With its crystal-clear waters and picturesque scenery, this place is truly a nature lover's paradise. Come and experience it for yourself! #DonnellyRiver #NatureLover"
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 46.65446472167969,
+ 'self_bleu': 0.14832438450257998}
+```
 
 -------
+
+Hamelin Bay, located on the southwest coast of Western Australia between Cape Leeuwin and Cape Naturaliste, is a picturesque destination known for its stunning beaches and scenic views. As you explore this charming bay, take in the breathtaking scenery and enjoy the serene atmosphere.
+
+(If I were to create a tweet, it would be: "Discover the natural beauty of Hamelin Bay on Western Australia's southwest coast! #HamelinBay #WesternAustralia")
 
 - osm id 5425747203 :  Hamelin Bay
-- chat message : enthusiastic
-- is_good_paragraph: ✅
+- memo : casual
+- neighbours:  Hamelin Island, Cape Hamelin, Moondyne Cave, Augusta, Mammoth Cave
 
-"Hey, did you know that Hamelin Bay on the southwest coast of Western Australia is an absolute gem? The stunning beach and surrounding coastline offer breathtaking views and adventure opportunities!
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 37.47777557373047,
+ 'self_bleu': 0.15878899097384735}
+```
 
 -------
+
+"Just spent the day exploring The Hazards in Freycinet National Park and I'm still in awe of the stunning scenery! Hiked to the top of Mayson Mountain, took a dip at Wineglass Bay, and even spotted some dolphins playing in the waves. Can't wait to come back and explore more of this beautiful region #TasmanianAdventures"
 
 - osm id 4290718723 :  The Hazards
-- guidebook excerpt : nostalgic
-- is_good_paragraph: ✅
+- Facebook update : casual
+- neighbours:  Freycinet National Park, Honeymoon Bay, Coles Bay, Picnic Island, Refuge Island
 
-The Hazards rise majestically from the rugged Tasmanian coastline, their granite peaks a testament to the region's raw natural beauty. As you stand at the edge of Wineglass Bay, the sun casting its golden glow over the tranquil waters, you can't help but feel a sense of awe in the face of this natural wonder. The Hazards' unique landscape has captivated visitors for generations, and it's easy to see why – the majestic peaks, the secluded bays, and the unspoiled wilderness all combine to create an experience that will stay with you forever.
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 78.62962341308594,
+ 'self_bleu': 0.056896255047209125}
+```
 
 -------
+
+**Frequently Asked Questions**
+
+Q: What is Canning Vale College?
+A: Canning Vale College is a public co-educational high day school located in the City of Gosnells, within the suburb of Canning Vale. With approximately 1,333 enrolled students as of December 2024, it's an excellent educational institution in the area.
+
+Note: This FAQ entry provides a brief overview of Canning Vale College and is written from the perspective of a first-time visitor.
 
 - osm id 23393423 :  Canning Vale College
-- postcard message : matter-of-fact
-- is_good_paragraph: ✅
+- FAQ entry : first-time visitor
+- neighbours:  Canning Vale, Hakea Prison, Nicholson Road, Baseball Park, Harrisdale
 
-"Warm greetings from Canning Vale College! Located in the heart of Perth, our college is proud to be part of this vibrant community. We're just a stone's throw away from Hakea Prison and Nicholson Road railway station. When you're not studying or exploring the city, catch a game at Baseball Park or visit nearby Harrisdale for some fresh air and scenic views. Come and experience the best of Western Australia with us!"
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 20.888532638549805,
+ 'self_bleu': 0.04697016692268878}
+```
 
 -------
+
+Title: Jounama Dam: Where Power Meets Serenity
+
+Hey fellow Redditors, have you ever heard of the Jounama Dam? I stumbled upon this hidden gem while driving along the Hume Highway and was blown away by its sheer scale and picturesque surroundings. Located in the Snowy Mountains of New South Wales, Australia, Jounama Dam is a major ungated rockfill embankment dam that's part of the iconic Snowy Mountains Scheme.
+
+As you approach the dam, you're treated to stunning views of the surrounding landscape, with rolling hills and verdant forests stretching as far as the eye can see. The impounded reservoir, known as the Jounama Pondage, is a haven for water sports enthusiasts and nature lovers alike. And let me tell you, the sunsets here are nothing short of breathtaking!
+
+If you're in the area, be sure to take a detour off the Hume Highway and visit Jounama Dam. Trust me, it's worth it!
 
 - osm id 250079093 :  Jounama Dam
-- chat message : humorous
-- is_good_paragraph: ✅
+- Reddit post : humorous
+- neighbours:  Brungle, Hume Highway, Gundagai, Mount Coree, Brindabella National Park
 
-"Hey guys! Just drove past Jounama Dam on the Hume Highway and I'm still reeling from the stunning views. If you're ever in Gundagai, make sure to stop by Brungle for a taste of Aussie country charm"
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 23.3449649810791,
+ 'self_bleu': 0.14550531094419922}
+```
 
 -------
+
+Pipalyatjara, a remote Aboriginal community in South Australia's Anangu Pitjantjatjara Yankunytjatjara Lands, is a hub of rich cultural heritage. The community's history and traditions are deeply rooted in the region, making it a fascinating spot to explore for history buffs like myself.
 
 - osm id 493258383 :  Pipalyatjara
-- chat message : frustrated
-- is_good_paragraph: ✅
+- comment : history buff
+- neighbours:  Surveyor Generals Corner, Irrunytju, Papulankutja, Kanpi, Murputja
 
-Ugh, I'm so done with this trip! We're stuck in Pipalyatjara for the night again, thanks to some ridiculous road closure. Like, who designs a road that's only accessible through Surveyor Generals Corner? And don't even get me started on the lack of cell signal here... I swear, sometimes I feel like we're stuck in the Outback forever!
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 53.90084457397461,
+ 'self_bleu': 0.06721607846751454}
+```
 
 -------
+
+"Venturing into the vast expanse of Bullo River, where the sun dips into the horizon and the cattle roam free. Located in the Northern Territory of Australia, this pastoral lease is home to over 9,000 heads of Brahman cattle, surrounded by breathtaking landscapes and an abundance of wildlife. #BulloRiver"
 
 - osm id 3294950117 :  Bullo River
-- wiki snippet : nostalgic
-- is_good_paragraph: ✅
+- Instagram caption : analytical
+- neighbours:  Auvergne, Timber Creek, Wollergerberleng, Mirima National Park, Bell Springs
 
-Tucked away in the Northern Territory of Australia lies a tranquil oasis, where the majestic Bullo River flows gently through the heartland. The pastoral lease, once known as Bullo River Valley Station, has been a haven for cattle and their graziers since the 1960s. With its vast expanse of 1,627 square kilometres, it's no wonder that over 9,000 heads of Brahman cattle call this land home.
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 54.56700897216797,
+ 'self_bleu': 0.13621743699009975}
+```
 
 -------
+
+Welcome to Balnarring Beach!
+
+This picturesque beachside town on the Mornington Peninsula is renowned for its pristine shores and stunning natural beauty. Rated as Australia's Cleanest Beach in 2006, you'll enjoy a relaxing day soaking up the sun or taking a leisurely stroll along the foreshore. With its close proximity to Melbourne, Balnarring Beach is an ideal escape from city life, offering a peaceful retreat with plenty of opportunities for outdoor activities and nature walks. Come and experience the serenity and natural charm of this Mornington Peninsula gem!
 
 - osm id 4902655 :  Balnarring Beach
-- travel note : frustrated
-- is_good_paragraph: ✅
+- information sign : first-time visitor
+- neighbours:  Somers, Balnarring, Point Leo, Merricks North, Bittern
 
-Ugh, I'm still reeling from my trip to Balnarring Beach. The constant sound of seagulls and screaming kids was enough to drive me insane. And don't even get me started on the sand - it's like they just dumped an entire beach worth of it everywhere. But, I suppose the "Australia's Cleanest Beach" title is well-deserved, considering the amount of litter left behind by unsuspecting tourists.
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 32.463741302490234,
+ 'self_bleu': 0.12477712342448388}
+```
 
 -------
+
+"Discover the natural beauty and charm of Cann River, nestled in the heart of East Gippsland, Victoria. This stunning town on the banks of the Cann River offers breathtaking scenery, outdoor adventures, and a strong sense of community - making it the perfect getaway for those seeking relaxation and inspiration. #EastGippsland"
 
 - osm id 5292217 :  Cann River
-- event announcement : poetic
-- is_good_paragraph: ✅
+- LinkedIn post : promotional
+- neighbours:  Bemm River, Combienbar River, Bemm River, Errinundra River, Goolengook River
 
-"Join us for a day of tranquility and connection with nature at the majestic Cann River! Meander along its banks, listen to the gentle lapping of the waters against the riverbanks, and let the serenity of this picturesque destination wash over you. Let your spirit soar on the wings of freedom as the Princes Highway meets the Monaro Highway in this charming East Gippsland town."
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 36.45306396484375,
+ 'self_bleu': 0.1751003689815485}
+```
 
 -------
+
+Ugh, I'm stuck in this dusty town called Beverley. It's like, a whole hour's drive from Perth or something, and all I can think about is the sweet, sweet air conditioning of my car when I'm finally leaving this godforsaken place. The Residency might be nice to visit, but honestly, who needs that much history?
 
 - osm id 283015208 :  Beverley
-- wiki snippet : frustrated
-- is_good_paragraph: ✅
+- journal excerpt : sarcastic
+- neighbours:  The Residency, Old Hospital, York, Brookton, Boyagin Rock
 
-Ugh, fine. Here's a brief snippet about Beverley:
-
-"Beverley is a town that exists, apparently. It's located in the Wheatbelt region of Western Australia, which is basically just a bunch of nothing between York and Brookton on the Great Southern Highway. The only notable thing about it is that it's got a railway line running through it. Yay, progress."
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 52.45801544189453,
+ 'self_bleu': 0.03739671846813882}
+```
 
 -------
+
+Wickliffe, a small town in western Victoria, Australia, boasts a population of 123 residents.
 
 - osm id 598180795 :  Wickliffe
-- LinkedIn post : nostalgic
-- is_good_paragraph: ✅
+- sentence : matter-of-fact
+- neighbours:  Lake Bolac, Willaura, Glenthompson, Woorndoo, Hexham
 
-"As I sit by the campfire, reminiscing about my childhood days in Western Victoria, I'm reminded of the quaint town of Wickliffe. Its rolling hills and charming community are etched in my memory forever. If you ever find yourself driving through Lake Bolac or Willaura, be sure to take a detour through this hidden gem!"
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 50.848514556884766,
+ 'self_bleu': 0.07810741916194357}
+```
 
 -------
+
+"Hey Burnie fam! So much to love about our city by the sea! From the historic port to the stunning coastline views, there's no shortage of things to see and do. Whether you're a nature lover or just looking for some chill vibes, Burnie's got you covered. Come visit us and experience it all for yourself! #BurnieLove"
 
 - osm id 21265175 :  Burnie
-- dialogue line : casual
-- is_good_paragraph: ✅
+- TikTok description : like a local
+- neighbours:  Burnie, South Burnie, Wivenhoe, East Cam, Parklands
 
-"I'm so glad I decided to take a detour and visit Burnie - the historic port city has a unique charm, from its scenic coastline to its thriving manufacturing industry. And did you know it's one of the few cities in Australia where you can see the sunrise and sunset over water?"
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 36.051536560058594,
+ 'self_bleu': 0.020331257914746544}
+```
 
 -------
+
+As I stepped off the bus onto the dusty roads of Wild Horse Plains, I couldn't help but feel a sense of excitement and adventure. The rolling hills and open spaces seemed to stretch on forever, and I couldn't wait to explore this charming Australian town. #WildHorsePlains #SouthAustralia
 
 - osm id 13204797 :  Wild Horse Plains
-- FAQ entry : casual
-- is_good_paragraph: 🚫
+- dialogue line : first-time visitor
+- neighbours:  Windsor, Inkerman, Avon, Proof Range, Parham
 
-**Q: What is Wild Horse Plains?**
-Wild Horse Plains is a locality in South Australia on the eastern coastline of Gulf St Vincent, approximately 69 kilometers north-northwest of Adelaide city center. Its name dates back to 1870 when wild horses were found grazing within the area.
+```
+{'checks': '🚫',
+ 'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 33.53816604614258,
+ 'self_bleu': 0.18534137758390823}
+```
 
 -------
+
+"Ah, the tranquility of Coasters Retreat. I spent the day lounging on the beach with friends, watching the waves roll in and out of Morning Bay. The sun was shining down on us, warming our skin and lifting our spirits. After lunch, we took a leisurely stroll along the shores of Currawong Beach, taking in the breathtaking views of Pittwater. It's days like these that I'm reminded why Palm Beach is my happy place."
 
 - osm id 11161259 :  Coasters Retreat
-- few sentences : journalistic
-- is_good_paragraph: ✅
+- journal excerpt : casual
+- neighbours:  Currawong Beach, Great Mackerel Beach, Morning Bay, Palm Beach, Lovett Bay
 
-Nestled between Currawong Beach and Palm Beach, Coasters Retreat is a tranquil retreat from the hustle and bustle of city life. With its picturesque views of Pittwater and Ku-ring-gai Chase National Park, this secluded haven is perfect for those seeking a relaxing getaway.
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 40.971046447753906,
+ 'self_bleu': 0.13181539936651993}
+```
 
 -------
+
+Imintji, a small Aboriginal community in Western Australia's Kimberley region, is nestled within the ancient Wunaamin-Miliwundi Ranges. Surrounded by breathtaking natural beauty, this charming community offers a unique glimpse into indigenous culture and history.
 
 - osm id 2036586545 :  Imintji
-- chat message : poetic
-- is_good_paragraph: ✅
+- few sentences : promotional
+- neighbours:  Kimberley, Tunnel Creek, Wunaamin-Miliwundi Ranges, Mount Hart Station, Kupungarri
 
-"Imintji, nestled within the ancient Wunaamin-Miliwundi Ranges, whispers secrets of the Kimberley's vast expanse.
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 50.60675811767578,
+ 'self_bleu': 0.0783049734036812}
+```
 
 -------
+
+As I commute through Melbourne, I often find myself passing by Upwey railway station on the Belgrave line. This humble ground-level station may not be the most modern, but it's an integral part of the Melbourne railway network, serving the eastern suburb of Upwey since 1901.
+
+#commuting #Melbourne #Upwey
 
 - osm id 1777850736 :  Upwey
-- few sentences : journalistic
-- is_good_paragraph: ✅
+- LinkedIn post : matter-of-fact
+- neighbours:  Community Bank Upwey, Upwey, Tecoma, Tecoma, Sherbrooke Forest
 
-Located 33 kilometres east of Melbourne's central business district, Upwey is a charming suburb that offers a blend of suburban living and scenic beauty. The area is served by the Upwey railway station on the Belgrave line, providing easy access to Melbourne's eastern suburbs and beyond.
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 39.87701416015625,
+ 'self_bleu': 0.05810878290807065}
+```
 
 -------
 
-- osm id 253430867 :  Denham
-- LinkedIn post : minimalist
-- is_good_paragraph: ✅
+"Hey! Just got back from an amazing trip to Denham, Western Australia! The town has this super cool beach and jetty perfect for fishing and boating. Plus, it's the gateway to seeing dolphins up close at Monkey Mia - such an unforgettable experience!"
 
-"As I reflect on my travels along Western Australia's rugged coast, I'm reminded of the charming town of Denham. Located on the Peron Peninsula, this administrative hub is the gateway to Shark Bay and its breathtaking natural wonders. From the famous dolphin encounters at Monkey Mia to the picturesque beachside scenery, Denham offers a unique blend of adventure and relaxation. #Denham"
+- osm id 253430867 :  Denham
+- chat message : minimalist
+- neighbours:  Shark Bay Airport, Eagle Island, Monkey Mia, Useless Loop, Sunday Island
+
+```
+{'checks': '✅',
+ 'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'perplexity': 88.6893539428711,
+ 'self_bleu': 0.11432621977462758}
+```
+
+-------
