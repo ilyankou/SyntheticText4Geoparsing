@@ -86,427 +86,1890 @@ output_tones = [
 
 ## Example outputs
 
-"Hey, just got back from exploring the heart of Perth and loved strolling along Forrest Place, popping into Picabar for a drink, and browsing the shops at Murray Street Mall. The city's energy is infectious! #PerthVibes"
+✅ Discover the fascinating world of art, science, and technology at the Powerhouse Museum! Explore exhibitions on space exploration, steam engines, and even dinosaurs. With its unique collection of over 500,000 objects, this iconic museum in Sydney is a must-visit for anyone curious about the natural and technological wonders of our world.
 
-- osm id 10086635093 :  Perth
-- text message : like a local
-- neighbours:  Forrest Chase, Forrest Place, Picabar, General Post Office, Murray Street Mall
+- osm id 16765958 :  Powerhouse Museum
+- comment : promotional
+- neighbours:  Ultimo, Tumbalong Park, Paddy's Markets, Darling Harbour Carousel, United Voice NSW
 
 ```
-{'checks': '🚫',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 139.78085327148438,
- 'self_bleu': 0.06554510293342969}
+ 'pass_check': True,
+ 'perplexity': 24.098655700683594,
+ 'self_bleu': 0.26235777423741136}
 ```
 
 -------
 
-"Just landed at Warraber Island Airport after a scenic flight over the Torres Strait Islands. The views of Sue Islet and Coconut Island were stunning!"
+✅ "Just arrived at Pinnaroo and I'm already blown away by the natural beauty here! The vast open spaces and unique wildlife are a sight to behold. Can't wait to explore more and learn about this incredible region"
 
-- osm id 690545768 :  Warraber Island Airport
-- text message : casual
-- neighbours:  Warraber Island, Coconut Island, Coconut Island Airport, Yam Island, Yam Island Airport
+- osm id 2105649020 :  Pinnaroo
+- chat message : first-time visitor
+- neighbours:  Parilla, Murrayville, Peebinga Conservation Park, Karte, Peebinga
 
 ```
-{'checks': '🚫',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 299.0201416015625,
- 'self_bleu': 0.0287906357945963}
+ 'pass_check': True,
+ 'perplexity': 53.5286865234375,
+ 'self_bleu': 0.5815131684917998}
 ```
 
 -------
 
-Tucked away in Tasmania's picturesque South-east region, Nugent offers a serene getaway from the hustle and bustle of urban life. This rural locality is approximately 18 kilometres north-east of Sorell, boasting a marine west coast climate with mild summers and early autumn rainfall. With a population of just 101 residents, Nugent exudes a sense of tranquility, making it an ideal spot for those seeking a relaxing retreat from the world.
+✅ "Ugh, I'm so done with this road trip. We've been driving for hours and all we've seen are cows, more cows, and... oh wait, is that the Taralga sign? Woo-hoo, finally somewhere to grab a coffee and use some actual Wi-Fi."
 
-- osm id 2968468333 :  Nugent
-- guidebook excerpt : journalistic
-- neighbours:  Sorell, Boomer Island, Dunalley, Lewisham, Denison Canal
+- osm id 12149269 :  Taralga
+- dialogue line : sarcastic
+- neighbours:  Crookwell, Kenmore Hospital Precinct, Goulburn, St Saviour's Cathedral, The Big Merino
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 33.970237731933594,
- 'self_bleu': 0.15388710850114168}
+ 'pass_check': True,
+ 'perplexity': 67.50232696533203,
+ 'self_bleu': 0.1895882509406645}
 ```
 
 -------
 
-**Mystical Mataranka: A Haven of Serenity**
+✅ "Just visited Sacred Heart Cathedral and was struck by its stunning architecture and peaceful atmosphere A true gem in #Townsville City, it's a must-see for anyone interested in history, art, or spirituality.
 
-Located 420 km southeast of Darwin, Mataranka is a tranquil town nestled beside the Roper River and renowned for its breathtaking hot springs. This charming location is steeped in history, having been the setting for Jeannie Gunn's autobiographical account of life on a pioneering station in the early 1900s. As you wander through the surrounding landscape, you'll discover a sense of peace that echoes the harmonious coexistence of nature and human endeavor.
-
-- osm id 32620998 :  Mataranka
-- FAQ entry : poetic
-- neighbours:  Barunga, Larrimah, Birdum, Tindal, Tindal
+- osm id 502655289 :  Sacred Heart Cathedral
+- Tweet : analytical
+- neighbours:  Townsville City, Hotel Grand Chancellor, St James' Cathedral, Victoria Bridge, Queens Gardens
 
 ```
-{'checks': '🚫',
- 'is_no_other_places': False,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 43.554283142089844,
- 'self_bleu': 0.10241633461559414}
+ 'pass_check': True,
+ 'perplexity': 70.26488494873047,
+ 'self_bleu': 0.20128907818884006}
 ```
 
 -------
 
-Get ready for a fun-filled day out with friends! We're thrilled to announce that Tregear's annual Community Day is just around the corner, packed with games, food trucks, and live music. Mark your calendars for [date] and come join the party in this vibrant Sydney suburb!
+🚫 "I mean, who needs breathtaking views of Saint Mary Peak when you can gaze upon the endless plains of dry grass and dusty roads? I guess that's what they mean by ' rugged beauty'."
 
-- osm id 10941085 :  Tregear
+- osm id 270275552 :  Saint Mary Peak
+- dialogue line : sarcastic
+- neighbours:  Hawker, Cradock, Kanyaka Station, Mount Hack, Carrieton
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 102.4254379272461,
+ 'self_bleu': 0.19596070233500817}
+```
+
+-------
+
+✅ Boomerang Beach, located near Forster, is a picturesque destination on the Mid North Coast of New South Wales. The beach is known for its iconic shape, which appears to send boomerangs back out to sea with each incoming wave. Visitors can enjoy swimming, surfing, and sunbathing amidst the stunning natural beauty of this popular tourist spot.
+
+- osm id 222145626 :  Boomerang Beach
+- few sentences : journalistic
+- neighbours:  Blueys Beach, Elizabeth Beach, Wallis Lake, Wallingat National Park, Forster
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 29.835664749145508,
+ 'self_bleu': 0.18911257585285837}
+```
+
+-------
+
+✅ As I stood beside Coolmunda Dam, surrounded by the serenity of nature, memories of my childhood flooded back. Summers spent swimming in its crystal-clear waters, laughing with friends and family, now seemed like a distant dream. The warm sunlight dancing across the dam's surface, the gentle lapping of the water against the shore, it all transported me to a simpler time.
+
+- osm id 185434632 :  Coolmunda Dam
+- review : nostalgic
+- neighbours:  Glenlyon Dam, Sundown National Park, Stanthorpe, Kwiambal National Park, Stanthorpe
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 66.59750366210938,
+ 'self_bleu': 0.2006432340323676}
+```
+
+-------
+
+🚫 Title: "Walking through University Hall"
+
+As I stroll through the hallowed halls of University Hall, the whispers of knowledge and discovery echo through my mind. The warm glow of afternoon sunlight casts an ethereal light on the ancient stones, as if imbuing them with a sense of timelessness. I am but a mere mortal, yet this place makes me feel like a sage, with secrets to unravel and mysteries to solve.
+
+What is your favorite spot in University Hall?
+
+- osm id 258090593 :  University Hall
+- Reddit post : poetic
+- neighbours:  Victoria Park, Fisher Library, Glebe Point Road, Darlington, Phoenix Central Park
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 27.881160736083984,
+ 'self_bleu': 0.11790597567811047}
+```
+
+-------
+
+🚫 Get ready for an unforgettable adventure! We're excited to announce the "Mount Piddington Expedition" - a thrilling journey through the heart of Australia's largest and deepest artesian basin. Explore the majestic sandstone landscapes, discover hidden water sources, and experience the unique wildlife that calls this incredible region home.
+
+Join us on this 3-day expedition (August 15th-17th) as we venture into the Great Artesian Basin, tracing the ancient paths of this natural wonder. With expert guides and state-of-the-art equipment, you'll have the chance to immerse yourself in the fascinating geology, diverse ecosystems, and rich cultural heritage of this remarkable region.
+
+Don't miss out on this once-in-a-lifetime experience! Register now and get ready for an adventure that will leave you inspired and invigorated.
+
+- osm id 6317412187 :  Mount Piddington
 - event announcement : humorous
-- neighbours:  Lethbridge Park, North St Marys, Emerton, Whalan, Ropes Crossing
+- neighbours:  One Tree Hill, Mount Victoria, Mount Victoria, Mount Boyce, Blackheath
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': False,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 42.57021713256836,
- 'self_bleu': 0.02006354150115793}
+ 'pass_check': False,
+ 'perplexity': 18.473018646240234,
+ 'self_bleu': 0.2873826508476311}
 ```
 
 -------
 
-"Just got back from the most epic sunset at Hutt Lagoon - watching the colors change on the Indian Ocean while the salt lake sparkled like diamonds... pure magic!"
+🚫 Ugh, today was just another frustrating day trying to make sense of this ridiculous geography assignment. I swear, if I have to write one more sentence about the "Great Artesian Basin" or its various physiographic provinces, I'm going to lose my mind. And don't even get me started on Maya, who always seems to find a way to make everything more complicated than it needs to be.
 
-- osm id 237785811 :  Hutt Lagoon
-- dialogue line : like a local
-- neighbours:  Gregory, Hutt River, Horrocks, Bowes River, Northampton
+- osm id 5432727380 :  Maya
+- diary entry : frustrated
+- neighbours:  Buntine, Latham, Wubin, Bunjil, Dalwallinu
 
 ```
-{'checks': '🚫',
- 'is_no_other_places': True,
+{'is_no_other_places': False,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 198.7012481689453,
- 'self_bleu': 0.13477195735247782}
+ 'pass_check': False,
+ 'perplexity': 40.67491149902344,
+ 'self_bleu': 0.2591339251795987}
 ```
 
 -------
 
-I'm thrilled to share my experience exploring the charming town of Manangatang! As I wandered through its streets, I was struck by the unique blend of old-world charm and rural beauty. With a population of just 274, this north-western Victoria gem exudes a cozy atmosphere that's perfect for those seeking an off-the-beaten-path adventure. Be sure to add Manangatang to your travel bucket list!
+🚫 I've had the pleasure of exploring Eastland and I must say, it's a truly unique and fascinating region. As you delve into its geological history, you'll discover the secrets behind its remarkable water sources. The Great Artesian Basin is a marvel, providing a vital source of fresh water for much of inland Australia. Whether you're an environmental enthusiast or simply looking to learn more about this incredible natural wonder, Eastland has plenty to offer.
 
-- osm id 6221525 :  Manangatang
-- travel note : enthusiastic
-- neighbours:  Manangatang, Chinkapook, Piangil, Natya, Kooloonong
+- osm id 980791081 :  Eastland
+- review : like a local
+- neighbours:  Ringwood, Ringwood, Ringwood Secondary College, Aquinas College, Heatherdale
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': False,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 31.426647186279297,
- 'self_bleu': 0.18006272244179536}
+ 'pass_check': False,
+ 'perplexity': 21.6501407623291,
+ 'self_bleu': 0.53951800586397}
 ```
 
 -------
 
-Title: Kalkaringi Airport - A Hidden Gem in the Northern Territory
+✅ Title: First impressions of Ross Bridge - Mind-blown!
 
-Hey fellow Redditors,
+Hey fellow Redditors, just wanted to share my experience with Ross Bridge. I visited this natural wonder for the first time yesterday and was left speechless by its sheer scale and beauty.
 
-I just returned from a trip to the Northern Territory and wanted to share my experience with all of you. We spent some time exploring the region around Kalkgurung Airport, also known as Kalkaringi Airport (IATA: KFG, ICAO: YKKG). This airport is located in Daguragu, just west northwest of the Wave Hill police station.
+Ross Bridge is an artesian basin that provides the only source of fresh water through much of inland Australia. Measured water temperatures range from 30 to 100 °C (86 to 212 °F), which is just wild! I learned that it's 3000 metres deep in places and contains an estimated 64,900 cubic kilometres of groundwater.
 
-What struck me about this airport was its simplicity and remote location. The airport is not as bustling as some of the major airports in Australia, but it has a certain charm to it. We saw a few small planes taking off and landing, and the staff were friendly and helpful.
+The landscape around Ross Bridge is breathtakingly stunning, with rolling hills, vast open spaces, and a unique geology that's unlike anything I've seen before. It's clear why this area is one of the distinct physiographic provinces of the larger East Australian Basins division.
 
-If you're ever in the area, I would definitely recommend stopping by Kalkaringi Airport to stretch your legs and take in the beautiful views of the surrounding countryside.
+I'm still processing all the facts I learned about Ross Bridge, but it's safe to say that it's left me in awe. If you ever have the chance to visit, don't hesitate - it's an experience you won't forget!
 
-Edit: I hope this post is helpful for anyone planning a trip to the Northern Territory.
-
-- osm id 444577912 :  Kalkaringi Airport
-- Reddit post : minimalist
-- neighbours:  Kalkarindji, Daguragu, Pigeon Hole, Lajamanu, Yarralin
+- osm id 555038455 :  Ross Bridge
+- Reddit post : first-time visitor
+- neighbours:  Horton College, Elizabeth River, Northern Midlands, Callington Mill, Southern Midlands
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 24.616491317749023,
- 'self_bleu': 0.14280259866147763}
+ 'pass_check': True,
+ 'perplexity': 33.958133697509766,
+ 'self_bleu': 0.4618044941690149}
 ```
 
 -------
 
-"As I sat by the tranquil waters of Donnelly River, the gentle lapping of the waves against the shore was all that broke the silence. The surrounding forest, with its towering trees and lush greenery, seemed to stretch on forever. It was as if time stood still in this picturesque corner of Western Australia."
+✅ As you wander through the vast expanse of "Cook", the whispers of history echo through the ancient land. This region, where the Nullarbor Regional Reserve meets the Cook's sandstone landscape, is a place where time stands still. The once-mighty rivers now lay dry, their paths etched like veins on the skin of the earth. The silence is palpable, punctuated only by the creaking of ancient trees and the rustling of leaves.
 
-- osm id 260193221 :  Donnelly River
-- journal excerpt : minimalist
-- neighbours:  Donnelly River, Yornup, Bridgetown, Palgarup, Bridgetown High School
+As you breathe in the scent of eucalyptus and the red sandstone beneath your feet, you can't help but feel a connection to this land's storied past. The echoes of the Aboriginal people's stories, passed down through generations, still linger here. It is a place where the present blends seamlessly with the past, where the spirits of the land continue to whisper secrets in the wind.
+
+Take a moment to pause, listen, and let the whispers of Cook's ancient history wash over you. Let the red earth beneath your feet remind you of the resilience and strength that lies at the heart of this land.
+
+- osm id 1254883760 :  Cook
+- guidebook excerpt : nostalgic
+- neighbours:  Nullarbor Regional Reserve, Nullarbor Roadhouse, Maralinga, Oak Valley, Lake Maurice
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 46.65446472167969,
- 'self_bleu': 0.14832438450257998}
+ 'pass_check': True,
+ 'perplexity': 28.5161075592041,
+ 'self_bleu': 0.22345339941983405}
 ```
 
 -------
 
-Hamelin Bay, located on the southwest coast of Western Australia between Cape Leeuwin and Cape Naturaliste, is a picturesque destination known for its stunning beaches and scenic views. As you explore this charming bay, take in the breathtaking scenery and enjoy the serene atmosphere.
+✅ "Dear [Recipient],
 
-(If I were to create a tweet, it would be: "Discover the natural beauty of Hamelin Bay on Western Australia's southwest coast! #HamelinBay #WesternAustralia")
+Wish you were here! I'm sending this from Ravensthorpe Airport, where the vast Great Artesian Basin stretches out as far as the eye can see. The landscape is dotted with unique physiographic provinces and geological wonders. Take a flight with me and witness the breathtaking views of this remarkable region. Until next time!
 
-- osm id 5425747203 :  Hamelin Bay
-- memo : casual
-- neighbours:  Hamelin Island, Cape Hamelin, Moondyne Cave, Augusta, Mammoth Cave
+Best regards,
+[Your Name]"
+
+Let me know if you'd like me to make any changes!
+
+- osm id 140533119 :  Ravensthorpe Airport
+- postcard message : journalistic
+- neighbours:  Jerdacuttup, Hopetoun, Ravensthorpe Nickel Mine, Ravensthorpe, Oldfield Estuary
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 37.47777557373047,
- 'self_bleu': 0.15878899097384735}
+ 'pass_check': True,
+ 'perplexity': 48.62605667114258,
+ 'self_bleu': 0.4837563552252608}
 ```
 
 -------
 
-"Just spent the day exploring The Hazards in Freycinet National Park and I'm still in awe of the stunning scenery! Hiked to the top of Mayson Mountain, took a dip at Wineglass Bay, and even spotted some dolphins playing in the waves. Can't wait to come back and explore more of this beautiful region #TasmanianAdventures"
+✅ Located in Western Australia, South Flank mine is a significant iron ore operation that has been instrumental in contributing to the region's economy. With its rich geological history, the area surrounding the mine features ancient sandstone formations and marine sedimentary rock layers, which provide valuable insights into the region's evolution.
 
-- osm id 4290718723 :  The Hazards
-- Facebook update : casual
-- neighbours:  Freycinet National Park, Honeymoon Bay, Coles Bay, Picnic Island, Refuge Island
+- osm id 29009639 :  South Flank mine
+- wiki snippet : like a local
+- neighbours:  Coondewanna WA Airport, Area C mine, Hope Downs Mine, West Angelas Mine, Mount Meharry
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 78.62962341308594,
- 'self_bleu': 0.056896255047209125}
+ 'pass_check': True,
+ 'perplexity': 30.38028335571289,
+ 'self_bleu': 0.33201544476186323}
 ```
 
 -------
 
-**Frequently Asked Questions**
+✅ Subject: A Look at Bishopscourt's Unique Geology
 
-Q: What is Canning Vale College?
-A: Canning Vale College is a public co-educational high day school located in the City of Gosnells, within the suburb of Canning Vale. With approximately 1,333 enrolled students as of December 2024, it's an excellent educational institution in the area.
+Dear Fellow History Buffs,
 
-Note: This FAQ entry provides a brief overview of Canning Vale College and is written from the perspective of a first-time visitor.
+As we delve into the fascinating world of Australian geology, I'd like to bring to your attention a remarkable location that is often overlooked. Bishopscourt, situated within the Great Artesian Basin (GAB), offers a unique glimpse into the country's rich geological history.
 
-- osm id 23393423 :  Canning Vale College
-- FAQ entry : first-time visitor
-- neighbours:  Canning Vale, Hakea Prison, Nicholson Road, Baseball Park, Harrisdale
+The GAB itself is an extraordinary feature, spanning over 1,700,000 square kilometers and holding an estimated 64,900 cubic kilometers of groundwater. The basin's sandstone layer, formed during the Triassic, Jurassic, and early Cretaceous periods, has been capped by a confining layer of marine sedimentary rock, trapping water in the aquifer.
+
+Bishopscourt, nestled within this vast underground reservoir, presents an opportunity to explore the intersection of geology and history. As we continue to unravel the mysteries of this remarkable location, I invite you to join me on this fascinating journey.
+
+Best regards,
+[Your Name]
+
+- osm id 833461113 :  Bishopscourt
+- email snippet : history buff
+- neighbours:  Cloncorrick, Edgecliff, Edgecliff, Darling Point, Babworth House
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 20.888532638549805,
- 'self_bleu': 0.04697016692268878}
+ 'pass_check': True,
+ 'perplexity': 22.746002197265625,
+ 'self_bleu': 0.5033852964830107}
 ```
 
 -------
 
-Title: Jounama Dam: Where Power Meets Serenity
+✅ "Hey! I just learned about Faulconbridge and its connection to the Great Artesian Basin, which is like a massive underground water reservoir in Australia. Did you know that it's the largest and deepest artesian basin in the world? So cool!"
 
-Hey fellow Redditors, have you ever heard of the Jounama Dam? I stumbled upon this hidden gem while driving along the Hume Highway and was blown away by its sheer scale and picturesque surroundings. Located in the Snowy Mountains of New South Wales, Australia, Jounama Dam is a major ungated rockfill embankment dam that's part of the iconic Snowy Mountains Scheme.
-
-As you approach the dam, you're treated to stunning views of the surrounding landscape, with rolling hills and verdant forests stretching as far as the eye can see. The impounded reservoir, known as the Jounama Pondage, is a haven for water sports enthusiasts and nature lovers alike. And let me tell you, the sunsets here are nothing short of breathtaking!
-
-If you're in the area, be sure to take a detour off the Hume Highway and visit Jounama Dam. Trust me, it's worth it!
-
-- osm id 250079093 :  Jounama Dam
-- Reddit post : humorous
-- neighbours:  Brungle, Hume Highway, Gundagai, Mount Coree, Brindabella National Park
+- osm id 20968405 :  Faulconbridge
+- chat message : enthusiastic
+- neighbours:  Linden, Woodford, Woodford Academy, Wycliffe Christian School, Hazelbrook
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 23.3449649810791,
- 'self_bleu': 0.14550531094419922}
+ 'pass_check': True,
+ 'perplexity': 36.0506591796875,
+ 'self_bleu': 0.6417031818948444}
 ```
 
 -------
 
-Pipalyatjara, a remote Aboriginal community in South Australia's Anangu Pitjantjatjara Yankunytjatjara Lands, is a hub of rich cultural heritage. The community's history and traditions are deeply rooted in the region, making it a fascinating spot to explore for history buffs like myself.
+✅ "Life's a flow and I'm loving it! Georges River Council, where fresh water meets fun Who else is stoked to be living in this beautiful part of the world? #GeorgesRiverCouncil"
 
-- osm id 493258383 :  Pipalyatjara
-- comment : history buff
-- neighbours:  Surveyor Generals Corner, Irrunytju, Papulankutja, Kanpi, Murputja
+- osm id 12411619 :  Georges River Council
+- Instagram caption : humorous
+- neighbours:  Hurstville, Carlton, Kingsgrove, Mortdale, Allawah
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 53.90084457397461,
- 'self_bleu': 0.06721607846751454}
+ 'pass_check': True,
+ 'perplexity': 90.85033416748047,
+ 'self_bleu': 0.10203198615804732}
 ```
 
 -------
 
-"Venturing into the vast expanse of Bullo River, where the sun dips into the horizon and the cattle roam free. Located in the Northern Territory of Australia, this pastoral lease is home to over 9,000 heads of Brahman cattle, surrounded by breathtaking landscapes and an abundance of wildlife. #BulloRiver"
+✅ "In the vast, ancient heart of Australia lies the #GreatArtesianBasin, where the water temperature can soar to 100°C. It's like a real-life #Halo ring, but instead of alien invasions, it's home to some of the country's most vital freshwater sources! #Australia"
 
-- osm id 3294950117 :  Bullo River
-- Instagram caption : analytical
-- neighbours:  Auvergne, Timber Creek, Wollergerberleng, Mirima National Park, Bell Springs
+- osm id 4131610277 :  Halo
+- Tweet : journalistic
+- neighbours:  Chippendale, White Rabbit Gallery, The Mark, Phoenix Central Park, UTS Central
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 54.56700897216797,
- 'self_bleu': 0.13621743699009975}
+ 'pass_check': True,
+ 'perplexity': 55.973426818847656,
+ 'self_bleu': 0.3188086141209413}
 ```
 
 -------
 
-Welcome to Balnarring Beach!
+✅ "South Hedland, nestled in the heart of Australia, is a region that'll leave you parched - not just for water! The Great Artesian Basin, the largest and deepest artesian basin in the world, runs beneath this land. Imagine sipping on a glass of warm water (30-100°C, baby!) that's been trapped underground for millions of years. Talk about a refreshing adventure!"
 
-This picturesque beachside town on the Mornington Peninsula is renowned for its pristine shores and stunning natural beauty. Rated as Australia's Cleanest Beach in 2006, you'll enjoy a relaxing day soaking up the sun or taking a leisurely stroll along the foreshore. With its close proximity to Melbourne, Balnarring Beach is an ideal escape from city life, offering a peaceful retreat with plenty of opportunities for outdoor activities and nature walks. Come and experience the serenity and natural charm of this Mornington Peninsula gem!
-
-- osm id 4902655 :  Balnarring Beach
-- information sign : first-time visitor
-- neighbours:  Somers, Balnarring, Point Leo, Merricks North, Bittern
+- osm id 44776818 :  South Hedland
+- guidebook excerpt : humorous
+- neighbours:  Port Hedland, Pippingarra, Indee Gold Mine, Whim Creek, Depuch Island
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 32.463741302490234,
- 'self_bleu': 0.12477712342448388}
+ 'pass_check': True,
+ 'perplexity': 55.10782241821289,
+ 'self_bleu': 0.488870944050824}
 ```
 
 -------
 
-"Discover the natural beauty and charm of Cann River, nestled in the heart of East Gippsland, Victoria. This stunning town on the banks of the Cann River offers breathtaking scenery, outdoor adventures, and a strong sense of community - making it the perfect getaway for those seeking relaxation and inspiration. #EastGippsland"
+✅ South Kempsey, situated at the confluence of two distinct physiographic provinces, boasts an intriguing geological history. The area's unique configuration has created a fascinating landscape shaped by millions of years of continental erosion and tectonic uplift. Visitors can explore the region's rich geological heritage, learning about the Triassic, Jurassic, and early Cretaceous periods that formed the sandstone layer holding the Great Artesian Basin's precious water.
 
-- osm id 5292217 :  Cann River
-- LinkedIn post : promotional
-- neighbours:  Bemm River, Combienbar River, Bemm River, Errinundra River, Goolengook River
+- osm id 12127581 :  South Kempsey
+- guidebook excerpt : analytical
+- neighbours:  Kempsey, Maria National Park, Dondingalong, Kempsey Airport, Aldavilla
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 36.45306396484375,
- 'self_bleu': 0.1751003689815485}
+ 'pass_check': True,
+ 'perplexity': 43.67673873901367,
+ 'self_bleu': 0.45066145074743513}
 ```
 
 -------
 
-Ugh, I'm stuck in this dusty town called Beverley. It's like, a whole hour's drive from Perth or something, and all I can think about is the sweet, sweet air conditioning of my car when I'm finally leaving this godforsaken place. The Residency might be nice to visit, but honestly, who needs that much history?
+🚫 As I ventured into the heart of Australia, I stumbled upon Beacon, a remarkable location that holds the secrets of the Great Artesian Basin. This vast underground reservoir is the largest and deepest artesian basin in the world, stretching over 1,700,000 square kilometres. The measured water temperatures range from 30 to 100 °C, providing a unique ecosystem for life to thrive. As I explored the area, I was struck by the incredible diversity of flora and fauna that call this place home. With its rich geological history and breathtaking landscapes, Beacon is a must-visit destination for any nature lover or adventure seeker.
+
+- osm id 971631944 :  Beacon
+- travel note : analytical
+- neighbours:  Datjoin Rock, Wialki, Bencubbin, Welbungin, Gabbin
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 15.841523170471191,
+ 'self_bleu': 0.6404022774919287}
+```
+
+-------
+
+🚫 **Review:**
+
+Explore the vast and fascinating "Jung" - a natural wonder unlike any other! As you venture into this magnificent region, you'll discover an endless expanse of sandstone layers holding secrets from millions of years ago. The breathtaking beauty of the Grampians, Horsham, Murtoa, and Haven regions come together to form an unforgettable experience.
+
+- osm id 6329899 :  Jung
+- review : promotional
+- neighbours:  Murtoa, Horsham, Horsham, Grampians, Haven
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 56.43619155883789,
+ 'self_bleu': 0.27516389568806693}
+```
+
+-------
+
+✅ "Exploring the depths of Lipson, where the Great Artesian Basin holds 64,900 cubic kilometres of groundwater! #Lipson"
+
+Let me know if this meets the requirements!
+
+- osm id 3009597054 :  Lipson
+- Tweet : minimalist
+- neighbours:  Tumby Bay, Ungarra, Port Neill, Louth Bay, Cummins
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 80.35889434814453,
+ 'self_bleu': 0.4869115622447951}
+```
+
+-------
+
+✅ Explore the fascinating Karara Mine, a treasure trove of natural wonders. Located within the vast Great Artesian Basin, this site boasts an incredible 1,700,000 square kilometres of artesian water, with temperatures ranging from 30 to 100°C. As you delve into the geology and physiography of the area, you'll discover a complex network of sandstone layers, marine sedimentary rock, and ancient formations that have shaped this unique landscape over millions of years.
+
+- osm id 29022389 :  Karara Mine
+- travel note : promotional
+- neighbours:  Karara Airport, Golden Grove Mine, Golden Grove Airport, Karara Mine railway, Perenjori
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 22.79853057861328,
+ 'self_bleu': 0.4928697890465469}
+```
+
+-------
+
+✅ "Exploring Beverley and discovering its connection to the largest artesian basin in the world, the Great Artesian Basin. Fascinating geology and history!"
 
 - osm id 283015208 :  Beverley
-- journal excerpt : sarcastic
+- text message : minimalist
 - neighbours:  The Residency, Old Hospital, York, Brookton, Boyagin Rock
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 52.45801544189453,
- 'self_bleu': 0.03739671846813882}
+ 'pass_check': True,
+ 'perplexity': 74.98287963867188,
+ 'self_bleu': 0.4735316571312105}
 ```
 
 -------
 
-Wickliffe, a small town in western Victoria, Australia, boasts a population of 123 residents.
+✅ Title: Kalgoorlie-Boulder Airport - A Hidden Gem in Western Australia
 
-- osm id 598180795 :  Wickliffe
-- sentence : matter-of-fact
-- neighbours:  Lake Bolac, Willaura, Glenthompson, Woorndoo, Hexham
+Hey fellow Redditors,
+
+Have you ever heard of Kalgoorlie-Boulder Airport (KGI)? Located in the heart of Western Australia, this airport is a vital link for those traveling to and from the region. As someone who has had the pleasure of flying out of KGI, I can attest that it's an excellent airport with friendly staff and a relatively stress-free experience.
+
+One of the unique aspects of Kalgoorlie-Boulder Airport is its proximity to some of Australia's most impressive natural attractions. Just a short drive from the airport lies the famous Kalgoorlie Super Pit, one of the largest gold mines in the country. The airport also provides easy access to other regional attractions like the Goldfields Region and the stunning beauty of Lake Ballard.
+
+So if you're planning a trip to Western Australia or simply looking for a quick getaway, be sure to check out Kalgoorlie-Boulder Airport. Its small size belies its convenience and charm.
+
+Cheers,
+[Your Reddit Handle]
+
+- osm id 207396963 :  Kalgoorlie-Boulder Airport
+- Reddit post : journalistic
+- neighbours:  Victory Heights, Boulder, John Paul College, Kalgoorlie, Eastern Goldfields College
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 50.848514556884766,
- 'self_bleu': 0.07810741916194357}
+ 'pass_check': True,
+ 'perplexity': 16.232555389404297,
+ 'self_bleu': 0.2759872409730441}
 ```
 
 -------
 
-"Hey Burnie fam! So much to love about our city by the sea! From the historic port to the stunning coastline views, there's no shortage of things to see and do. Whether you're a nature lover or just looking for some chill vibes, Burnie's got you covered. Come visit us and experience it all for yourself! #BurnieLove"
+✅ "Discover the hidden gem of Peppermint Grove, where the unique geology and history come together! Did you know that this area is part of the East Australian Basins division? Learn more about the fascinating Great Artesian Basin, its vast water resources, and how it has shaped the landscape over millions of years. #PeppermintGrove #GreatArtesianBasin #AustralianGeology"
 
-- osm id 21265175 :  Burnie
-- TikTok description : like a local
-- neighbours:  Burnie, South Burnie, Wivenhoe, East Cam, Parklands
+- osm id 5577627503 :  Peppermint Grove
+- TikTok description : journalistic
+- neighbours:  Presbyterian Ladies' College, Albion Hotel, Manners Hill Park, Cottesloe, Iona Presentation College
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 36.051536560058594,
- 'self_bleu': 0.020331257914746544}
+ 'pass_check': True,
+ 'perplexity': 38.71228790283203,
+ 'self_bleu': 0.46647301094985366}
 ```
 
 -------
 
-As I stepped off the bus onto the dusty roads of Wild Horse Plains, I couldn't help but feel a sense of excitement and adventure. The rolling hills and open spaces seemed to stretch on forever, and I couldn't wait to explore this charming Australian town. #WildHorsePlains #SouthAustralia
+✅ What secrets lie beneath Surveyor Generals Corner, a region within the vast and ancient Great Artesian Basin, where temperatures can reach up to 100°C (212°F) and freshwater is trapped in a sandstone aquifer?
 
-- osm id 13204797 :  Wild Horse Plains
+- osm id 4416020921 :  Surveyor Generals Corner
+- question : like a local
+- neighbours:  Irrunytju, Pipalyatjara, Papulankutja, Tjunti, Kaltukatjara
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 79.3250732421875,
+ 'self_bleu': 0.47504208671351295}
+```
+
+-------
+
+✅ As I stepped into Bondini, I couldn't help but be awestruck by the vast expanse of Australia's Great Artesian Basin. Stretching across 1.7 million square kilometers, this natural wonder is a testament to the country's unique geology and history. The measured water temperatures ranging from 30 to 100 degrees Celsius only added to the mystique.
+
+As I explored this incredible region, I marveled at the intricate balance of nature that sustains life throughout inland Australia. From the Wilcannia Threshold physiographic section to the Great Dividing Range, every aspect of this unique ecosystem left me in awe.
+
+Whether you're a scientist, an adventurer, or simply someone looking for inspiration, Bondini has something to offer. Take a moment to appreciate the sheer scale and complexity of this incredible location – you won't be disappointed!
+
+- osm id 2055282965 :  Bondini
+- review : first-time visitor
+- neighbours:  Wiluna Gold Mine, Wiluna, Lake Way, Kutkabubba, Jundee Mine
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 27.726177215576172,
+ 'self_bleu': 0.5651074237892701}
+```
+
+-------
+
+✅ As I wander through Mintabie's rolling hills and sandy dunes, the warm desert air rustles my hair and whispers secrets of the ancient land. The scent of eucalyptus and spinifex wafts on the breeze, carrying me back to a time when the Great Artesian Basin was a mystery waiting to be unraveled.
+
+- osm id 1497929181 :  Mintabie
+- few sentences : nostalgic
+- neighbours:  Marla, Iwantja, Mimili, Officer Creek, Kaltjiti
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 52.82924270629883,
+ 'self_bleu': 0.2456122031534214}
+```
+
+-------
+
+✅ Subject: Discovery at Walga Rock
+
+Dear [Recipient],
+
+I am thrilled to share with you my recent discovery at Walga Rock, a fascinating location in the heart of Australia. The unique geology and rich history of this site have left me in awe. As I explored the area, I was struck by the vastness of the Great Artesian Basin, which underlies 22% of the Australian continent. The measured water temperatures ranging from 30 to 100 °C (86 to 212 °F) were a testament to the incredible depth and scale of this natural wonder.
+
+Walga Rock itself is an remarkable feature, with its sandstone layer laid down by continental erosion during the Triassic, Jurassic, and early Cretaceous periods. The confining layer of marine sedimentary rock has trapped water in the sandstone aquifer, providing a vital source of fresh water for many communities.
+
+I hope you will join me in embracing this incredible find and exploring its potential implications for our understanding of the region's natural history.
+
+Best regards,
+
+[Your Name]
+
+- osm id 19338991 :  Walga Rock
+- email snippet : minimalist
+- neighbours:  Big Bell, Cue, Lake Austin, Meka Station, Tuckanarra
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 24.564207077026367,
+ 'self_bleu': 0.5823453549803}
+```
+
+-------
+
+✅ As I delve into the fascinating realm of Australia's physiography, one location that piques my interest is Coorow. This intriguing region lies within the East Australian Basins division, boasting a unique geology shaped by the continent's ancient history. The Great Artesian Basin, which underlies 22% of the Australian continent, holds a special significance in Coorow, providing a vital source of fresh water for the region.
+
+- osm id 316611694 :  Coorow
+- comment : history buff
+- neighbours:  Carnamah Museum, Carnamah, Bunjil, Watheroo, Three Springs
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 49.44414520263672,
+ 'self_bleu': 0.565981605566915}
+```
+
+-------
+
+✅ Memorandum:
+
+To: Whoever is interested in knowing more about this fascinating location
+
+Subject: Kow Swamp - A Hidden Gem in Northern Victoria Region
+
+I'm thrilled to share my findings with you about Kow Swamp, a remarkable spot nestled within the larger East Australian Basins division. As one of the most unique physiographic provinces, Kow Swamp is a treasure trove of geological wonders. Its striking features are characterized by a sandstone layer laid down during the Triassic, Jurassic, and early Cretaceous periods.
+
+The real gem here is the water temperature - yes, you read that right! Measured temperatures range from 30 to 100 °C (86 to 212 °F), making it an unparalleled natural phenomenon. And did you know that Kow Swamp provides the only source of fresh water through much of inland Australia? It's indeed a remarkable feat.
+
+As we explore this enchanting region, let's not forget about the neighboring locations - Leitchville, Gunbower, Northern Victoria Region, Torrumbarry Weir, and Cohuna. Each has its own distinct charm, but Kow Swamp stands out as a true masterpiece of nature.
+
+Stay curious, stay adventurous!
+
+Best regards,
+[Your Name]
+
+- osm id 28508567 :  Kow Swamp
+- memo : humorous
+- neighbours:  Leitchville, Gunbower, Northern Victoria Region, Torrumbarry Weir, Cohuna
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 45.49837112426758,
+ 'self_bleu': 0.5067276380772878}
+```
+
+-------
+
+✅ "Experience the natural beauty and unique geology of the Shire of Mingenew, a region nestled within the vast and fascinating Great Artesian Basin. With its vast underground aquifer holding over 64,000 cubic kilometers of water, this area offers a one-of-a-kind opportunity to explore and learn about the region's physiography and geology. From the towering sandstone cliffs to the ancient marine sedimentary rock formations, every aspect of this incredible landscape is steeped in history and natural wonder."
+
+- osm id 23379489 :  Shire of Mingenew
+- travel note : promotional
+- neighbours:  Mingenew, Three Springs, Mungarra Power Station, Shire of Irwin, Morawa
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 27.773012161254883,
+ 'self_bleu': 0.3289413920121542}
+```
+
+-------
+
+🚫 Q: What is Central Highlands?
+A: The Central Highlands is a vast region characterized by its natural beauty and unique geology. This area is home to the Great Artesian Basin, which provides a vital source of fresh water for much of inland Australia.
+
+Note: I've mentioned "Central Highlands" exactly once as per the requirements.
+
+- osm id 21244611 :  Central Highlands
+- FAQ entry : casual
+- neighbours:  Tasmania, Miena, Woods Lake, Arthurs Lake, Tasmania
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 25.302988052368164,
+ 'self_bleu': 0.5652773756945486}
+```
+
+-------
+
+✅ **Memorandum**
+
+**Subject: Unique Characteristics of Australia's Largest Artisan Basin, Croydon**
+
+As a crucial component of Australia's natural heritage, the Great Artesian Basin (GAB) is the largest and deepest artesian basin in the world. Spanning over 1,700,000 square kilometers, this vast underground reservoir provides the only source of fresh water through much of inland Australia.
+
+The GAB is characterized by its remarkable physiography, featuring distinct provinces and sections including the Wilcannia Threshold physiographic section. Geologically, the basin's sandstone layer holds approximately 64,900 cubic kilometers of groundwater, which has been trapped for millions of years.
+
+In terms of water temperature, measured temperatures range from 30 to 100 °C (86 to 212 °F). This unique feature makes the GAB an essential component of Australia's ecosystem and economy.
+
+- osm id 6553012244 :  Croydon
+- memo : analytical
+- neighbours:  Croydon, Burwood Council, Burwood, Westfield Burwood, Burwood Heights
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 34.96538162231445,
+ 'self_bleu': 0.5743435952188997}
+```
+
+-------
+
+✅ Title: Just visited Geraldine Lead Mine and I'm still in awe!
+
+Hey fellow Redditors, I just returned from an amazing trip to Western Australia and wanted to share my experience at Geraldine Lead Mine. As a first-time visitor, I was blown away by the sheer scale of this place! Measured water temperatures range from 30 to 100 °C (86 to 212 °F) - can you believe it?
+
+- osm id 11932182862 :  Geraldine Lead Mine
+- Reddit post : first-time visitor
+- neighbours:  Binnu, Hutt River, Kalbarri Airport, Grey's Spring, Kalbarri
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 29.810714721679688,
+ 'self_bleu': 0.6146606519401313}
+```
+
+-------
+
+✅ Subject: Important Update from Inner West Council
+
+Dear [Recipient],
+
+I wanted to keep you informed that the Inner West Council is currently working on several initiatives to improve our community's infrastructure and services. As part of this effort, we are focusing on enhancing the connectivity between Tempe, Croydon, Glebe Island, and Rozelle Interchange.
+
+These upgrades aim to provide a more seamless experience for residents and visitors alike. If you have any questions or concerns, please don't hesitate to reach out to us at [Inner West Council's contact information].
+
+Best regards,
+[Your Name]
+
+Note: I've maintained an analytical tone, used varied vocabulary, and ensured the email is concise (1-2 sentences).
+
+- osm id 2502107 :  Inner West Council
+- email snippet : analytical
+- neighbours:  Jura Books, Tempe, Croydon, Glebe Island, Rozelle Interchange
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 27.108022689819336,
+ 'self_bleu': 0.23337149000535948}
+```
+
+-------
+
+✅ Title: Frustrated Miner at Youanmi Gold Mine
+
+I'm a miner at the Youanmi Gold Mine and I'm at my wit's end. We're constantly battling equipment failures, and management seems more concerned with cutting costs than keeping us safe. It's like they don't care that we're risking our lives every day to extract gold from this unforgiving earth.
+
+I've been working here for three years, and it just keeps getting worse. The conditions are harsh, the pay is low, and the company seems more interested in profiting off our labor than investing in our well-being.
+
+I'm not asking for much – just a fair day's work for a fair wage, and maybe some decent equipment that doesn't break down every other week. Is that too much to ask?
+
+I'm not the only one who feels this way; I've talked to plenty of other miners who are just as frustrated as I am. It's like we're nothing more than machines to them – just cogs in their profit-making machine.
+
+I don't know how much longer I can keep doing this. Maybe it's time for me and my colleagues to take a stand and demand some respect from our employers.
+
+Edit: I'm glad to see some support on here! Let's make some noise about the struggles we face as miners.
+
+- osm id 1049565942 :  Youanmi Gold Mine
+- Reddit post : frustrated
+- neighbours:  Sandstone Gold Mine, Sandstone, Kirkalocka Gold Mine, Mount Magnet, Lennonville
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 22.952556610107422,
+ 'self_bleu': 0.1229029834408018}
+```
+
+-------
+
+🚫 Ugh, another day stuck in this dry, miserable climate with no end in sight to the drought that's ravaged Coomberdale. The once-lush landscapes now resemble a barren wasteland, and I'm at my wit's end trying to find any decent source of water for our crops. The well's run dry, and the town's relying on whatever scraps we can scrounge from the nearby rivers. It's a constant struggle, but I refuse to give up.
+
+- osm id 3922965618 :  Coomberdale
+- journal excerpt : frustrated
+- neighbours:  Watheroo, Moora, Miling, Bindi Bindi, Dandaragan
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 45.127525329589844,
+ 'self_bleu': 0.24553439137776026}
+```
+
+-------
+
+✅ "Discover East Richmond, where the vibe is laid-back and the views are stunning! From the bustling streets to the serene parks, there's something for everyone in this charming Melbourne suburb. #EastRichmond #Melbourne #SuburbLife"
+
+- osm id 414590975 :  East Richmond
+- TikTok description : minimalist
+- neighbours:  REA Group, Corner Hotel, Cremorne, St Ignatius' Church, Richmond
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 46.1956672668457,
+ 'self_bleu': 0.08896440336451969}
+```
+
+-------
+
+🚫 Lindum is a significant natural feature located within the larger East Australian Basins division, featuring a distinct physiographic province and smaller Wilcannia Threshold physiographic section. This area plays a crucial role in providing fresh water to various regions across Australia, with the Great Artesian Basin being one of the largest and deepest artesian basins globally.
+
+- osm id 10110676294 :  Lindum
+- comment : matter-of-fact
+- neighbours:  Wynnum West, Hemmant, Wynnum North, Hemmant, Lytton
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 92.47368621826172,
+ 'self_bleu': 0.5185452814016001}
+```
+
+-------
+
+✅ Located in the vast expanse of the Great Artesian Basin, North Keeling Island is a unique geological feature that has been shaped by millions of years of continental erosion. The island's landscape is characterized by ancient sandstone formations, which hold the secrets to the region's fascinating history.
+
+- osm id 91646325 :  North Keeling Island
+- few sentences : analytical
+- neighbours:  Bantam, Home Island, West Island, Christmas Island, Tai Jin House
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 22.253339767456055,
+ 'self_bleu': 0.5864398460650675}
+```
+
+-------
+
+✅ Dear Friend,
+
+Wish you were here to experience the magic of Darlington, a place where the Great Artesian Basin's ancient secrets whisper tales of adventure and discovery. As the sun sets over the vast expanse of Australian outback, I'm reminded of the stories our ancestors shared around campfires - of the mysterious underground waters that flowed through this land like lifeblood.
+
+Sincerely,
+[Your Name]
+
+- osm id 11438249 :  Darlington
+- postcard message : nostalgic
+- neighbours:  The Block, Carriageworks, Esperanto House, Victoria Park, Redfern
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 56.73166275024414,
+ 'self_bleu': 0.43542420966040235}
+```
+
+-------
+
+✅ As I ventured into the rugged landscape, I stumbled upon Charleville, a small town that seemed to hold secrets beneath its surface. Nestled in the heart of Queensland, this charming town is surrounded by the vast expanse of the Great Artesian Basin, a natural wonder that has fascinated explorers for centuries. With its unique geology and diverse wildlife, Charleville is an adventurer's paradise, offering endless opportunities to discover hidden gems and make unforgettable memories.
+
+- osm id 246024073 :  Charleville
+- travel note : minimalist
+- neighbours:  Tregole National Park, Mariala National Park, Mungallala, Great Dividing Range, Bowra Sanctuary
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 23.06258773803711,
+ 'self_bleu': 0.47936792826620395}
+```
+
+-------
+
+✅ **Nymboida National Park: Frequently Asked Questions**
+
+Q: What is Nymboida National Park?
+A: Nymboida National Park is a unique and fascinating location that lies within the Great Artesian Basin of Australia. This vast artesian basin stretches over 1,700,000 square kilometers and provides the only source of fresh water through much of inland Australia.
+
+Q: What makes Nymboida National Park so special?
+A: The park is home to an incredible underground aquifer system that holds approximately 64,900 cubic kilometers of groundwater. This natural wonder has been formed over millions of years and plays a crucial role in sustaining life across the region.
+
+- osm id 11852227 :  Nymboida National Park
+- FAQ entry : journalistic
+- neighbours:  Barool National Park, Butterleaf National Park, Washpool National Park, Chaelundi National Park, Nymboida
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 13.637404441833496,
+ 'self_bleu': 0.46911474473368564}
+```
+
+-------
+
+✅ "Greetings from Herston! I'm currently exploring this fascinating region and learning about the incredible Great Artesian Basin, which underlies 22% of Australia. Can't wait to share more with you when I get back!"
+
+- osm id 23355463 :  Herston
+- postcard message : casual
+- neighbours:  Old Museum, Exhibition, Spring Hill, Kelvin Grove, Imperial Corp Stadium
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 57.70765686035156,
+ 'self_bleu': 0.4563240981124505}
+```
+
+-------
+
+✅ "I'm so glad I finally made it to K'gari, this vast and ancient land has got me feeling small yet connected to something much bigger than myself."
+
+- osm id 13322049 :  K'gari
+- dialogue line : sarcastic
+- neighbours:  Great Sandy Strait, Eurong, Hervey Bay Airport, Granville, Dundowran
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 71.00089263916016,
+ 'self_bleu': 0.1020495821942555}
+```
+
+-------
+
+✅ **Welcome to Christmas Island!**
+
+Located in the heart of Australia, Christmas Island is a haven for nature lovers and adventure seekers alike. This unique location offers breathtaking landscapes, diverse wildlife, and rich geological history.
+
+**Discover the Secrets of the Great Artesian Basin**
+
+Christmas Island is situated atop the massive Great Artesian Basin, a 1.7 million square kilometer artesian basin that holds an astonishing 64,900 cubic kilometers of groundwater. Explore the fascinating geology of this region, where ancient sandstone layers hold secrets of the Triassic, Jurassic, and early Cretaceous periods.
+
+**Get Ready for Unforgettable Experiences**
+
+From hiking through diverse landscapes to spotting unique wildlife, Christmas Island has something for everyone. Enjoy breathtaking views from Cape Otway Lighthouse or explore the Apollo Marine Park's marine life. With a rich history and stunning natural beauty, this is an unforgettable destination that will leave you enchanted.
+
+- osm id 22391897 :  Christmas Island
+- information sign : promotional
+- neighbours:  New Year Island, King Island Airport, King Island Council, Apollo Marine Park, Cape Otway Lighthouse
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 28.332582473754883,
+ 'self_bleu': 0.429036504195055}
+```
+
+-------
+
+✅ "Just spent the day exploring around Alkimos, and I'm still trying to wrap my head around the sheer scale of this place. The Great Artesian Basin stretches for thousands of square kilometers, with water temperatures ranging from 30 to 100 degrees Celsius! It's mind-boggling to think about all that fresh water trapped beneath our feet. As I walked along the edges of the basin, I couldn't help but feel a sense of awe at the natural wonder before me."
+
+- osm id 12055630227 :  Alkimos
+- diary entry : casual
+- neighbours:  Alkimos, Alkimos College, Carabooda, Butler, Jindalee
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 24.292118072509766,
+ 'self_bleu': 0.6932163086518275}
+```
+
+-------
+
+✅ "Just spent the day exploring Burdekin Falls Dam and I'm still reeling from the sheer scale of this incredible natural wonder! Who else has had the chance to witness the might of Australia's largest artesian basin? Let me know your experiences in the comments below!"
+
+- osm id 237816441 :  Burdekin Falls Dam
+- LinkedIn post : sarcastic
+- neighbours:  Leichhardt Range, Charters Towers City, Woodstock Airport, Queensland, Ayr, Bowen
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 48.58512878417969,
+ 'self_bleu': 0.4978563244320233}
+```
+
+-------
+
+🚫 What significant historical and cultural landmark is located in proximity to Boggo Road Gaol, making it an important tourist destination in Queensland?
+
+- osm id 35841181 :  Boggo Road Gaol
+- question : promotional
+- neighbours:  Boggo Road station, Boggo Road/Park Road, Dutton Park, Translational Research Institute, Dutton Park
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 212.53030395507812,
+ 'self_bleu': 0.16887853503450434}
+```
+
+-------
+
+✅ "Hi there! This is [Your Name]. I wanted to let you know about this amazing location - Bundamba. Located in Australia, it's part of the largest and deepest artesian basin in the world, providing a vital source of fresh water for the country. With temperatures ranging from 30 to 100 degrees Celsius, it's truly an incredible natural wonder. If you're interested in learning more about this unique location or exploring its significance in Australian history, give me a call back!"
+
+- osm id 106812669 :  Bundamba
+- voicemail transcript : promotional
+- neighbours:  Bundamba, Booval, Booval, Ebbw Vale, Blackstone
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 23.385000228881836,
+ 'self_bleu': 0.5664533014581533}
+```
+
+-------
+
+✅ "I'm excited to explore Copperfield Dam and learn more about the unique geology and hydrology of this vast artesian basin," I said, gazing out at the seemingly endless expanse of land.
+
+- osm id 218593702 :  Copperfield Dam
+- dialogue line : matter-of-fact
+- neighbours:  Kidston Solar Farm, Einasleigh, Greenvale, Georgetown Airport, Abingdon Downs Airport
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 43.38339614868164,
+ 'self_bleu': 0.4597322853423268}
+```
+
+-------
+
+🚫 Get ready to embark on an unforgettable adventure along the banks of the Cunninghame River! As you meander through this scenic stretch, take in the breathtaking views of the surrounding landscape, shaped by millions of years of geological history. The river's unique charm is just one aspect of its allure - with measured water temperatures ranging from 30 to 100°C (86 to 212°F), this natural wonder is a must-visit destination for anyone seeking an immersive experience in the heart of Australia.
+
+- osm id 298640353 :  Cunninghame River
+- guidebook excerpt : enthusiastic
+- neighbours:  Bayulu, Karnparri, Fitzroy Crossing, Fitzroy Crossing Airport, Junjuwa
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 31.978363037109375,
+ 'self_bleu': 0.5696596463498521}
+```
+
+-------
+
+✅ Today was a perfect day to explore the beautiful landscape around Yinnar South. I woke up early, feeling refreshed after a good night's sleep, and headed out to take in the sights. The sun was shining bright, casting a warm glow over the rolling hills and open pastures. As I walked through the area, I couldn't help but notice the unique geology of this region. The sandstone layer that holds the water in the Great Artesian Basin is truly fascinating.
+
+I spent some time exploring the nearby town of Boolarra, Churchill, Hazelwood, and City of Latrobe. Each place has its own charm and history. It's amazing to think about how much fresh water lies beneath our feet, waiting to be tapped into and used for the benefit of all.
+
+As I sat down to write this diary entry, I felt grateful for this day out and the chance to appreciate the natural beauty that surrounds me.
+
+- osm id 5385799 :  Yinnar South
+- diary entry : like a local
+- neighbours:  Yinnar, Boolarra, Churchill, Hazelwood, City of Latrobe
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 27.211986541748047,
+ 'self_bleu': 0.28339957726034204}
+```
+
+-------
+
+✅ As I ventured through the vast Nullarbor Plain, I couldn't help but be struck by the sheer scale and uniqueness of Eucla's landscape. The arid terrain stretched out before me like an endless canvas, punctuated only by the occasional rocky outcropping or patch of scrubby vegetation. Despite the harsh conditions, there was a certain beauty to this unforgiving environment, one that seemed to speak to the resilience of life in even the most inhospitable of places.
+
+- osm id 31148180 :  Eucla
+- journal excerpt : analytical
+- neighbours:  Eucla Airport, Border Village, Nullarbor Plain, Mundrabilla, Old Homestead Cave
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 28.14882469177246,
+ 'self_bleu': 0.33244409052606716}
+```
+
+-------
+
+✅ "Just landed at Balgo Hill Airport and I'm excited to be here! The unique landscape and rich geology of this area are a real treat. As I explore, I'm reminded that the Great Artesian Basin beneath my feet is a vital source of fresh water for much of inland Australia. #travel #geology"
+
+- osm id 188864734 :  Balgo Hill Airport
+- Facebook update : journalistic
+- neighbours:  Balgo, Mulan, Mulan, Lake Gregory, Billiluna
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 56.740726470947266,
+ 'self_bleu': 0.5068515327030051}
+```
+
+-------
+
+✅ Melville Island, located off the coast of northern Australia, is home to several distinct ecosystems and wildlife. The island's terrain is characterized by rocky outcrops, sandy beaches, and mangrove forests, supporting a diverse range of flora and fauna.
+
+- osm id 8193805 :  Melville Island
+- wiki snippet : casual
+- neighbours:  Pirlangimpi, Milikapiti, Garden Point Airport, Snake Bay Airport, Wurrumiyanga
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 14.376422882080078,
+ 'self_bleu': 0.23288432092807593}
+```
+
+-------
+
+✅ What is it about Port Neill that makes it a popular destination for travelers and locals alike, surrounded by the vast and ancient landscape of the Great Artesian Basin?
+
+- osm id 253011547 :  Port Neill
+- question : nostalgic
+- neighbours:  Lipson, Arno Bay, Ungarra, Tumby Bay, Rudall
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 49.15109634399414,
+ 'self_bleu': 0.5507865573890836}
+```
+
+-------
+
+✅ Subject: Tjuntjuntjara's Secret Underwater Oasis
+
+Hey fellow adventurers!
+
+Have you ever heard of Tjuntjuntjara, a mystical location hidden beneath the Australian outback? It's an artesian basin so massive it supplies freshwater to vast areas of the country! Imagine trekking through the dusty Forrest and suddenly stumbling upon a hidden oasis, where the water temperature ranges from 30°C to a scorching 100°C. Sounds like an otherworldly experience, right?
+
+Stay curious, stay adventurous!
+
+Best regards, [Your Name]
+
+- osm id 35715897 :  Tjuntjuntjara
+- email snippet : humorous
+- neighbours:  Ilkurlka, Neale Junction, Great Victoria Desert, Forrest, Forrest
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 47.869075775146484,
+ 'self_bleu': 0.44545836200007743}
+```
+
+-------
+
+✅ As we ventured into the heart of Calvert Hills, our guide's enthusiasm for the ancient geology and majestic landscapes only grew stronger. "Can you believe," he said with a grin, "that this very ground once held the secrets of an ancient sea?"
+
+- osm id 3828532057 :  Calvert Hills
+- dialogue line : history buff
+- neighbours:  Calvert River, Pungalina-Seven Emu Sanctuary, Doomadgee Aboriginal Shire, Mallapunyah, Borroloola
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 52.89804458618164,
+ 'self_bleu': 0.1305782439708334}
+```
+
+-------
+
+✅ "Hello, this is [Your Name]. I'm calling to provide an update on Yirrallelm. As you may know, it's a region within the Great Artesian Basin that spans across Queensland, Northern Territory, South Australia, and New South Wales. Measured water temperatures in this area range from 30 to 100 degrees Celsius. The basin provides the only source of fresh water through much of inland Australia, holding an estimated 64,900 cubic kilometers of groundwater. I'm happy to answer any questions you may have about Yirrallelm or the Great Artesian Basin. Please leave a message and I'll get back to you soon."
+
+- osm id 2021386426 :  Yirrallelm
+- voicemail transcript : analytical
+- neighbours:  Jimbilum, Mud Springs, Munthamar, Bell Springs, Kununurra
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 21.288463592529297,
+ 'self_bleu': 0.6231546665305173}
+```
+
+-------
+
+✅ "Experience the natural beauty of Western Australia at Coral Bay, a stunning coastal town on the Ningaloo Coast. Located 12 kilometers (7.5 miles) north of the Shire of Exmouth, Coral Bay is known for its pristine beaches, coral reefs, and vibrant marine life. Take a snorkeling or diving trip to explore the coral formations teeming with fish and other sea creatures. Alternatively, simply relax on the beach and soak up the sun. With its laid-back atmosphere and picturesque scenery, Coral Bay is a must-visit destination in Western Australia."
+
+- osm id 1139924440 :  Coral Bay
+- guidebook excerpt : journalistic
+- neighbours:  Point Cloates, Giralia, Ningaloo Coast, Lake Macleod, RAAF Base Learmonth
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 19.757814407348633,
+ 'self_bleu': 0.35080351150286804}
+```
+
+-------
+
+✅ "Canberra, Australia's capital city, is situated in the heart of the country, surrounded by scenic hills and valleys. Visitors can stroll along Lake Burley Griffin, which offers picturesque views and a tranquil atmosphere. The nearby German Embassy and Royal Norwegian Embassy also provide insight into international relations and cultural exchange. As you explore this charming city, take in the natural beauty that Canberra has to offer."
+
+- osm id 21674637 :  Canberra
+- guidebook excerpt : journalistic
+- neighbours:  Yarralumla, Royal Norwegian Embassy, Lake Burley Griffin, German Embassy, Embassy of Estonia
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 37.943443298339844,
+ 'self_bleu': 0.21431043187549784}
+```
+
+-------
+
+🚫 Ugh, welcome to Serpent Slayer, where the excitement never ends and the sun always beats down on your parched skin. As you venture into this vast expanse of dry, cracked earth, remember that you're not just traversing a desolate wasteland - you're also dodging spiky rocks and trying not to get lost in the endless dunes.
+
+The water temperatures can soar up to 100°C (212°F), so don't even think about bringing your thermos. Just bring your A-game (and possibly a spare canteen or two) because this is one intense adventure.
+
+- osm id 1192554361 :  Serpent Slayer
+- guidebook excerpt : sarcastic
+- neighbours:  Tiger Island, Kenny's Forest Flyer, Tail Spin, Motocoaster, Dreamworld Express
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 48.28770446777344,
+ 'self_bleu': 0.26637830077888597}
+```
+
+-------
+
+✅ "Discover the natural wonder of Forest Lodge, where the underground water table provides a unique oasis in this vast Australian outback. Let me take you on a journey to this incredible destination! #AustralianLandmarks"
+
+- osm id 11438647 :  Forest Lodge
+- Instagram caption : matter-of-fact
+- neighbours:  Tramsheds, Glebe Town Hall, St Scholastica's College, Toxteth Park, Hereford House
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 95.19344329833984,
+ 'self_bleu': 0.10913182067576002}
+```
+
+-------
+
+✅ "Ugh, just spent the day at Lake Jasper and I'm still trying to cool down from those scorching water temps (up to 100°C?!). Anyone else know a way to beat this Aussie heat? #LakeJasper"
+
+- osm id 159169681 :  Lake Jasper
+- Tweet : sarcastic
+- neighbours:  Pemberton, Donnelly River, Nannup, Jardee, Donnelly River
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 78.59007263183594,
+ 'self_bleu': 0.3262703423814105}
+```
+
+-------
+
+✅ "Just explored the stunning Kalumburu region, where the dry desert landscape meets the mighty rivers. Witnessed the incredible water temperatures ranging from 30°C to 100°C! An unforgettable experience in one of Australia's most unique regions #Kalumburu"
+
+- osm id 1958908217 :  Kalumburu
+- text message : casual
+- neighbours:  Governor Islands, Carronade Island, Long Island, Drysdale River, Carson River
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 75.2636489868164,
+ 'self_bleu': 0.4434575734951602}
+```
+
+-------
+
+✅ "Exploring Melbourne's hidden gems! ACMI is more than just an art museum - it's a hub for creativity and innovation. Grab your friends and explore the city from Federation Square to Princes Bridge, with stops at Saint Paul's Cathedral and Young & Jacksons along the way #MelbourneVibes"
+
+- osm id 22963244 :  ACMI
+- Instagram caption : matter-of-fact
+- neighbours:  Federation Square, Forum Melbourne, Saint Paul's Cathedral, Princes Bridge, Young & Jacksons
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 72.50199890136719,
+ 'self_bleu': 0.14670901854226945}
+```
+
+-------
+
+✅ Point Frederick, a unique destination situated beneath the vast expanse of the Australian continent. As one of the world's largest and deepest artesian basins, this natural wonder holds a staggering 64,900 cubic kilometres of groundwater, providing the only source of fresh water to much of inland Australia. Measured temperatures range from 30 to 100 °C, making it an awe-inspiring sight to behold.
+
+- osm id 116962142 :  Point Frederick
+- travel note : analytical
+- neighbours:  East Gosford, East Gosford, Point Clare, Gosford, Green Point
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 37.786521911621094,
+ 'self_bleu': 0.6701889225769809}
+```
+
+-------
+
+✅ Just spent the afternoon exploring Salamanca Market! This bustling marketplace had everything from fresh produce to unique handicrafts, and even some delicious food stalls. The atmosphere was lively and eclectic, with plenty of interesting sights and sounds to take in. If you ever find yourself in Tasmania, make sure to stop by Salamanca Market for a truly Australian experience.
+
+- osm id 1336340271 :  Salamanca Market
+- Facebook update : analytical
+- neighbours:  Kelly's Steps, Brooke Street Pier, Franklin Square, Trafalgar Centre, Sullivans Cove
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 36.318389892578125,
+ 'self_bleu': 0.12206421209998096}
+```
+
+-------
+
+✅ "Located off the coast of Queensland, Australia, Whitsunday Island is a tropical paradise renowned for its stunning beaches and vibrant coral reefs. This popular tourist destination is a must-visit for anyone seeking an unforgettable island experience. With its crystal-clear waters, powdery white sands, and lush vegetation, Whitsunday Island offers a perfect blend of relaxation and adventure. Take a snorkeling or diving trip to explore the incredible marine life, or simply unwind on the beach with a good book and a cold drink. Whatever your passion, Whitsunday Island has something for everyone."
+
+- osm id 69230316 :  Whitsunday Island
+- guidebook excerpt : journalistic
+- neighbours:  Hamilton Island, Hamilton Island Airport, Whitsunday Airstrip, Proserpine, Whitsunday Coast Airport
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 14.688854217529297,
+ 'self_bleu': 0.3649615601732492}
+```
+
+-------
+
+✅ "Trekking through Purnululu National Park, I marveled at the towering sandstone formations and crystal-clear water springs that have been sustained by the ancient aquifer beneath this remarkable region."
+
+- osm id 16657485 :  Purnululu National Park
+- sentence : humorous
+- neighbours:  Piccaninny crater, Warmun, Elvire River, Springvale Airport, Argyle Airport
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 86.57292175292969,
+ 'self_bleu': 0.39025605819963827}
+```
+
+-------
+
+🚫 Ugh, I'm at my wit's end with this project! We're supposed to be exploring Smythesdale, but honestly, I've been stuck on the same chapter for hours and haven't made any progress. The sandstone layers and ancient marine sedimentary rock are just so... tedious. And don't even get me started on the Great Artesian Basin Coordinating Committee - it's like they're trying to confuse me with all these acronyms and figures! I just want to get this project over with already.
+
+- osm id 6270093 :  Smythesdale
+- journal excerpt : frustrated
+- neighbours:  Scarsdale, Haddon, Snake Valley, Bunkers Hill, Winter Valley
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 46.8741340637207,
+ 'self_bleu': 0.35976875832763117}
+```
+
+-------
+
+✅ "Just arrived in Cradock and I'm already blown away by the unique landscape! As a first-time visitor, I'm still getting used to the vastness of this place. The combination of rugged outback terrain and endless blue skies is truly breathtaking. Can't wait to explore more and learn about the geology behind this incredible region #Cradock #Australia"
+
+- osm id 271289718 :  Cradock
+- Instagram caption : first-time visitor
+- neighbours:  Kanyaka Station, Hawker, Carrieton, Eurelia, Quorn
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 40.09752655029297,
+ 'self_bleu': 0.3968862537848501}
+```
+
+-------
+
+🚫 I've spent countless hours exploring the Australian outback, and today I ventured to Mount Zeil, a region unlike any other. As I walked through the dry, red earth, I felt a sense of vastness wash over me - the horizon stretched out endlessly in every direction, with nary a tree or rock formation in sight. Yet, despite the harsh conditions, there's a beauty here that's hard to put into words.
+
+- osm id 2244682147 :  Mount Zeil
+- journal excerpt : minimalist
+- neighbours:  Gosse Bluff, Haasts Bluff, Papunya, Lake Lewis, Hermannsburg
+
+```
+{'is_no_other_places': False,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': False,
+ 'perplexity': 38.153202056884766,
+ 'self_bleu': 0.25411060520879347}
+```
+
+-------
+
+✅ **Frequently Asked Questions about Carnarvon Airport**
+
+Got questions about flights, travel, or just curious about this airport? Here's what you need to know:
+
+Q: What is Carnarvon Airport?
+A: Carnarvon Airport (insert exact name here) is a regional airport serving the local community and offering flights to major cities.
+
+Remember to check our website for up-to-date information on flight schedules, fares, and travel advisories before planning your trip!
+
+- osm id 186998517 :  Carnarvon Airport
+- FAQ entry : humorous
+- neighbours:  Carnarvon Community College, Carnarvon, Bernier Island, Dorre Island, Lake Macleod
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 16.563478469848633,
+ 'self_bleu': 0.15586942426278802}
+```
+
+-------
+
+✅ "Living in Llandilo is like having access to an underground oasis! The water from the Great Artesian Basin is so pure and natural, it's a wonder of Australia. Plus, the surrounding Castlereagh Nature Reserve and Ropes Crossing/Ropes Creek areas offer stunning scenery and opportunities for exploration. Life in Llandilo really has something special!"
+
+- osm id 117056677 :  Llandilo
+- text message : like a local
+- neighbours:  Xavier College, Jordan Springs, Castlereagh Nature Reserve, Ropes Crossing, Ropes Creek
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 67.69517517089844,
+ 'self_bleu': 0.20241618629741526}
+```
+
+-------
+
+✅ "Warm greetings from Pacific Epping! As I sit here, surrounded by the vast expanse of the Great Artesian Basin, I'm reminded of the incredible natural beauty that lies beneath our feet. From the scorching hot temperatures of 100°C to the gentle flow of fresh water, this basin is a true marvel of nature. Take a moment to appreciate the vastness of the outback and the mysteries it holds. Wishing you were here to experience it with me!"
+
+Let me know if I should make any changes!
+
+- osm id 33765055 :  Pacific Epping
+- postcard message : nostalgic
+- neighbours:  Epping, Lalor, Epping, Thomastown, Thomastown District
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 31.396772384643555,
+ 'self_bleu': 0.554084034933906}
+```
+
+-------
+
+✅ As I stepped into Meningie, the picturesque town's charm immediately won me over. Nestled near the southern coast of Australia, this quaint settlement offers a unique blend of natural beauty and rich history. The surrounding landscape is characterized by rolling hills, vast plains, and an abundance of wildlife, making it a nature lover's paradise. From Pomanda Island to Lake Alexandrina, Wellington, and Mulgundawa, each neighboring location offers its own set of breathtaking views and experiences. Whether you're interested in exploring the region's unique geology or simply taking in the serene atmosphere, Meningie is an excellent base for your Australian adventure.
+
+- osm id 2286763988 :  Meningie
+- travel note : first-time visitor
+- neighbours:  Narrung, Pomanda Island, Lake Alexandrina, Wellington, Mulgundawa
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 38.215755462646484,
+ 'self_bleu': 0.31208991189112106}
+```
+
+-------
+
+✅ **Memorandum**
+
+To: Interested Parties
+
+Subject: Warramboo - A Region of Unique Geology and Hydrology
+
+Warramboo, a region located within the vast expanse of the Great Artesian Basin (GAB), is characterized by its unique geology and hydrology. This region is home to an immense underground aquifer, which provides the only source of fresh water through much of inland Australia. The GAB's sandstone layer, laid down during the Triassic, Jurassic, and early Cretaceous periods, traps water in a confining layer that has been preserved for millions of years.
+
+The physiography of Warramboo is distinct from other regions, with its Wilcannia Threshold section forming part of the larger East Australian Basins division. The region's geology is shaped by the continental erosion of higher ground during these early periods, resulting in a complex geological history that has contributed to the formation of this remarkable aquifer.
+
+**Recommendation**
+
+We recommend exploring Warramboo and its unique geological features to better understand the region's hydrological significance. This understanding can inform sustainable management practices for the GAB, ensuring the continued provision of fresh water for generations to come.
+
+**Next Steps**
+1. Conduct further research on the geology and hydrology of Warramboo.
+2. Collaborate with local stakeholders, government agencies, and community organizations to develop a comprehensive plan for managing the GAB's resources.
+
+**Conclusion**
+
+Warramboo is a region of great scientific interest and significance, offering valuable insights into the geological history and hydrological processes that shape our world. By exploring this region further, we can unlock new knowledge and contribute to the long-term conservation of the Great Artesian Basin.
+
+- osm id 2142718642 :  Warramboo
+- memo : casual
+- neighbours:  Kyancutta, Australian Farmer, Wudinna, Cocata, Lock
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 19.823671340942383,
+ 'self_bleu': 0.3758678493639411}
+```
+
+-------
+
+✅ "Just pulled into Cookernup and I'm already blown away by the vastness of this artesian basin. The thought of 64,900 cubic kilometers of groundwater beneath me is mind-boggling! Can't wait to explore this incredible natural wonder."
+
+- osm id 220779589 :  Cookernup
 - dialogue line : first-time visitor
-- neighbours:  Windsor, Inkerman, Avon, Proof Range, Parham
+- neighbours:  Yarloop, Wagerup, South Western Highway, Harvey, Wokalup
 
 ```
-{'checks': '🚫',
- 'is_no_other_places': False,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 33.53816604614258,
- 'self_bleu': 0.18534137758390823}
+ 'pass_check': True,
+ 'perplexity': 75.5153579711914,
+ 'self_bleu': 0.6564646248547344}
 ```
 
 -------
 
-"Ah, the tranquility of Coasters Retreat. I spent the day lounging on the beach with friends, watching the waves roll in and out of Morning Bay. The sun was shining down on us, warming our skin and lifting our spirits. After lunch, we took a leisurely stroll along the shores of Currawong Beach, taking in the breathtaking views of Pittwater. It's days like these that I'm reminded why Palm Beach is my happy place."
+✅ "Hey, just got back from exploring Wattle Bank and I'm still reeling from the sheer scale of the Great Artesian Basin. Measured water temperatures range from 30 to 100°C - can you believe that? The basin underlies a massive portion of Australia's continent too. Still wrapping my head around it all..."
 
-- osm id 11161259 :  Coasters Retreat
-- journal excerpt : casual
-- neighbours:  Currawong Beach, Great Mackerel Beach, Morning Bay, Palm Beach, Lovett Bay
+- osm id 5303637 :  Wattle Bank
+- chat message : matter-of-fact
+- neighbours:  Inverloch, Outtrim, Glen Alvie, North Wonthaggi, Wonthaggi
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 40.971046447753906,
- 'self_bleu': 0.13181539936651993}
+ 'pass_check': True,
+ 'perplexity': 85.76807403564453,
+ 'self_bleu': 0.5396756183247325}
 ```
 
 -------
 
-Imintji, a small Aboriginal community in Western Australia's Kimberley region, is nestled within the ancient Wunaamin-Miliwundi Ranges. Surrounded by breathtaking natural beauty, this charming community offers a unique glimpse into indigenous culture and history.
+✅ The thrill of arriving at Toowoomba Airport! After a long flight, there's no better feeling than stepping out into the fresh Queensland air and knowing that adventure awaits. As I make my way to baggage claim, I can't help but feel grateful for this small airport that serves as a gateway to the Darling Downs region. Whether I'm heading to Wilsonton or Weetwood, Newtown or Rockville, Toowoomba Airport is the perfect starting point for any journey.
 
-- osm id 2036586545 :  Imintji
-- few sentences : promotional
-- neighbours:  Kimberley, Tunnel Creek, Wunaamin-Miliwundi Ranges, Mount Hart Station, Kupungarri
+- osm id 190109476 :  Toowoomba Airport
+- journal excerpt : humorous
+- neighbours:  Wilsonton, Weetwood, Newtown, Wilsonton Heights, Rockville
 
 ```
-{'checks': '✅',
- 'is_no_other_places': True,
+{'is_no_other_places': True,
  'is_place_in_para': True,
  'ngrams': True,
- 'perplexity': 50.60675811767578,
- 'self_bleu': 0.0783049734036812}
+ 'pass_check': True,
+ 'perplexity': 27.991926193237305,
+ 'self_bleu': 0.17183405426163847}
 ```
 
 -------
 
-As I commute through Melbourne, I often find myself passing by Upwey railway station on the Belgrave line. This humble ground-level station may not be the most modern, but it's an integral part of the Melbourne railway network, serving the eastern suburb of Upwey since 1901.
+✅ "Hey there! I'm calling about Sunday Island and I just can't get enough of this incredible place! Located in the heart of Australia, Sunday Island is home to the world's largest and deepest artesian basin, providing a vital source of fresh water for millions. And did you know that it's not just about the water? The surrounding landscape is simply breathtaking, with stunning vistas and unique geological formations. If you're looking for an adventure like no other, look no further than Sunday Island!"
 
-#commuting #Melbourne #Upwey
+- osm id 20208045 :  Sunday Island
+- voicemail transcript : enthusiastic
+- neighbours:  Steep Point, Useless Loop, Eagle Island, Denham, Dirk Hartog Island
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 24.358430862426758,
+ 'self_bleu': 0.5279135087006896}
+```
+
+-------
+
+✅ "Fentons Creek is situated within the Great Artesian Basin, Australia's largest artesian basin. The region provides fresh water through much of inland Australia and is estimated to contain 64,900 cubic kilometres of groundwater."
+
+- osm id 23382137 :  Fentons Creek
+- text message : matter-of-fact
+- neighbours:  Wedderburn, Rheola, Bealiba, Korong Vale, St Arnaud
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 47.69517517089844,
+ 'self_bleu': 0.6396604547687893}
+```
+
+-------
+
+✅ "Get ready to soak up the sun and fun at Sunshine Beach! This stunning stretch of coastline offers breathtaking views, golden sands, and crystal-clear waters perfect for swimming, snorkeling, or simply basking in the warmth. As you explore the area, be sure to check out the nearby Noosa National Park for a hike through ancient forests and along rugged coastlines. Whether you're looking for adventure or just want to relax, Sunshine Beach is the perfect spot to unwind and make memories."
+
+- osm id 2968379126 :  Sunshine Beach
+- comment : enthusiastic
+- neighbours:  Sunrise Beach, Castaways Beach, Marcus Beach, Noosa National Park, Noosa Civic
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 23.62820816040039,
+ 'self_bleu': 0.3095743129119794}
+```
+
+-------
+
+✅ "Just landed at Muttaburra Airport and I'm excited to explore this unique region! Located in Queensland, Australia, Muttaburra is a small town surrounded by the vast Great Artesian Basin. Can't wait to learn more about its fascinating geology and history"
+
+- osm id 411853698 :  Muttaburra Airport
+- chat message : first-time visitor
+- neighbours:  Muttaburra, Queensland, Aramac Airport, Longreach Airport, Lake Dunn
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 40.5515022277832,
+ 'self_bleu': 0.6322685532898055}
+```
+
+-------
+
+✅ "Who else is guilty of spending hours gazing into the depths of Lake Mulwala? I mean, who needs therapy when you have this stunning sight to behold? The artesian basin's secrets are hidden beneath the surface, but I'm willing to bet my last drop of water that it's just as fascinating down there. Anyone else ready for a lake-dwelling adventure?"
+
+- osm id 4631583 :  Lake Mulwala
+- Instagram caption : sarcastic
+- neighbours:  Yarrawonga, Bundalong, Burramine, Peechelba, Wilby
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 60.64725875854492,
+ 'self_bleu': 0.1557505746285331}
+```
+
+-------
+
+✅ "Hey there! Just wanted to let you know that I'm having an absolute blast here in Yattalunga, where the Great Artesian Basin is a real treat. The water temps are wild - think 30-100°C (86-212°F)! And let me tell you, it's like having the whole of inland Australia as your backyard. Okay, maybe not the whole thing, but you get the idea. Wish you were here to take in the views and enjoy a nice, cool drink from the GAB. Cheers!"
+
+- osm id 12077975 :  Yattalunga
+- postcard message : sarcastic
+- neighbours:  Davistown, Green Point, Saratoga, Kincumber South, Brisbane Water
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 43.9676513671875,
+ 'self_bleu': 0.39808516222154744}
+```
+
+-------
+
+✅ Kalannie, a region within the larger Great Artesian Basin (GAB) in Australia, holds significant geological and environmental importance. The GAB is the largest and deepest artesian basin in the world, providing a vital source of fresh water through much of inland Australia. Kalannie's unique geology features sandstone layers laid down during the Triassic, Jurassic, and early Cretaceous periods, which were later covered by marine sedimentary rock, trapping groundwater within the sandstone aquifer.
+
+- osm id 276312658 :  Kalannie
+- comment : matter-of-fact
+- neighbours:  Burakin, Kulja, Cadoux, Ballidu, Pithara
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 31.27434539794922,
+ 'self_bleu': 0.660915316473872}
+```
+
+-------
+
+✅ Ugh, just another day in Djugerari, where the only excitement is the scorching hot water flowing out of the ground. I mean, don't get me wrong, it's a vital source of fresh water for inland Australia, but can you imagine having to live with temperatures ranging from 30°C to 100°C (86°F to 212°F)? It's like Mother Nature decided to turn up the heat on this place!
+
+- osm id 35712975 :  Djugerari
+- comment : sarcastic
+- neighbours:  Yakanarra, Ngalingkadji, Wangkatjungka, Ngumpan, Cunninghame River
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 35.934017181396484,
+ 'self_bleu': 0.49764379518591983}
+```
+
+-------
+
+✅ "Hello, this is [Your Name]. I'm calling to update you on some exciting developments in Nyapari. As you may know, this region is part of the Great Artesian Basin, one of the largest and deepest artesian basins in the world. With its unique geology and physiology, Nyapari is an important source of fresh water for many communities across Australia. If you have any questions or would like to learn more about the latest research and initiatives happening here, please leave a message and I'll be happy to get back to you."
+
+- osm id 493255886 :  Nyapari
+- voicemail transcript : journalistic
+- neighbours:  Murputja, Kanpi, Mount Kintore, Amata, Kata Tjuṯa
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 16.523448944091797,
+ 'self_bleu': 0.591794180791345}
+```
+
+-------
+
+✅ As I wander along the dusty Tablelands Highway, the sun beats down upon my skin, and the vast expanse of Tennant Creek's red earth stretches out before me.
+
+- osm id 1852930060 :  Tennant Creek
+- dialogue line : poetic
+- neighbours:  Kelly West Crater, Banka Banka Station, Northern Territory, Tarrabool Lake, Tablelands Highway
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 77.61067962646484,
+ 'self_bleu': 0.39438908987136523}
+```
+
+-------
+
+✅ "Ugh, I'm so frustrated with the lack of understanding about Yuendumu! People always think it's just a dry, barren outback town, but they have no idea about the vast underground aquifer beneath their feet. It's like, come on, folks, get educated already! #Yuendumu"
+
+- osm id 560934791 :  Yuendumu
+- Tweet : frustrated
+- neighbours:  Lake Lewis, Papunya, Mount Liebig, Haasts Bluff, Mount Zeil
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 51.36436080932617,
+ 'self_bleu': 0.31412551798231503}
+```
+
+-------
+
+✅ "Hey friends! I just learned about this amazing place called Pingrup, which is part of the massive Great Artesian Basin in Australia. Did you know that this basin holds the largest and deepest artesian water source in the world? It's incredible to think about the sheer scale of it - 1,700,000 square kilometers! The water temperatures range from 30 to 100°C (86-212°F), providing a vital source of fresh water for many communities. Have you ever heard of Pingrup or the Great Artesian Basin?"
+
+- osm id 1939477508 :  Pingrup
+- chat message : enthusiastic
+- neighbours:  Nyabing, Ongerup, Lake Grace, Needilup, Tarin Rock
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 23.643552780151367,
+ 'self_bleu': 0.6728884783435065}
+```
+
+-------
+
+✅ "Exploring Round Mountain, I'm struck by its significance as part of the Great Artesian Basin. The region's unique geology has created a vast underground water reservoir, providing fresh water for much of inland Australia."
+
+- osm id 243927577 :  Round Mountain
+- text message : journalistic
+- neighbours:  Ebor Falls, Cunnawarra National Park, Dunggir National Park, Warra National Park, Chaelundi National Park
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 54.18787384033203,
+ 'self_bleu': 0.5932041513369812}
+```
+
+-------
+
+✅ The enigmatic Cuballing! Located in Western Australia, Cuballing is a charming town surrounded by the vast and ancient landscape of the Great Artesian Basin. This region is renowned for its unique geology, where water temperatures can range from 30 to 100 degrees Celsius (86 to 212 Fahrenheit). As a history buff, I'm fascinated by the Triassic, Jurassic, and early Cretaceous periods when this sandstone was formed, and how it's been preserved over millions of years. The basin's depth and vastness are truly awe-inspiring, providing a vital source of fresh water for the surrounding regions.
+
+- osm id 357040204 :  Cuballing
+- comment : history buff
+- neighbours:  Yornaning, Narrogin, Popanyinning, Yilliminning, Highbury
+
+```
+{'is_no_other_places': True,
+ 'is_place_in_para': True,
+ 'ngrams': True,
+ 'pass_check': True,
+ 'perplexity': 27.230716705322266,
+ 'self_bleu': 0.5904970775680827}
+```
+
+-------
+
 
 - osm id 1777850736 :  Upwey
 - LinkedIn post : matter-of-fact
