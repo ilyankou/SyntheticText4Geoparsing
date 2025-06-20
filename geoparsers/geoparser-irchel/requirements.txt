@@ -1,0 +1,9 @@
+geoparser
+fastapi
+uvicorn
+pydantic
+transformers
+nltk
+torch
+hf_xet
+httpx
