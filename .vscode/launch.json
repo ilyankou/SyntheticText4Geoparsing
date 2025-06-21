@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "geoparser-irchel debug_main.py",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/geoparsers/geoparser-irchel/debug/debug_main.py",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/geoparsers/geoparser-irchel"
+      },
+      "pythonPath": "${workspaceFolder}/geoparsers/geoparser-irchel/venv/bin/python"
+    }
+  ]
+}

@@ -38,8 +38,8 @@ async def geoparse(text: Text):
             parsed_location = toponym.location
 
             if parsed_location:
-                location = Location(geonameid=location["geonameid"], placename=location["name"],
-                                     placetype=location["feature_type"], longitude=location["longitude"], latitude=location["latitude"],
+                location = Location(geonameid=parsed_location["geonameid"], placename=parsed_location["name"],
+                                     placetype=parsed_location["feature_type"], longitude=parsed_location["longitude"], latitude=parsed_location["latitude"],
                                       start_char=0, end_char=0, confidence_score=toponym.score)
                 
                 locations.locations.append(location)
