@@ -4,18 +4,18 @@ ARG port=12000
 ENV PORT $port
 RUN echo $port
 
-WORKDIR /app
+WORKDIR /src
 
 # Copy requirements.txt before installing
-COPY requirements.txt /app/
+COPY requirements.txt /src/
 
 # Copy and install requirements
 RUN pip install -r requirements.txt
 RUN python -m geoparser download geonames
 
 # Copy the script and data into the container
-COPY app /app/
+COPY app /src/app/
 
 # Command to run the FastAPI application using uvicorn
-CMD uvicorn main:app --host 0.0.0.0 --port $PORT --reload
+CMD uvicorn app.main:app --host 0.0.0.0 --port $PORT --reload
 

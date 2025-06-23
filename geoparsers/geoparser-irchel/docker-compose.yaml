@@ -5,8 +5,10 @@ services:
       context: .
       args:
         port: ${PORT_GEOPARSER_IRCHEL:-12000}
+    environment:
+      - PORT=${PORT_GEOPARSER_IRCHEL:-12000}
     image: geoparser-irchel
     volumes:
-      - ./app/:/app
+      - .:/src
     ports:
       - ${PORT_GEOPARSER_IRCHEL:-12000}:${PORT_GEOPARSER_IRCHEL:-12000}

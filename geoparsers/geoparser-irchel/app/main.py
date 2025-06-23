@@ -26,8 +26,9 @@ class Location(BaseModel):
 class ParsedLocations(BaseModel):
     locations: List[Location]
 
+sample_text = Text(text="Berlin is the capital of Germany.")
 @app.post("/geoparse", response_model=ParsedLocations)
-async def geoparse(text: Text):
+def geoparse(text: Text = sample_text):
     geoparser = Geoparser()
 
     docs = geoparser.parse([text.text])
@@ -45,3 +46,6 @@ async def geoparse(text: Text):
                 locations.locations.append(location)
     
     return locations
+
+if __name__ == "__main__":
+    uvicorn.run(app, host="0.0.0.0", port=8000)

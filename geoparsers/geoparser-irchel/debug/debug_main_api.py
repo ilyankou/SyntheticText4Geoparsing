@@ -1,12 +1,7 @@
 import requests
 
-import os
-from dotenv import load_dotenv
-# Load environment variables from .env file
-env_path = os.path.join(os.path.dirname(__file__), '..', '.env')
-load_dotenv(dotenv_path=env_path)
-PORT = int(os.getenv("PORT_GEOPARSER_IRCHEL", 12000))  
-BASE_URL = os.getenv("BASE_URL_GEOPARSER_IRCHEL", f"http://localhost:{PORT}")
+PORT = 8000
+BASE_URL = f"http://localhost:{PORT}"
 
 def debug_heartbeat():
     response = requests.get(f"{BASE_URL}/heartbeat")
