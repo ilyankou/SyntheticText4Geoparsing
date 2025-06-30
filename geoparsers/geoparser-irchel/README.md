@@ -1,3 +1,9 @@
+# Requirements
+
+- Docker & Docker Compose installed
+
+- Optionally: Visual Studio Code as IDE
+
 # Setup Debugging of API in VSC
 
 1.  Run the container

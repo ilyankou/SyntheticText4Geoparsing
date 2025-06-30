@@ -1,30 +1,17 @@
 from fastapi import FastAPI
-from typing import List
-from pydantic import BaseModel
 from geoparser import Geoparser
 import uvicorn
+
+import os
+import sys
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+from app.models import Text, Location, ParsedLocations
 
 app = FastAPI()
 
 @app.get("/heartbeat")
 def heartbeat():
     return {"status": "alive"}
-
-class Text(BaseModel):
-    text: str
-
-class Location(BaseModel):
-    geonameid: str
-    placename: str
-    placetype: str
-    longitude: float
-    latitude: float
-    start_char: int
-    end_char: int
-    confidence_score: float
-
-class ParsedLocations(BaseModel):
-    locations: List[Location]
 
 sample_text = Text(text="Berlin is the capital of Germany.")
 @app.post("/geoparse", response_model=ParsedLocations)
