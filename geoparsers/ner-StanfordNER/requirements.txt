@@ -1,0 +1,5 @@
+nltk==3.9.1
+fastapi
+uvicorn
+pydantic
+requests
