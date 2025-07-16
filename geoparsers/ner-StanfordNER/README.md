@@ -95,7 +95,7 @@ if __name__ == "__main__":
 
 # Start the service
 
-To start the service go to the "geoparser-irchel" directory. Then run the following command:
+To start the service go to the "ner-StanfordNER" directory. Then run the following command:
 
 ```sh
 docker compose up -d
@@ -103,7 +103,7 @@ docker compose up -d
 
 # Shut down the service
 
-To shut down the service go to the "geoparser-irchel" directory. Then run the following command:
+To shut down the service go to the "ner-StanfordNER" directory. Then run the following command:
 
 ```sh
 docker compose down
@@ -112,7 +112,3 @@ docker compose down
 # Access the FastAPI
 
 You can access the geoparser-service now under https://localhost:12000/docs
-
-# Additional Information
-
-https://docs.geoparser.app/en/latest/installation.html

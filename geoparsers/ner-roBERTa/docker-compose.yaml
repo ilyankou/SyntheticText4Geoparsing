@@ -1,0 +1,14 @@
+services:
+  ner-roberta:
+    container_name: ner-roberta
+    build:
+      context: .
+      args:
+        port: ${PORT_roBERTa_NER:-12004}
+    environment:
+      - PORT=${PORT_roBERTa_NER:-12004}
+    image: ner-roberta
+    volumes:
+      - .:/src
+    ports:
+      - ${PORT_roBERTa_NER:-12004}:${PORT_roBERTa_NER:-12004}
