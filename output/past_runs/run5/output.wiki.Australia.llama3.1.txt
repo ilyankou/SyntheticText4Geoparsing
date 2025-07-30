@@ -1,0 +1,1501 @@
+- osm id 4416020921: Surveyor Generals Corner
+- FAQ entry: poetic
+- neighbours: Irrunytju, Pipalyatjara
+Checks: 🚫
+
+**Where do the boundaries of South Australia, Western Australia, and the Northern Territory meet?**
+
+In a poignant convergence, the Meeting point for these three states' borders is located at Surveyor Generals Corner, where the vast expanses of Australia's outback come together.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 270275552: Saint Mary Peak
+- postcard message: casual
+- neighbours: 
+Checks: ✅
+
+"Woke up to breathtaking views from the top of Saint Mary Peak! The rugged landscape stretches as far as the eye can see - it's a hiker's paradise"
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 5291769: Newmerella
+- FAQ entry: like a local
+- neighbours: Orbost Airport, Orbost, Marlo, Nowa Nowa, Federal Cave
+Checks: ✅
+
+**FAQ: All You Need to Know About Newmerella**
+
+Looking for a peaceful retreat in regional Australia? Newmerella is the perfect spot! With a population of just 389, this charming town offers a tranquil atmosphere and breathtaking natural scenery. Located near Orbost Airport, you can easily access the surrounding countryside and nearby attractions like Federal Cave, where you can explore ancient limestone formations.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 3020053575: Mount Hack
+- voicemail transcript: nostalgic
+- neighbours: Nepabunna
+Checks: ✅
+
+"Hi there, I'm calling about a trip to visit my mate in Nepabunna. We're planning on making our way up to Mount Hack and taking in the breathtaking views from its summit - can't wait to get out of the city for some fresh air!"
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 32884174: Karrinyup
+- review: enthusiastic
+- neighbours: Perth Bible College, Gwelup, Trigg, North Beach, Innaloo
+Checks: ✅
+
+I've fallen in love with Karrinyup, a charming suburb that offers the perfect blend of tranquility and excitement. As you step into its picturesque streets, you'll discover quaint shops and cafes nestled alongside beautiful parks and gardens, making it an ideal spot for nature lovers and shopaholics alike.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 32620998: Mataranka
+- voicemail transcript: sarcastic
+- neighbours: 
+Checks: ✅
+
+"Hey, it's Jake. I'm in Mataranka and I just had to escape the sweltering heat for an air-conditioned room at the local pub. Let's catch up soon."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 4847861: Taylors Hill
+- question: enthusiastic
+- neighbours: Burnside Heights, Sydenham, Delahey, Kings Park, Caroline Springs
+Checks: ✅
+
+What's the most exciting thing to do in Taylors Hill on a sunny Saturday morning?
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 1966523505: Kunawarritji
+- chat message: enthusiastic
+- neighbours: 
+Checks: ✅
+
+"I'm so excited to share with you my latest adventure! I've been exploring Kunawarritji and it's absolutely breathtaking - the stars at night are incredible!"
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 1977373272: Tjirrkarli
+- travel note: frustrated
+- neighbours: 
+Checks: ✅
+
+I'm still trying to wrap my head around visiting Tjirrkarli - an Aboriginal community in the middle of nowhere. The unforgiving landscape stretches as far as the eye can see, a harsh reminder that I've left civilisation behind.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 5219239: Cowwarr
+- event announcement: frustrated
+- neighbours: Toongabbie, Heyfield, Seaton, Glengarry, Tinamba
+Checks: ✅
+
+**URGENT NOTICE**
+
+Due to the unexpected flooding in Tinamba and Seaton, our scheduled event at Cowwarr has been cancelled until further notice. We apologize for any inconvenience this may cause and will keep you updated on the situation. Please check back with us soon for an update on the new date and time.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 17204197: Arnhem Marine Park
+- event announcement: nostalgic
+- neighbours: Warruwi, North Goulburn Island, Maningrida
+Checks: ✅
+
+"Gather 'round for an unforgettable sunset at the breathtaking Arnhem Marine Park! Join us as we celebrate the beauty and majesty of this incredible marine reserve, where the warm waters lap gently against the rugged coastline. 
+
+(Dates: Late October)
+
+Please note that the event is set to take place in late October, but no specific date has been mentioned. This is a nostalgic and brief announcement to draw attention to the park's natural beauty.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 11269349: Cherrybrook
+- sentence: first-time visitor
+- neighbours: Cherrybrook railway station, Koala Park, Westleigh, Thompsons Corner, Pennant Hills railway station
+Checks: ✅
+
+As I stepped off the train at Cherrybrook, I couldn't help but feel a sense of excitement for my day trip to Koala Park, just a short drive away in nearby Westleigh.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 3803450917: Mount Ebenezer
+- event announcement: first-time visitor
+- neighbours: 
+Checks: ✅
+
+**Rodeo Event at Mount Ebenezer**
+
+Get ready for the wildest ride in town! This Saturday, join us at Mount Ebenezer as we host an action-packed rodeo event. Watch cowboys and cowgirls show off their skills, from bull riding to lassoing. Don't miss out on the excitement - come one, come all!
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 581903176: Cloncurry Aerodrome
+- TikTok description: history buff
+- neighbours: 
+Checks: ✅
+
+"Step into the rich history of aviation at Cloncurry Aerodrome, where legendary pilots like Sir Charles Kingsford Smith made their mark in the outback skies. This humble aerodrome has witnessed some of Australia's most daring feats of flight."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 12212109: Lachlan Shire Council
+- LinkedIn post: matter-of-fact
+- neighbours: Mount Tilga, Lake Cowal, New South Wales, Newell Highway, Nevertire railway station
+Checks: ✅
+
+"Located in the heart of New South Wales, Australia, the Lachlan Shire Council oversees a vast region that encompasses iconic landmarks such as Mount Tilga and Lake Cowal. From local governance to community development, this council plays a vital role in shaping the lives of its residents."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 1855656588: Popanyinning
+- travel note: journalistic
+- neighbours: Yornaning, Pingelly, Cuballing, Boyagin Rock, Narrogin
+Checks: 🚫
+
+As I drove through the Wheatbelt region of Western Australia, the vast expanse of wheat fields and rolling hills gave way to the charming town of Popanyinning. Situated between Pingelly and Narrogin on Great Southern Highway, this quaint hamlet boasted a surprisingly vibrant atmosphere despite its small population of 180 residents.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 2352240526: Sapphiretown
+- voicemail transcript: enthusiastic
+- neighbours: American River, Brown Beach, Baudin Beach, Penneshaw, Kingscote
+Checks: 🚫
+
+"Hi! I'm trying to get in touch with someone about planning a trip to Sapphiretown on Kangaroo Island. I was wondering if you could provide me with some recommendations for the best spots to visit, such as Brown Beach and Baudin Beach? Looking forward to hearing from you soon!"
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 2300348834: Hawker
+- dialogue line: like a local
+- neighbours: Cradock, Kanyaka Station
+Checks: ✅
+
+"I'm headed to Cradock for the weekend, but I'll probably stop by Hawker for some supplies first," said Jack, a local who's familiar with the area around Kanyaka Station.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 4528307464: Numbulwar
+- Reddit post: enthusiastic
+- neighbours: Numbulwar Airport
+Checks: ✅
+
+Just returned from the most incredible trip to Numbulwar, where I got to immerse myself in the rich culture of this small Aboriginal community. The stunning natural beauty and warm hospitality of the locals made it a truly unforgettable experience!
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 109230466: Melbourne Central
+- text message: minimalist
+- neighbours: Melbourne Central 2 railway station, Coop's Shot Tower, Aurora Melbourne Central, State Library railway station, Bourke Street Mall
+Checks: ✅
+
+Just visited Melbourne Central and was amazed by its sleek design and vibrant atmosphere. The adjacent Coop's Shot Tower is a great spot for photos with its unique architecture and history.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 21961493: Guildford Cemetery
+- comment: like a local
+- neighbours: South Guildford, Guildford, Hazelmere, Guildford railway station, Perth Airport
+Checks: ✅
+
+"Guildford Cemetery is a peaceful haven for the families of South Guildford, located just a stone's throw from Perth Airport. The tranquil surroundings and beautifully maintained grounds make it a fitting final resting place for loved ones."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 23192663: Boongaree Island
+- dialogue line: like a local
+- neighbours: Lamarck Island, Malby Island
+Checks: ✅
+
+"Hey mate, I'm heading out to catch some fish on the west side of Boongaree Island, you should join me!"
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 1042100162: Wentworth Airport
+- postcard message: promotional
+- neighbours: Curlwaa, Yelta railway station, Yelta, Dareton, Merbein
+Checks: ✅
+
+"Hello from Wentworth Airport, where the sun shines bright and the skies are wide open! Join us for our annual fly-in event on Queens Birthday weekend - a thrilling celebration of aviation in one of Australia's most scenic spots. Come visit soon!"
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 12118335: Mudgee
+- travel note: casual
+- neighbours: Lake Burrendong, Rylstone Aerodrome
+Checks: ✅
+
+As I explored the charming town of Mudgee, I couldn't help but feel at ease amidst its lush surroundings and warm community. The nearby Lake Burrendong was a highlight of my trip, offering breathtaking views and serene vibes for an afternoon stroll.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 6052072787: Little Sandy Desert
+- Reddit post: poetic
+- neighbours: 
+Checks: ✅
+
+**Swept Away by the Golden Dunes**
+
+As I traversed the unforgiving expanse of the Little Sandy Desert, the blistering sun cast an otherworldly glow on the endless dunes of golden sand. The silence was almost deafening, broken only by the soft whisper of grains shifting beneath my feet, a haunting melody that echoed through this vast and ancient wilderness.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 382491197: Overlander Roadhouse
+- voicemail transcript: sarcastic
+- neighbours: Hamelin Pool Stromatolites
+Checks: ✅
+
+"G'day, I'm at the Overlander Roadhouse, because, you know, my tank was almost dry and I had to stop for fuel. If you're heading this way, just don't forget to fill up on petrol... or snacks... anything really, 'cause it's a looong way to anywhere from here."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 1047720171: Solomon Hub
+- event announcement: casual
+- neighbours: Solomon Airport
+Checks: ✅
+
+Get ready for a blast of metalworking action at the Solomon Hub! Join us on site for our Iron Ore Mine Open Day, where you'll get to witness firsthand the extraction and processing of some of Australia's finest iron ore.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 12161690598: Napoleons
+- event announcement: promotional
+- neighbours: Magpie, Enfield, Durham Lead, Buninyong, Mount Helen
+Checks: ✅
+
+**Celebrate the Gold Rush Heritage at Napoleons**
+
+Join us on Saturday, 24th March, as we host a gold prospecting demonstration and market day in the historic town of Napoleons! Meet local enthusiasts who'll showcase their skills and share tips on panning for gold in our region's rich heritage sites. Visit our stallholders selling handmade crafts, collectibles, and vintage goods. A delicious food truck will be on site to satisfy your hunger throughout the day.
+
+Note: This event is not specifically tied to any of the neighboring locations, but rather serves as a general announcement that highlights the town's connection to its gold rush history.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 243399644: Lake Grace
+- email snippet: casual
+- neighbours: Tarin Rock, Kukerin, Pingaring
+Checks: ✅
+
+Subject: Discover the Charm of Lake Grace
+
+Hey there,
+
+I recently visited Lake Grace and was blown away by its natural beauty. The town is surrounded by vast wheat fields and has a quaint atmosphere that's perfect for a relaxing getaway. If you're feeling adventurous, consider visiting nearby Tarin Rock or Kukerin for some scenic views and local history.
+
+Best,
+[Your Name]
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 6225151: Netherby
+- review: casual
+- neighbours: Shire of Hindmarsh, Lake Hindmarsh, Yanac railway station, Jeparit, Nhill Airport
+Checks: ✅
+
+I spent a weekend in the quaint town of Netherby, surrounded by rolling hills and vast farmland. The peaceful atmosphere was a perfect escape from city life, and I even caught a glimpse of the beautiful Lake Hindmarsh on my way to visit friends in nearby Jeparit.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 488573425: Allyn River
+- chat message: history buff
+- neighbours: Martins Creek railway station, Hilldale railway station, Wallarobba railway station, Duns Creek, Chichester River
+Checks: ✅
+
+As I've spent countless hours exploring the rural landscapes of Australia, one spot that always leaves a lasting impression is Allyn River. Its tranquil waters seem to flow effortlessly through the rolling hills and verdant valleys, making it an idyllic destination for nature enthusiasts and history buffs alike.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 585998416: Redfern railway station
+- FAQ entry: matter-of-fact
+- neighbours: Esperanto House, The Block, Darlington, Redfern Town Hall, Carriageworks
+Checks: 🚫
+
+**Frequently Asked Questions about Redfern railway station**
+
+What is the location of Redfern railway station?
+
+Redfern railway station is situated in the Inner City Sydney suburb of Redfern, near various landmarks including The Block and Carriageworks. It's also close to notable buildings such as Redfern Town Hall and Esperanto House can be found within walking distance.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 250079093: Jounama Dam
+- TikTok description: like a local
+- neighbours: 
+Checks: 🚫
+
+"Hey mates, got a sick spot to share with you all! I'm chillin' by the massive Jounama Dam, surrounded by these gnarly mountains and crystal clear waters - perfect for some summer vibes" #JounamaDamLife #SnowyMountainsSquad
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": false,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 304951006: Northern Territory
+- journal excerpt: promotional
+- neighbours: 
+Checks: ✅
+
+As I wandered through the vast expanse of the Northern Territory, I was struck by its rugged beauty and sheer size. The Territory's arid landscape stretches as far as the eye can see, dotted with majestic red-rock monoliths and whispering spinifex grasses that sway gently in the breeze.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 21265175: Burnie
+- Reddit post: frustrated
+- neighbours: Burnie, South Burnie, Wivenhoe, East Cam, Parklands
+Checks: ✅
+
+Title: Frustrating experience with the Burnie council - anyone else had issues?
+
+I'm at my wit's end trying to navigate the local government process in what I thought was a "helpful" community. After weeks of back-and-forth, I finally got my application approved for a small project in East Cam, but only after South Burnie's own residents association intervened on my behalf. Meanwhile, Wivenhoe's town hall is still in disrepair and Parklands' visitor centre, The Makers' Workshop, is struggling to stay afloat due to lack of funding. Anyone else dealing with bureaucratic red tape or have any suggestions for how I can get my voice heard?
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 157937538: Chelmer railway station
+- event announcement: casual
+- neighbours: Chelmer, Albert Bridge, Jack Pesch Bridge, Walter Taylor Bridge, Indooroopilly Railway Bridge
+Checks: 🚫
+
+"Exciting news for commuters! Chelmer railway station is now operating with extended peak hour services, making it easier to get in and out of Brisbane. Catch the next train and enjoy the scenic views along the river."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 22391835: Swan Island
+- text message: first-time visitor
+- neighbours: Rum Island, Georges Rocks, Preservation Island, Night Island, Eddystone
+Checks: ✅
+
+I just arrived on the stunning Swan Island, surrounded by crystal-clear waters and picturesque granite shores. The island's rich history and wildlife are truly captivating - I can't wait to explore its secrets!
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 4768023: Box Hill North
+- event announcement: humorous
+- neighbours: Box Hill District, Mont Albert North, Laburnum railway station, Box Hill railway station, Box Hill Central
+Checks: ✅
+
+Get ready for a wild night in Box Hill North! This Saturday, join us at the Mont Albert North Community Centre for a family-friendly festival featuring face-painting, karaoke, and a giant bouncy castle. Food trucks will be serving up all sorts of delicious treats, from Aussie barbecues to international cuisine. Plus, catch live music performances by local talent and learn some cool dance moves at our dance workshops! It's going to be a blast!
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 253861288: Biggenden
+- event announcement: first-time visitor
+- neighbours: Mount Walsh
+Checks: ✅
+
+"Calling all adventure-seekers! Get ready to explore the hidden gem of Australia - Biggenden. Immerse yourself in the stunning natural beauty of Mount Walsh, a national park featuring rugged ridges and steep forested slopes just waiting to be discovered."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 5114467: Cheshunt
+- diary entry: sarcastic
+- neighbours: Whitfield, Tolmie, King Valley, Ovens Valley District, Hume
+Checks: ✅
+
+"Ugh, I'm stuck in the middle of nowhere - specifically, Cheshunt. It's so peaceful here that I'm starting to think the most exciting thing to happen is the golf tournament at the Whitfield and District Golf Club... zzz..."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 314167151: Garden Point Airport
+- LinkedIn post: humorous
+- neighbours: Pirlangimpi, Snake Bay Airport, Milikapiti, Bathurst Island, Seagull Island
+Checks: ✅
+
+"Just landed back in Australia and had to share this hidden gem with you all! Garden Point Airport is located on the stunning Bathurst Island, surrounded by crystal-clear waters and breathtaking scenery. If you're an adventure-seeker or just looking for a unique experience, add it to your bucket list!" #avgeek #travelaustralia
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 6208657: Culgoa
+- few sentences: frustrated
+- neighbours: Loddon Mallee, Berriwillock, Shire of Buloke, Ultima, Sea Lake Airport
+Checks: ✅
+
+Ugh, I'm stuck in the middle of nowhere, surrounded by dusty fields and withering crops. Culgoa is literally a ghost town - I counted only 86 people at the last census. The locals are friendly enough, but it's hard to find anything more exciting than wheat and barley to talk about.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 23378323: Aubin Grove
+- FAQ entry: analytical
+- neighbours: Aubin Grove railway station, Hammond Park, Atwell College, Success, Atwell
+Checks: ✅
+
+**Q: What is the population of Aubin Grove?**
+Aubin Grove has grown rapidly from 351 residents in 2006 to over 6,786 people as per the 2021 census. The suburb also serves as a commuter hub, with access to Atwell College and proximity to Hammond Park and Success suburbs.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 12772913: Mamungari Conservation Park
+- travel note: poetic
+- neighbours: 
+Checks: ✅
+
+As I wandered through the vast expanse of Mamungari Conservation Park, the crimson sun dipping into the horizon cast a golden glow on the rusty-red earth. The silence was almost palpable, broken only by the soft rustling of leaves in the gentle breeze that carried whispers from the ancient land itself.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 35414802: Badgingarra
+- chat message: journalistic
+- neighbours: Dandaragan, Cataby, Pinnacles, Warradarge, Lake Thetis
+Checks: ✅
+
+Just spent the weekend exploring Badgingarra and its stunning national park, which is teeming with wildlife. The nearby town of Cataby was a great place to grab a bite to eat after a long day of hiking!
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 6352963: Harrow
+- voicemail transcript: first-time visitor
+- neighbours: Balmoral, Edenhope, Toolondo, Lowan District, Konongwootong
+Checks: ✅
+
+"G'day, it's me from Harrow. I'm calling to see if you're free to grab a cup of coffee in Balmoral this week? We could catch up and talk about the recent changes in the Lowan District."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 195534013: Talawana Track
+- FAQ entry: sarcastic
+- neighbours: Parnngurr, Kumpupintil Lake
+Checks: ✅
+
+**Talawana Track: The Epitome of Unsealed Chaos**
+
+Q: Is Talawana Track really as treacherous as I've heard?
+A: Let's just say it's a thrill ride in the middle of nowhere, where only the bravest (or most foolhardy) 4WD enthusiasts dare to tread.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 19209993: Lombadina
+- text message: casual
+- neighbours: Djarindjin, Ardyaloon, Sunday Island
+Checks: ✅
+
+I've recently visited Lombadina, a stunning Aboriginal community on the north-western coast of Australia. The pristine beaches and rich cultural heritage make it a must-see destination for anyone interested in exploring this unique part of the world.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 3887250742: Karratha
+- diary entry: analytical
+- neighbours: Karratha Airport, Dampier, East Intercourse Island, Mistaken Island, Port Robinson
+Checks: 🚫
+
+I've been stationed in Karratha for a while now, and I have to say it's been an interesting experience. The city is bustling with activity, particularly at the port of Dampier where cargo ships come and go throughout the day. I've had the opportunity to visit East Intercourse Island, which serves as a major iron ore loading point. It's fascinating to see the operations unfold, but I have to admit that the harsh Pilbara climate can be challenging at times. Despite this, the scenic beauty of the area makes it all worthwhile.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 31149170: Nullarbor Roadhouse
+- few sentences: casual
+- neighbours: 
+Checks: ✅
+
+As you drive through the heart of Australia, a small haven appears on the horizon - Nullarbor Roadhouse. This quaint roadstop is a lifesaver for travelers making their way through the vast, red desert landscape, offering basic comforts and supplies amidst the endless dunes.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 6666093: City of Kingston
+- wiki snippet: like a local
+- neighbours: Edithvale railway station, Mentone railway station, Moorabbin Oval, Moorabbin Airport, Westfield Southland
+Checks: 🚫
+
+**South-eastern Suburbs of Melbourne**
+
+Located in the south-eastern suburbs of Melbourne, the City of Kingston is a vibrant and bustling region. Home to various attractions, including Moorabbin Oval, which has been the training ground for the St Kilda Football Club since 2018, and Westfield Southland, one of Australia's largest shopping centers with over 400 retailers.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 11337776949: Australasia
+- postcard message: first-time visitor
+- neighbours: Lake Callabonna
+Checks: ✅
+
+"Wish you were here! I'm currently exploring the vast and beautiful expanse of Australasia, with its stunning landscapes and rich history. Today, I had the chance to visit the breathtaking Lake Callabonna, a dry salt lake surrounded by nothing but endless blue skies."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 493265190: Irrunytju
+- LinkedIn post: like a local
+- neighbours: Surveyor Generals Corner, Pipalyatjara
+Checks: ✅
+
+"Just spent the day in the beautiful hills of Surveyor Generals Corner, surrounded by ancient granite formations and rich Indigenous culture. Not far from here lies the community of Irrunytju, where traditional activities like hunting and gathering are still cherished today. A truly special place to explore!" #aboriginalculture #australianoutback
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 1958908217: Kalumburu
+- dialogue line: frustrated
+- neighbours: Governor Islands, Carronade Island
+Checks: ✅
+
+"I swear, I've been trying to get to Kalumburu for weeks, but these rough seas and lack of navigation charts are driving me crazy!"
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 27891303: Investigator Marine Park
+- event announcement: sarcastic
+- neighbours: Elliston, Mitchell, Coulta, Tooligie, Karkoo
+Checks: ✅
+
+"Get ready to spot some actual marine life for once, not just at the aquarium! Join us for a guided tour of the Investigator Marine Park, where you can learn all about the incredible biodiversity in our coastal waters. Who knows, maybe you'll even get to see some dolphins or whales without having to pay extra for it."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 149831631: St George Airport
+- sentence: enthusiastic
+- neighbours: 
+Checks: ✅
+
+Located in a picturesque Australian town, the quaint St George Airport serves as a charming gateway for travelers to experience the country's laid-back charm. Its stunning surroundings and modern facilities make it an ideal stopover for anyone visiting this part of Australia.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 4791213: Warrandyte
+- diary entry: first-time visitor
+- neighbours: Pound Bend Tunnel, Warrandyte District, City of Manningham, North Warrandyte, Warrandyte South
+Checks: ✅
+
+As I stepped out of the car and into the crisp morning air, I couldn't help but feel a sense of excitement as I gazed out at Warrandyte's rolling hills and winding creeks. The picturesque Pound Bend Tunnel beckoned me to explore its depths, while the surrounding landscape seemed to whisper stories of the area's rich history as a former gold-rich region.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 508014884: Glenlyon Dam
+- Reddit post: first-time visitor
+- neighbours: Sundown National Park
+Checks: ✅
+
+I just got back from exploring the Glenlyon Dam area and I'm still reeling from the experience. The scenery is breathtaking, with the dam's tranquil waters surrounded by lush greenery and towering trees. On a whim, I decided to take a detour through Sundown National Park nearby, which offered even more stunning vistas of gorge country and rugged peaks - definitely worth the extra hike!
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 5287971: Eastwood
+- Reddit post: matter-of-fact
+- neighbours: Bairnsdale, Wy Yung, Bairnsdale, Eagle Point, Bairnsdale Airport
+Checks: ✅
+
+I'm planning a trip to Eastwood and was wondering if anyone has any tips on the area. I've heard it's quite rural, but I'd love to explore the surrounding countryside, maybe even take a day trip to nearby Bairnsdale or Eagle Point for some sightseeing. Anyone been to these places recently?
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 9518436754: Escort Rock
+- dialogue line: like a local
+- neighbours: Parkes railway station
+Checks: 🚫
+
+"Legend has it, mate, that Escort Rock near Eugowra is where those infamous bushrangers made off with the gold escort back in the day. Some reckon you can still feel their spirits lingering around The Escort Way."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": false,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": false,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 1081472044: Nobby
+- comment: frustrated
+- neighbours: Mount Kent Observatory, Hodgson Vale, Vale View, Wyreema, Preston
+Checks: ✅
+
+I'm stuck in Nobby, and I have to say, it's a frustrating experience. The roads are winding and the traffic is slow, making it difficult to get anywhere on time. It seems like every small town has its own charm, but Nobby just can't seem to catch up!
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 18192091: Glenelg East
+- memo: like a local
+- neighbours: Glenelg Oval, Immanuel College, Glenelg, Novar Gardens, North Plympton
+Checks: ✅
+
+**Memorandum**
+
+We've got a gem of a suburb on our hands - Glenelg East. This charming residential area boasts quarter-acre blocks with heritage homes and parks that are perfectly intermingled with contemporary modern homes and low-rise multi-dwelling units, making it a sought-after spot for those who want to be close to the action but also enjoy some peace and quiet.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 23353603: Rasmussen
+- email snippet: matter-of-fact
+- neighbours: Condon, Citylibraries Riverway, Kelso, Thuringowa Central, Mount Stuart
+Checks: ✅
+
+Subject: Update on Rasmussen's Library Services
+
+Dear Residents,
+
+Rasmussen will be partnering with Citylibraries Riverway to provide enhanced library services for its residents. This collaboration aims to improve access to books and educational resources, especially for the 4,669 people residing in the area.
+
+Best regards,
+[Your Name]
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 5833247: Luna Park
+- memo: frustrated
+- neighbours: Milsons Point Wharf, Milsons Point, Milsons Point railway station, Brett Whiteley House, Lavender Bay
+Checks: ✅
+
+**Memo**
+
+I'm fed up with the constant crowds at Luna Park in Milsons Point. The amusement park is always packed, and it's impossible to enjoy a peaceful walk along the wharf without being distracted by screaming children and overpriced food stalls. Not to mention the terrible parking situation near Lavender Bay. It's enough to drive anyone crazy!
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 426709719: Wanaaring
+- postcard message: analytical
+- neighbours: Nocoleche Nature Reserve
+Checks: 🚫
+
+"As I sit on the banks of the Paroo River, watching the sunset over this remote outback village, I'm struck by the tranquility of Wanaaring. A haven for long-distance travellers, it's a place where time stands still and nature reserve Nocoleche is just a scenic drive away."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 70503381: Merimbula
+- voicemail transcript: frustrated
+- neighbours: Merimbula Airport, Tura Beach, Pambula, Pambula Beach, Pambula River
+Checks: ✅
+
+"Ugh, I'm so frustrated! I just tried to get a flight out of Merimbula and it's been booked solid for the past week. Can you please call me back as soon as possible? I need to figure out how to get home."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 331262906: Tunnel Creek
+- Reddit post: promotional
+- neighbours: 
+Checks: ✅
+
+"Just spent the day exploring one of Australia's most incredible natural wonders - Tunnel Creek! This ancient, 750-metre tunnel through limestone reef is steeped in history and home to an array of unique flora and fauna. The perfect spot for adventure-seekers and nature lovers alike!"
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 365948557: Nan Tien Temple
+- sentence: promotional
+- neighbours: Lysaghts railway station, Illawarra, Port Kembla North railway station, Warrawong, Port Kembla
+Checks: ✅
+
+Located in the beautiful Illawarra region, Nan Tien Temple is one of the largest Buddhist temples in the southern hemisphere, offering a serene and peaceful atmosphere for visitors.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 86379306: Greenhills Beach
+- FAQ entry: journalistic
+- neighbours: Wanda Beach, Greenhills Beach, Wanda Sand Dunes, Elouera Beach, North Cronulla Beach
+Checks: ✅
+
+**Frequently Asked Questions about Greenhills Beach**
+
+Q: Is Greenhills Beach patrolled by lifeguards?
+A: No, Greenhills Beach is an unpatrolled beach, making it a quieter spot for those looking to avoid crowds. However, its proximity to other popular beaches like Wanda Beach and North Cronulla Beach means there are still plenty of amenities nearby.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 8111225218: Covetrus
+- event announcement: history buff
+- neighbours: Westfield Mt Gravatt, Kuraby, Fruitgrove railway station, Kuraby railway station, Wishart
+Checks: ✅
+
+**Historic Event at Covetrus**
+
+Mark your calendars for a milestone moment in Australian business history! This September, the esteemed IT office of Covetrus will be celebrating its significant contributions to the animal health industry. Join us at the picturesque Fruitgrove railway station, where our dedicated team has carefully crafted an experience that promises to delight all who attend. With its rich history and convenient location near Kuraby, this event is not to be missed!
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 20210967: Browse Island
+- journal excerpt: history buff
+- neighbours: 
+Checks: ✅
+
+As I stood on the windswept shores of Browse Island, I couldn't help but feel a sense of awe at the vast expanse of turquoise waters stretching out before me. This tiny islet, teeming with life in its own right, was a true gem in one of Australia's most rugged and remote regions.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 6691679: Shire of Strathbogie
+- review: sarcastic
+- neighbours: Violet Town, Euroa railway station, Mangalore Airport, Kirwans Bridge, Wahring
+Checks: 🚫
+
+In the heart of Victoria's north-east lies the Shire of Strathbogie, where the charm of small-town Australia meets the ruggedness of rural life. From the quaint streets of Violet Town to the historic Euroa railway station, this shire is a treasure trove of hidden gems and unexpected delights.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": false,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 224576119: Glebe Point Road
+- memo: poetic
+- neighbours: University Hall, Glebe, Glebe Town Hall, Hereford House, Fisher Library
+Checks: ✅
+
+**Glebe Point Road**
+
+As I stroll along Glebe Point Road, I'm immersed in the vibrant tapestry of this inner city suburb. Boutique shops and eateries line the street, each one a testament to the unique character of this charming area, where artistry and warmth converge to create an unforgettable experience.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 118251473: King Island Airport
+- question: matter-of-fact
+- neighbours: King Island Council, Christmas Island, New Year Island
+Checks: 🚫
+
+What is the primary purpose of King Island Airport?
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": false,
+  "ngrams": true,
+  "pass_check": false
+}
+----------
+
+- osm id 1875557680: Mitchell railway station
+- text message: sarcastic
+- neighbours: Mungallala, Muckadilla
+Checks: ✅
+
+"Ugh, just arrived at Mitchell railway station and it's even more deserted than Mungallala on a Sunday afternoon. Guess I'll have to wait forever for the next train..."
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 4799367: Maribyrnong
+- Instagram caption: nostalgic
+- neighbours: Jack's Magazine, Maidstone Tram Depot, Essendon West, Flemington Racecourse railway station, Aberfeldie
+Checks: ✅
+
+"Wandering through the nostalgic streets of Maribyrnong, I stumbled upon remnants of its industrial past. The old Jack's Magazine stands as a testament to the area's rich history, its bluestone vaulted buildings a hidden treasure amidst the modern high-rises." #MaribyrnongNostalgia
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 1795421614: Wowan
+- comment: first-time visitor
+- neighbours: Rannes
+Checks: ✅
+
+As I explored the countryside of Australia, I stumbled upon the quaint village of Wowan - its rustic charm and rolling hills took my breath away. The nearby town of Rannes added a touch of quiet elegance to this already serene landscape, making it an unforgettable experience for this first-time visitor.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 444403113: Minjilang
+- email snippet: promotional
+- neighbours: Croker Island, Cobourg Peninsula, Smith Point Airport
+Checks: ✅
+
+Subject: Discover the Hidden Gem of Minjilang
+
+Dear Travel Enthusiasts,
+
+Are you ready to venture off the beaten path? Located on Croker Island, a short distance from the mainland, lies the charming Aboriginal community of Minjilang. This tranquil town is surrounded by breathtaking natural beauty and offers a unique cultural experience.
+
+Best regards,
+[Your Name]
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 3972180952: Yilliminning
+- few sentences: frustrated
+- neighbours: Wickepin, Narrogin, Cuballing, Highbury, Yornaning
+Checks: ✅
+
+I'm at my wit's end trying to navigate the tiny town of Yilliminning, where even a simple trip to the shops becomes an odyssey due to its remote location. Its population has dwindled significantly since I last visited.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
+
+- osm id 11306281: Curl Curl
+- sentence: history buff
+- neighbours: North Curl Curl, Freshwater, North Manly, Brookvale, Queenscliff
+Checks: ✅
+
+In the 19th century, Curl Curl was a prominent stop for surfers and beachgoers, its picturesque coastline drawing visitors from neighboring suburbs like North Manly and Freshwater.
+
+{
+  "is_place_in_para": true,
+  "all_places_allowed": true,
+  "all_places_allowed_2": true,
+  "self_bleu": true,
+  "perplexity": true,
+  "ngrams": true,
+  "pass_check": true
+}
+----------
