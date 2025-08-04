@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Annotation Interface</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/gokertanrisever/leaflet-ruler@master/src/leaflet-ruler.css"
+    integrity="sha384-P9DABSdtEY/XDbEInD3q+PlL+BjqPCXGcF8EkhtKSfSTr/dS5PBKa9+/PMkW2xsY"
+    crossorigin="anonymous"
+  />
   <style>
     body { font-family: sans-serif; margin: 0; padding: 0; }
     #app { display: flex; flex-direction: column; height: 100vh; }
@@ -21,6 +27,11 @@
     .reviewed { opacity: 0.7; background-color: #e8f5e8; }
     .review-status { font-size: 0.8em; color: #666; margin-left: 10px; }
   </style>
+  <script
+    src="https://cdn.jsdelivr.net/gh/gokertanrisever/leaflet-ruler@master/src/leaflet-ruler.js"
+    integrity="sha384-8SqKZR7V8uOetpjjbcNJHvwuHpb074WS0UXjCLhzfJUqYn3B/uWx1WVv5mwRp1mV"
+    crossorigin="anonymous"
+  ></script>
 </head>
 <body>
   <div id="app">
@@ -73,6 +84,7 @@
     const textEl = document.getElementById('text');
     const map = L.map('map').setView([0,0],2);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18}).addTo(map);
+    L.control.ruler().addTo(map);
     
     
     let geoLayer;
