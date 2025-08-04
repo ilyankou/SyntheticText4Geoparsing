@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Annotation Interface</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+  <style>
+    body { font-family: sans-serif; margin: 0; padding: 0; }
+    #app { display: flex; flex-direction: column; height: 100vh; }
+    #nav { padding: .5rem; background: #f4f4f4; display: flex; align-items: center; }
+    #nav select { margin-right: 1rem; padding: .25rem; }
+    #nav button { margin-right: 1rem; padding: .5rem 1rem; }
+    #sample { flex: 1; display: flex; }
+    #text { flex: 1; padding: 1rem; overflow-y: auto; line-height: 1.5; }
+    .highlight { background: yellow; font-weight: bold; }
+    #map { flex: 1; }
+    #actions { margin: 1rem .5rem; background: #fafafa; padding: .5rem; }
+    #flags { display: none; margin-top: .5rem; }
+    #flags label { display: block; margin-bottom: .3rem; }
+    .reviewed { opacity: 0.7; background-color: #e8f5e8; }
+    .review-status { font-size: 0.8em; color: #666; margin-left: 10px; }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div id="nav">
+      <label for="reviewer">Reviewer:</label>
+      <select id="reviewer">
+        <option value="">-- select --</option>
+        <option>Franz</option>
+        <option>Tatu</option>
+        <option>Paddy</option>
+        <option>Ilya</option>
+      </select>
+      <button id="prevBtn" disabled>Previous</button>
+      <button id="nextBtn" disabled>Next</button>
+      <span id="status"></span>
+      <span id="reviewStatus" class="review-status"></span>
+    </div>
+    <div id="sample">
+      <div id="text"></div>
+      <div id="map"></div>
+    </div>
+    <div id="actions">
+      <button id="okBtn" disabled>OK</button>
+      <button id="reportBtn" disabled>Report</button>
+      <div id="flags">
+        <label><input id="flagSpatial" type="checkbox"> Spatial Relationship Error</label>
+        <label><input id="flagPlaceholder" type="checkbox"> Placeholder Error</label>
+        <label><input id="flagAnomalies" type="checkbox"> Text Anomalies</label>
+        <label><input id="flagMissing" type="checkbox"> Missing Place Error</label>
+        <label><input id="flagOverclass" type="checkbox"> Overclassification</label>
+        <label><input id="flagSpans" type="checkbox"> Incorrect Toponym Spans</label>
+        <button id="submitReport">Submit Report</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script>
+    const SHEET_API = 'https://script.google.com/macros/s/AKfycbw_1q55yBbx-U8VUYGu-DEWCYUrbGA2xakgmL3qM-XV9aqFnW-JRVh_gMw5MI1_cxDGcw/exec';
+    let samples = [], idx = 0, filteredIdxs = [];
+    let allReviews = {}; // Cache all reviews locally
+    let pendingReviews = {}; // Track changes to sync later
+
+    // DOM refs
+    const reviewer = document.getElementById('reviewer');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const statusEl = document.getElementById('status');
+    const reviewStatusEl = document.getElementById('reviewStatus');
+    const textEl = document.getElementById('text');
+    const map = L.map('map').setView([0,0],2);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18}).addTo(map);
+    
+    
+    let geoLayer;
+
+    // Flag inputs
+    const okBtn = document.getElementById('okBtn');
+    const reportBtn = document.getElementById('reportBtn');
+    const flagsDiv = document.getElementById('flags');
+    const submitReport = document.getElementById('submitReport');
+    const flagSpatial = document.getElementById('flagSpatial');
+    const flagPlaceholder = document.getElementById('flagPlaceholder');
+    const flagAnomalies = document.getElementById('flagAnomalies');
+    const flagMissing = document.getElementById('flagMissing');
+    const flagOverclass = document.getElementById('flagOverclass');
+    const flagSpans = document.getElementById('flagSpans');
+
+    function escapeHtml(str){
+      return str.replace(/&/g,'&amp;').replace(/</g,'&lt;')
+                .replace(/>/g,'&gt;').replace(/"/g,'&quot;')
+                .replace(/'/g,'&#039;');
+    }
+    function highlightText(text, places){
+      if(!places.length) return escapeHtml(text);
+      places.sort((a,b)=>a.start_idx-b.start_idx);
+      let parts=[], last=0;
+      places.forEach(p=>{
+        parts.push(escapeHtml(text.slice(last,p.start_idx)));
+        parts.push(`<span class="highlight">${escapeHtml(text.slice(p.start_idx,p.end_idx))}</span>`);
+        last=p.end_idx;
+      });
+      parts.push(escapeHtml(text.slice(last)));
+      return parts.join('');
+    }
+
+    function jsonp(url, cbName){
+      return new Promise(res=>{
+        window[cbName] = data=>{ delete window[cbName]; res(data) };
+        const s = document.createElement('script');
+        s.src = `${url}&callback=${cbName}`;
+        document.body.appendChild(s);
+      });
+    }
+
+    // Bulk load all reviews at start
+    async function loadAllReviews() {
+      try {
+        statusEl.textContent = 'Loading reviews...';
+        const data = await jsonp(`${SHEET_API}?action=bulk_get`, 'cbBulkLoad');
+        allReviews = data.reviews || {};
+        console.log('Loaded', Object.keys(allReviews).length, 'existing reviews');
+        return true;
+      } catch (error) {
+        console.error('Error loading reviews:', error);
+        return false;
+      }
+    }
+
+    // Bulk save all pending reviews
+    async function saveAllReviews() {
+      if (Object.keys(pendingReviews).length === 0) return true;
+      
+      try {
+        statusEl.textContent = 'Saving reviews...';
+        const reviewsParam = encodeURIComponent(JSON.stringify(pendingReviews));
+        const data = await jsonp(`${SHEET_API}?action=bulk_post&reviews=${reviewsParam}`, 'cbBulkSave');
+        console.log('Saved', data.count, 'reviews');
+        
+        // Update local cache with saved reviews
+        Object.assign(allReviews, pendingReviews);
+        pendingReviews = {};
+        return true;
+      } catch (error) {
+        console.error('Error saving reviews:', error);
+        alert('Error saving reviews. Your changes may be lost.');
+        return false;
+      }
+    }
+
+    // Get review status from cache
+    function getReviewStatus(sampleId) {
+      return allReviews[sampleId] || pendingReviews[sampleId] || null;
+    }
+
+    // Load feedback from cache (instant)
+    function loadFeedback(sample) {
+      const data = getReviewStatus(sample.id);
+      
+      if (data) {
+        const isReviewed = data.status === 'OK' || data.status === 'REPORT';
+        
+        // Update button text and visual indicators
+        okBtn.textContent = data.status==='OK'?'OK ✓':'OK';
+        reportBtn.textContent = data.status==='REPORT'?'Report ✓':'Report';
+        
+        // Update review status display
+        if (isReviewed) {
+          reviewStatusEl.textContent = `✓ Reviewed (${data.status})`;
+          reviewStatusEl.style.color = '#28a745';
+          textEl.classList.add('reviewed');
+        } else {
+          reviewStatusEl.textContent = 'Not reviewed';
+          reviewStatusEl.style.color = '#dc3545';
+          textEl.classList.remove('reviewed');
+        }
+        
+        // Load flag states
+        flagSpatial.checked = data.spatial || false;
+        flagPlaceholder.checked = data.placeholder || false;
+        flagAnomalies.checked = data.anomalies || false;
+        flagMissing.checked = data.missing || false;
+        flagOverclass.checked = data.overclass || false;
+        flagSpans.checked = data.spans || false;
+        flagsDiv.style.display = data.status==='REPORT'?'block':'none';
+        
+        return isReviewed;
+      } else {
+        // No existing review
+        okBtn.textContent = 'OK';
+        reportBtn.textContent = 'Report';
+        reviewStatusEl.textContent = 'Not reviewed';
+        reviewStatusEl.style.color = '#dc3545';
+        textEl.classList.remove('reviewed');
+        flagsDiv.style.display = 'none';
+        [flagSpatial,flagPlaceholder,flagAnomalies,flagMissing,flagOverclass,flagSpans].forEach(cb=>cb.checked=false);
+        return false;
+      }
+    }
+
+    // Store feedback locally (instant)
+    function sendFeedback(status) {
+      const sample = samples[filteredIdxs[idx]];
+      const reviewerName = reviewer.value;
+      
+      if (!reviewerName) {
+        alert('Please select a reviewer first');
+        return;
+      }
+      
+      // Store in pending reviews
+      pendingReviews[sample.id] = {
+        reviewer: reviewerName,
+        status: status,
+        spatial: flagSpatial.checked,
+        placeholder: flagPlaceholder.checked,
+        anomalies: flagAnomalies.checked,
+        missing: flagMissing.checked,
+        overclass: flagOverclass.checked,
+        spans: flagSpans.checked
+      };
+      
+      // Update display immediately
+      renderSample(idx);
+      
+      // Auto-save periodically
+      clearTimeout(window.autoSaveTimer);
+      window.autoSaveTimer = setTimeout(saveAllReviews, 5000); // Save after 5 seconds of inactivity
+    }
+
+    function renderSample(i){
+      const sample = samples[filteredIdxs[i]];
+      textEl.innerHTML = highlightText(sample.text, sample.places);
+      if(geoLayer) map.removeLayer(geoLayer);
+
+        // always render all features
+        geoLayer = L.geoJSON(
+        { type:'FeatureCollection',
+            features: sample.places.map(p=>({
+            type:'Feature',
+            properties:{ name:p.name },
+            geometry:p.geometry
+            }))
+        }
+        ).addTo(map);
+
+        // but only fit on non-Australia geometries
+        const fitFeatures = sample.places
+        .filter(p => p.name !== 'Australia')
+        .map(p => ({
+            type:'Feature',
+            properties:{},
+            geometry:p.geometry
+        }));
+
+        if (fitFeatures.length) {
+        const fitLayer = L.geoJSON({ type:'FeatureCollection', features:fitFeatures });
+        map.fitBounds(fitLayer.getBounds(), { padding:[20,20] });
+        } else {
+        // fallback if it's only Australia or nothing
+        map.fitBounds(geoLayer.getBounds(), { padding:[20,20] });
+        }
+
+
+      statusEl.textContent = `${i+1}/${filteredIdxs.length}`;
+      okBtn.disabled = reportBtn.disabled = false;
+      [flagSpatial,flagPlaceholder,flagAnomalies,flagMissing,flagOverclass,flagSpans].forEach(cb=>cb.checked=false);
+      flagsDiv.style.display='none';
+      loadFeedback(sample);
+    }
+
+    reviewer.onchange = async ()=>{
+      const name = reviewer.value;
+      if(!name) return;
+      
+      // Load all reviews first
+      await loadAllReviews();
+      
+      filteredIdxs = samples.map((s,i)=> s.reviewers.includes(name)?i:-1).filter(i=>i>=0);
+      if(!filteredIdxs.length) return alert('No samples assigned to you');
+      idx = 0;
+      prevBtn.disabled = nextBtn.disabled = false;
+      renderSample(idx);
+    };
+    prevBtn.onclick = ()=> idx>0 && (--idx, renderSample(idx));
+    nextBtn.onclick = ()=> idx<filteredIdxs.length-1 && (++idx, renderSample(idx));
+    okBtn.onclick = ()=> sendFeedback('OK');
+    reportBtn.onclick = ()=> flagsDiv.style.display = 'block';
+    submitReport.onclick = ()=>{
+      if(![flagSpatial,flagPlaceholder,flagAnomalies,flagMissing,flagOverclass,flagSpans].some(cb=>cb.checked)){
+        return alert('Select at least one flag');
+      }
+      sendFeedback('REPORT');
+    };
+
+    // Auto-save when leaving page
+    window.addEventListener('beforeunload', (e) => {
+      if (Object.keys(pendingReviews).length > 0) {
+        e.preventDefault();
+        e.returnValue = 'You have unsaved changes. Are you sure you want to leave?';
+        saveAllReviews();
+      }
+    });
+
+    // Manual save button (optional)
+    const saveBtn = document.createElement('button');
+    saveBtn.textContent = 'Save Progress';
+    saveBtn.onclick = saveAllReviews;
+    saveBtn.style.marginLeft = '1rem';
+    document.getElementById('nav').appendChild(saveBtn);
+
+    fetch('output.wiki.Australia.llama3.1.2025-08-04.json').then(r=>r.json()).then(data=>{ samples = data; }).catch(console.error);
+  </script>
+</body>
+</html>
