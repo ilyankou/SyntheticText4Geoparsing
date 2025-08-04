@@ -27,11 +27,6 @@
     .reviewed { opacity: 0.7; background-color: #e8f5e8; }
     .review-status { font-size: 0.8em; color: #666; margin-left: 10px; }
   </style>
-  <script
-    src="https://cdn.jsdelivr.net/gh/gokertanrisever/leaflet-ruler@master/src/leaflet-ruler.js"
-    integrity="sha384-8SqKZR7V8uOetpjjbcNJHvwuHpb074WS0UXjCLhzfJUqYn3B/uWx1WVv5mwRp1mV"
-    crossorigin="anonymous"
-  ></script>
 </head>
 <body>
   <div id="app">
@@ -69,6 +64,11 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script
+    src="https://cdn.jsdelivr.net/gh/gokertanrisever/leaflet-ruler@master/src/leaflet-ruler.js"
+    integrity="sha384-8SqKZR7V8uOetpjjbcNJHvwuHpb074WS0UXjCLhzfJUqYn3B/uWx1WVv5mwRp1mV"
+    crossorigin="anonymous"
+  ></script>
   <script>
     const SHEET_API = 'https://script.google.com/macros/s/AKfycbw_1q55yBbx-U8VUYGu-DEWCYUrbGA2xakgmL3qM-XV9aqFnW-JRVh_gMw5MI1_cxDGcw/exec';
     let samples = [], idx = 0, filteredIdxs = [];
@@ -83,9 +83,9 @@
     const reviewStatusEl = document.getElementById('reviewStatus');
     const textEl = document.getElementById('text');
     const map = L.map('map').setView([0,0],2);
+
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18}).addTo(map);
     L.control.ruler().addTo(map);
-    
     
     let geoLayer;
 
@@ -106,6 +106,7 @@
                 .replace(/>/g,'&gt;').replace(/"/g,'&quot;')
                 .replace(/'/g,'&#039;');
     }
+    
     function highlightText(text, places){
       if(!places.length) return escapeHtml(text);
       places.sort((a,b)=>a.start_idx-b.start_idx);
@@ -243,23 +244,31 @@
       window.autoSaveTimer = setTimeout(saveAllReviews, 5000); // Save after 5 seconds of inactivity
     }
 
-    function renderSample(i){
-      const sample = samples[filteredIdxs[i]];
-      textEl.innerHTML = highlightText(sample.text, sample.places);
-      if(geoLayer) map.removeLayer(geoLayer);
+    function renderSample(i) {
+        const sample = samples[filteredIdxs[i]];
+        textEl.innerHTML = highlightText(sample.text, sample.places);
 
-        // always render all features
-        geoLayer = L.geoJSON(
-        { type:'FeatureCollection',
-            features: sample.places.map(p=>({
-            type:'Feature',
-            properties:{ name:p.name },
-            geometry:p.geometry
+        if (geoLayer) map.removeLayer(geoLayer);
+
+        // Render all places on the map
+        geoLayer = L.geoJSON({
+            type:'FeatureCollection',
+            features: sample.places.map(p => ({
+                type: 'Feature',
+                properties: {name: p.name},
+                geometry: p.geometry
             }))
-        }
+            }, {
+                onEachFeature: (feature, layer) => {
+                    layer.bindTooltip(
+                        feature.properties.name,
+                        { permanent: true, direction: 'top' }
+                    );
+                }
+            }
         ).addTo(map);
 
-        // but only fit on non-Australia geometries
+        // But only fit on non-Australia geometries
         const fitFeatures = sample.places
         .filter(p => p.name !== 'Australia')
         .map(p => ({
@@ -269,11 +278,11 @@
         }));
 
         if (fitFeatures.length) {
-        const fitLayer = L.geoJSON({ type:'FeatureCollection', features:fitFeatures });
-        map.fitBounds(fitLayer.getBounds(), { padding:[20,20] });
+            const fitLayer = L.geoJSON({ type:'FeatureCollection', features:fitFeatures });
+            map.fitBounds(fitLayer.getBounds(), { padding:[20,20] });
         } else {
         // fallback if it's only Australia or nothing
-        map.fitBounds(geoLayer.getBounds(), { padding:[20,20] });
+            map.fitBounds(geoLayer.getBounds(), { padding:[20,20] });
         }
 
 
@@ -282,11 +291,12 @@
       [flagSpatial,flagPlaceholder,flagAnomalies,flagMissing,flagOverclass,flagSpans].forEach(cb=>cb.checked=false);
       flagsDiv.style.display='none';
       loadFeedback(sample);
+
     }
 
-    reviewer.onchange = async ()=>{
+    reviewer.onchange = async () => {
       const name = reviewer.value;
-      if(!name) return;
+      if (!name) return;
       
       // Load all reviews first
       await loadAllReviews();
