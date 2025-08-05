@@ -20,12 +20,26 @@
     #sample { flex: 1; display: flex; }
     #text { flex: 1; padding: 1rem; overflow-y: auto; line-height: 1.5; }
     .highlight { background: yellow; font-weight: bold; }
+    .highlight-main { background: #ff6b6b; color: white; font-weight: bold; }
     #map { flex: 1; }
     #actions { margin: 1rem .5rem; background: #fafafa; padding: .5rem; }
     #flags { display: none; margin-top: .5rem; }
     #flags label { display: block; margin-bottom: .3rem; }
     .reviewed { opacity: 0.7; background-color: #e8f5e8; }
     .review-status { font-size: 0.8em; color: #666; margin-left: 10px; }
+    #metadata { 
+      background: #e8f4f8; 
+      padding: 0.5rem; 
+      border-left: 4px solid #4a90e2; 
+      margin-bottom: 1rem; 
+      font-size: 0.9em;
+    }
+    #metadata strong { color: #2c3e50; }
+    .metadata-item { 
+      display: inline-block; 
+      margin-right: 2rem; 
+      margin-bottom: 0.25rem; 
+    }
   </style>
 </head>
 <body>
@@ -45,10 +59,17 @@
       <span id="reviewStatus" class="review-status"></span>
     </div>
     <div id="sample">
-      <div id="text"></div>
+      <div id="text">
+        <div id="metadata"></div>
+        <div id="textContent"></div>
+      </div>
       <div id="map"></div>
     </div>
     <div id="actions">
+      <div style="margin-bottom: 0.5rem;">
+        <label for="noteInput" style="display: block; margin-bottom: 0.25rem; font-weight: bold;">Note (optional):</label>
+        <input type="text" id="noteInput" placeholder="Add a short note..." style="width: 100%; padding: 0.25rem; border: 1px solid #ccc; border-radius: 3px;">
+      </div>
       <button id="okBtn" disabled>OK</button>
       <button id="reportBtn" disabled>Report</button>
       <div id="flags">
@@ -70,7 +91,7 @@
     crossorigin="anonymous"
   ></script>
   <script>
-    const SHEET_API = 'https://script.google.com/macros/s/AKfycbw_1q55yBbx-U8VUYGu-DEWCYUrbGA2xakgmL3qM-XV9aqFnW-JRVh_gMw5MI1_cxDGcw/exec';
+    const SHEET_API = 'https://script.google.com/macros/s/AKfycbyKo8kG00jD7eopk4vy6_JJWIIDxQyUcIIMczN_DS2AP1LMMx-rhxt8eO2bpL-xSZZjxg/exec';
     let samples = [], idx = 0, filteredIdxs = [];
     let allReviews = {}; // Cache all reviews locally
     let pendingReviews = {}; // Track changes to sync later
@@ -82,6 +103,8 @@
     const statusEl = document.getElementById('status');
     const reviewStatusEl = document.getElementById('reviewStatus');
     const textEl = document.getElementById('text');
+    const metadataEl = document.getElementById('metadata');
+    const textContentEl = document.getElementById('textContent');
     const map = L.map('map').setView([0,0],2);
 
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18}).addTo(map);
@@ -94,6 +117,7 @@
     const reportBtn = document.getElementById('reportBtn');
     const flagsDiv = document.getElementById('flags');
     const submitReport = document.getElementById('submitReport');
+    const noteInput = document.getElementById('noteInput');
     const flagSpatial = document.getElementById('flagSpatial');
     const flagPlaceholder = document.getElementById('flagPlaceholder');
     const flagAnomalies = document.getElementById('flagAnomalies');
@@ -106,18 +130,35 @@
                 .replace(/>/g,'&gt;').replace(/"/g,'&quot;')
                 .replace(/'/g,'&#039;');
     }
-    
-    function highlightText(text, places){
+
+    function highlightText(text, places, mainPlaceName){
       if(!places.length) return escapeHtml(text);
       places.sort((a,b)=>a.start_idx-b.start_idx);
       let parts=[], last=0;
       places.forEach(p=>{
         parts.push(escapeHtml(text.slice(last,p.start_idx)));
-        parts.push(`<span class="highlight">${escapeHtml(text.slice(p.start_idx,p.end_idx))}</span>`);
+        const isMainPlace = mainPlaceName && p.name === mainPlaceName;
+        const cssClass = isMainPlace ? 'highlight-main' : 'highlight';
+        parts.push(`<span class="${cssClass}">${escapeHtml(text.slice(p.start_idx,p.end_idx))}</span>`);
         last=p.end_idx;
       });
       parts.push(escapeHtml(text.slice(last)));
       return parts.join('');
+    }
+
+    function renderMetadata(sample) {
+      let metadataHtml = '';
+      
+      if (sample.tone || sample.form || sample.name) {
+        const items = [];
+        if (sample.form) items.push(`<span class="metadata-item"><strong>Form:</strong> ${escapeHtml(sample.form)}</span>`);
+        if (sample.tone) items.push(`<span class="metadata-item"><strong>Tone:</strong> ${escapeHtml(sample.tone)}</span>`);
+        if (sample.name) items.push(`<span class="metadata-item"><strong>Main Place:</strong> ${escapeHtml(sample.name)}</span>`);
+        metadataHtml = items.join('');
+      }
+      
+      metadataEl.innerHTML = metadataHtml;
+      metadataEl.style.display = metadataHtml ? 'block' : 'none';
     }
 
     function jsonp(url, cbName){
@@ -191,13 +232,14 @@
           textEl.classList.remove('reviewed');
         }
         
-        // Load flag states
+        // Load flag states and note
         flagSpatial.checked = data.spatial || false;
         flagPlaceholder.checked = data.placeholder || false;
         flagAnomalies.checked = data.anomalies || false;
         flagMissing.checked = data.missing || false;
         flagOverclass.checked = data.overclass || false;
         flagSpans.checked = data.spans || false;
+        noteInput.value = data.note || '';
         flagsDiv.style.display = data.status==='REPORT'?'block':'none';
         
         return isReviewed;
@@ -209,6 +251,7 @@
         reviewStatusEl.style.color = '#dc3545';
         textEl.classList.remove('reviewed');
         flagsDiv.style.display = 'none';
+        noteInput.value = '';
         [flagSpatial,flagPlaceholder,flagAnomalies,flagMissing,flagOverclass,flagSpans].forEach(cb=>cb.checked=false);
         return false;
       }
@@ -228,6 +271,7 @@
       pendingReviews[sample.id] = {
         reviewer: reviewerName,
         status: status,
+        note: noteInput.value.trim(),
         spatial: flagSpatial.checked,
         placeholder: flagPlaceholder.checked,
         anomalies: flagAnomalies.checked,
@@ -246,7 +290,12 @@
 
     function renderSample(i) {
         const sample = samples[filteredIdxs[i]];
-        textEl.innerHTML = highlightText(sample.text, sample.places);
+        
+        // Render metadata
+        renderMetadata(sample);
+        
+        // Render text with highlighting
+        textContentEl.innerHTML = highlightText(sample.text, sample.places, sample.name);
 
         if (geoLayer) map.removeLayer(geoLayer);
 
@@ -288,6 +337,7 @@
 
       statusEl.textContent = `${i+1}/${filteredIdxs.length}`;
       okBtn.disabled = reportBtn.disabled = false;
+      noteInput.value = '';
       [flagSpatial,flagPlaceholder,flagAnomalies,flagMissing,flagOverclass,flagSpans].forEach(cb=>cb.checked=false);
       flagsDiv.style.display='none';
       loadFeedback(sample);
@@ -334,7 +384,7 @@
     saveBtn.style.marginLeft = '1rem';
     document.getElementById('nav').appendChild(saveBtn);
 
-    fetch('output.wiki.Australia.llama3.1.2025-08-04.json').then(r=>r.json()).then(data=>{ samples = data; }).catch(console.error);
+    fetch('output.wiki.Australia.llama3.1.2025-08-05.json').then(r=>r.json()).then(data=>{ samples = data; }).catch(console.error);
   </script>
 </body>
 </html>
