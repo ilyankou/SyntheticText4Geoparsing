@@ -206,9 +206,9 @@ class EvaluatorClient:
 if __name__ == "__main__":
     eval_jsonpath = "experiments/exp1_geoparser_eval/data/eval_dataset.json"
     eval_df = pd.read_json(eval_jsonpath)
-    sample_df = eval_df.iloc[:10]  # Sample first 10 rows for testing
+    sample_df = eval_df.iloc[:100]  # Sample first 10 rows for testing
 
-    evaluatorClient = EvaluatorClient(sample_df, port="12004", endpoint="ner_locs")
+    evaluatorClient = EvaluatorClient(sample_df, port="12001", endpoint="ollama_location_extraction")
     # results_df = evaluatorClient.run_ner(text_col="text")
     # print(results_df["entities"].head())
     metrics = evaluatorClient.evaluate_ner()

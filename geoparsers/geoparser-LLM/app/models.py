@@ -1,5 +1,5 @@
 from pydantic import BaseModel
-from typing import Any, Dict
+from typing import Any
 
 class OllamaOptions(BaseModel):
     """Configuration options for Ollama model inference.

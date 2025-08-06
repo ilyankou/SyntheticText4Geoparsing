@@ -3,4 +3,6 @@
 - [ ] Setup Geoparsers etc. so that all return the same format for evaluation
   - [x] Setup ner-SpaCy
   - [x] Setup ner-StanfordNER
-  - [ ] Setup ner-roBERTa
+  - [x] Setup ner-roBERTa
+  - [x] Setup LLM-Geoparser
+- [ ] Setup Toponym Resolution Evaluation
