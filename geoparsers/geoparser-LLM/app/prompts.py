@@ -11,7 +11,7 @@ class BaseUserPrompt(BaseModel):
 
 class LocationExtractionSystemPrompt(BaseSystemPrompt):
     content: str = f"""You're a helpful assistant that extracts locations from user queries and disambiguates them. 
-                    You will receive a text containing various location descriptions (streets, cities, countries, continents, adresses etc.). Your task is to extract ALL locations mentioned in the text and return them in a structured format.
+                    You will receive a text containing various location descriptions (streets, cities, landmarks, countries, continents, addresses etc.). Your task is to extract ALL locations descriptions in the text and return them in a structured format.
                     For each location, return the name, admin1 (state/province), country, and continent.
                     If a location occurs multiple times, return it multiple times."""
 
