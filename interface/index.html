@@ -27,6 +27,7 @@
     #flags label { display: block; margin-bottom: .3rem; }
     .reviewed { opacity: 0.7; background-color: #e8f5e8; }
     .review-status { font-size: 0.8em; color: #666; margin-left: 10px; }
+    .other-review-status { font-size: 0.8em; color: #888; margin-left: 10px; font-style: italic; }
     #metadata { 
       background: #e8f4f8; 
       padding: 0.5rem; 
@@ -57,6 +58,7 @@
       <button id="nextBtn" disabled>Next</button>
       <span id="status"></span>
       <span id="reviewStatus" class="review-status"></span>
+      <span id="otherReviewStatus" class="other-review-status"></span>
     </div>
     <div id="sample">
       <div id="text">
@@ -91,10 +93,10 @@
     crossorigin="anonymous"
   ></script>
   <script>
-    const SHEET_API = 'https://script.google.com/macros/s/AKfycbyKo8kG00jD7eopk4vy6_JJWIIDxQyUcIIMczN_DS2AP1LMMx-rhxt8eO2bpL-xSZZjxg/exec';
+    const SHEET_API = 'https://script.google.com/macros/s/AKfycby4lh-Sg4pMseLBw_d2Ry6C0lVDry4a44jFlj2TvORSGVb6Ye9jFU9LT9kUW8L1NeHRWA/exec';
     let samples = [], idx = 0, filteredIdxs = [];
-    let allReviews = {}; // Cache all reviews locally
-    let pendingReviews = {}; // Track changes to sync later
+    let allReviews = {}; // Cache all reviews locally - now nested by osm_id then reviewer
+    let pendingReviews = {}; // Track changes to sync later - using composite keys
 
     // DOM refs
     const reviewer = document.getElementById('reviewer');
@@ -102,6 +104,7 @@
     const nextBtn = document.getElementById('nextBtn');
     const statusEl = document.getElementById('status');
     const reviewStatusEl = document.getElementById('reviewStatus');
+    const otherReviewStatusEl = document.getElementById('otherReviewStatus');
     const textEl = document.getElementById('text');
     const metadataEl = document.getElementById('metadata');
     const textContentEl = document.getElementById('textContent');
@@ -176,7 +179,7 @@
         statusEl.textContent = 'Loading reviews...';
         const data = await jsonp(`${SHEET_API}?action=bulk_get`, 'cbBulkLoad');
         allReviews = data.reviews || {};
-        console.log('Loaded', Object.keys(allReviews).length, 'existing reviews');
+        console.log('Loaded reviews for', Object.keys(allReviews).length, 'samples');
         return true;
       } catch (error) {
         console.error('Error loading reviews:', error);
@@ -189,13 +192,21 @@
       if (Object.keys(pendingReviews).length === 0) return true;
       
       try {
-        statusEl.textContent = 'Saving reviews...';
+        statusEl.textContent = 'Autosaving reviews...';
         const reviewsParam = encodeURIComponent(JSON.stringify(pendingReviews));
         const data = await jsonp(`${SHEET_API}?action=bulk_post&reviews=${reviewsParam}`, 'cbBulkSave');
         console.log('Saved', data.count, 'reviews');
+        statusEl.textContent = '';
         
         // Update local cache with saved reviews
-        Object.assign(allReviews, pendingReviews);
+        Object.entries(pendingReviews).forEach(([compositeKey, reviewData]) => {
+          const [osm_id, reviewer] = compositeKey.split('|');
+          if (!allReviews[osm_id]) {
+            allReviews[osm_id] = {};
+          }
+          allReviews[osm_id][reviewer] = reviewData;
+        });
+        
         pendingReviews = {};
         return true;
       } catch (error) {
@@ -205,14 +216,47 @@
       }
     }
 
-    // Get review status from cache
-    function getReviewStatus(sampleId) {
-      return allReviews[sampleId] || pendingReviews[sampleId] || null;
+    // Get review status from cache for a specific reviewer
+    function getReviewStatus(sampleId, reviewerName) {
+      const compositeKey = sampleId + '|' + reviewerName;
+      
+      // Check pending first, then allReviews
+      if (pendingReviews[compositeKey]) {
+        return pendingReviews[compositeKey];
+      }
+      
+      if (allReviews[sampleId] && allReviews[sampleId][reviewerName]) {
+        return allReviews[sampleId][reviewerName];
+      }
+      
+      return null;
+    }
+
+    // Get all reviews for a sample (for showing other reviewer's status)
+    function getAllReviewsForSample(sampleId) {
+      const reviews = {};
+      
+      // Merge from allReviews
+      if (allReviews[sampleId]) {
+        Object.assign(reviews, allReviews[sampleId]);
+      }
+      
+      // Override with pending reviews
+      Object.entries(pendingReviews).forEach(([compositeKey, reviewData]) => {
+        const [id, rev] = compositeKey.split('|');
+        if (id === sampleId) {
+          reviews[rev] = reviewData;
+        }
+      });
+      
+      return reviews;
     }
 
     // Load feedback from cache (instant)
     function loadFeedback(sample) {
-      const data = getReviewStatus(sample.id);
+      const reviewerName = reviewer.value;
+      const data = getReviewStatus(sample.id, reviewerName);
+      const allSampleReviews = getAllReviewsForSample(sample.id);
       
       if (data) {
         const isReviewed = data.status === 'OK' || data.status === 'REPORT';
@@ -241,10 +285,8 @@
         flagSpans.checked = data.spans || false;
         noteInput.value = data.note || '';
         flagsDiv.style.display = data.status==='REPORT'?'block':'none';
-        
-        return isReviewed;
       } else {
-        // No existing review
+        // No existing review for this reviewer
         okBtn.textContent = 'OK';
         reportBtn.textContent = 'Report';
         reviewStatusEl.textContent = 'Not reviewed';
@@ -253,8 +295,21 @@
         flagsDiv.style.display = 'none';
         noteInput.value = '';
         [flagSpatial,flagPlaceholder,flagAnomalies,flagMissing,flagOverclass,flagSpans].forEach(cb=>cb.checked=false);
-        return false;
       }
+      
+      // Show other reviewers' status
+      const otherReviewers = Object.keys(allSampleReviews).filter(r => r !== reviewerName);
+      if (otherReviewers.length > 0) {
+        const otherStatuses = otherReviewers.map(r => {
+          const review = allSampleReviews[r];
+          return `${r}: ${review.status}`;
+        }).join(', ');
+        otherReviewStatusEl.textContent = `Other reviews: ${otherStatuses}`;
+      } else {
+        otherReviewStatusEl.textContent = '';
+      }
+      
+      return data ? (data.status === 'OK' || data.status === 'REPORT') : false;
     }
 
     // Store feedback locally (instant)
@@ -267,9 +322,10 @@
         return;
       }
       
-      // Store in pending reviews
-      pendingReviews[sample.id] = {
-        reviewer: reviewerName,
+      const compositeKey = sample.id + '|' + reviewerName;
+      
+      // Store in pending reviews using composite key
+      pendingReviews[compositeKey] = {
         status: status,
         note: noteInput.value.trim(),
         spatial: flagSpatial.checked,
@@ -286,6 +342,18 @@
       // Auto-save periodically
       clearTimeout(window.autoSaveTimer);
       window.autoSaveTimer = setTimeout(saveAllReviews, 5000); // Save after 5 seconds of inactivity
+
+      // Auto-advance to next sample after 1 second
+      setTimeout(() => {
+        if (idx < filteredIdxs.length - 1) {
+          idx++;
+          renderSample(idx);
+        } else {
+          // Reached the end
+          statusEl.textContent += ' (All done!)';
+        }
+      }, 1000);
+
     }
 
     function renderSample(i) {
@@ -334,14 +402,12 @@
             map.fitBounds(geoLayer.getBounds(), { padding:[20,20] });
         }
 
-
       statusEl.textContent = `${i+1}/${filteredIdxs.length}`;
       okBtn.disabled = reportBtn.disabled = false;
       noteInput.value = '';
       [flagSpatial,flagPlaceholder,flagAnomalies,flagMissing,flagOverclass,flagSpans].forEach(cb=>cb.checked=false);
       flagsDiv.style.display='none';
       loadFeedback(sample);
-
     }
 
     reviewer.onchange = async () => {
@@ -353,7 +419,20 @@
       
       filteredIdxs = samples.map((s,i)=> s.reviewers.includes(name)?i:-1).filter(i=>i>=0);
       if(!filteredIdxs.length) return alert('No samples assigned to you');
-      idx = 0;
+
+      // Find the last reviewed sample for this reviewer
+      let lastReviewedIdx = -1;
+      for (let i = filteredIdxs.length - 1; i >= 0; i--) {
+        const sample = samples[filteredIdxs[i]];
+        const reviewData = getReviewStatus(sample.id, name);
+        if (reviewData && (reviewData.status === 'OK' || reviewData.status === 'REPORT')) {
+          lastReviewedIdx = i;
+          break;
+        }
+      }
+
+      idx = lastReviewedIdx >= 0 ? Math.min(lastReviewedIdx + 1, filteredIdxs.length - 1) : 0;
+      
       prevBtn.disabled = nextBtn.disabled = false;
       renderSample(idx);
     };
@@ -384,7 +463,7 @@
     saveBtn.style.marginLeft = '1rem';
     document.getElementById('nav').appendChild(saveBtn);
 
-    fetch('output.wiki.Australia.llama3.1.2025-08-10.json').then(r=>r.json()).then(data=>{ samples = data; }).catch(console.error);
+    fetch('output.wiki.Australia.llama3.1.2025-08-20.json').then(r=>r.json()).then(data=>{ samples = data; }).catch(console.error);
   </script>
 </body>
 </html>

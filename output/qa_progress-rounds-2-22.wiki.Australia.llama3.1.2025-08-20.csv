@@ -1,0 +1,2 @@
+iteration,pass_check,is_place_in_para,all_places_allowed,all_places_allowed_2,self_bleu,perplexity,ngrams
+0,0.94,0.9976,0.9943135662063363,0.9616013071895425,0.996,0.9856,1.0
