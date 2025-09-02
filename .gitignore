@@ -1,6 +1,7 @@
 # User specific files
 token.txt
 /data
+geonames_index
 
 .DS_Store
 .ipynb_checkpoints

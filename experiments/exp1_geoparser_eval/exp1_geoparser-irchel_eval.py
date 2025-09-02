@@ -103,6 +103,7 @@ class EvaluatorClient:
         Calculate the recall of the Geotagging step based on the evaluation DataFrame and results DataFrame.
         true_positives (TP) = Number of entities that are correctly tagged as locations.
         false_negatives (FN) = Number of entities that are incorrectly tagged as non-locations.
+        false_positives (FP) = Number of entities that are incorrectly tagged as locations.
         recall = TP / (TP + FN)
 
         :param results_df: DataFrame containing the results from the Geotagging step.

@@ -1,0 +1,40 @@
+services:
+  elasticsearch:
+    image: elasticsearch:8.19.0
+    container_name: elasticsearch
+    environment:
+      - "discovery.type=single-node"
+      - "ELASTIC_USERNAME=${ELASTIC_USERNAME:-elastic}"
+      - "ELASTIC_PASSWORD=${ELASTIC_PASSWORD:-changeme}"
+      - "xpack.security.enabled=true"
+      - "xpack.security.http.ssl.enabled=false"
+      - "xpack.security.transport.ssl.enabled=false"
+      - "cluster.routing.allocation.disk.watermark.low=10gb"
+      - "cluster.routing.allocation.disk.watermark.high=5gb"
+      - "cluster.routing.allocation.disk.watermark.flood_stage=4gb"
+      - "cluster.info.update.interval=1m"
+    volumes:
+      - ./geonames_index/:/usr/share/elasticsearch/data
+    expose:
+      - ${PORT_ELASTICSEARCH:-9200}
+    networks:
+      - geonames-geocoder-network
+  geonames-geocoder:
+    container_name: geonames-geocoder
+    image: geonames-geocoder
+    build:
+      context: .
+      args:
+        port: ${PORT_GEONAMES_GEOCODER:-13000}
+    depends_on:
+      - elasticsearch
+    volumes:
+      - .:/src
+    ports:
+      - ${PORT_GEONAMES_GEOCODER:-13000}:${PORT_GEONAMES_GEOCODER:-13000}
+    networks:
+      - geonames-geocoder-network
+
+networks:
+  geonames-geocoder-network:
+    name: geonames-geocoder-network

@@ -5,4 +5,6 @@
   - [x] Setup ner-StanfordNER
   - [x] Setup ner-roBERTa
   - [x] Setup LLM-Geoparser
+  - [x] Add Gemini Support to LLM-Geoparser
+- [ ] Setup Geonames Elasticsearch Geocoder
 - [ ] Setup Toponym Resolution Evaluation
