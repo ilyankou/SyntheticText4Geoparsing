@@ -1,0 +1,9 @@
+requests
+aiohttp
+asyncio
+tqdm
+pydantic
+fastapi
+uvicorn
+dotenv
+

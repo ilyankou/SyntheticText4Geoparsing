@@ -1,0 +1,15 @@
+services:
+  geocoder-apis:
+    container_name: geocoder-apis
+    build:
+      context: .
+      args:
+        port: ${PORT_GEOCODER_APIS:-12008}
+    environment:
+      - PORT=${PORT_GEOCODER_APIS:-12008}
+    image: geocoder-apis
+    volumes:
+      - .:/src
+      - ../utilities:/src/app/service_utilities
+    ports:
+      - ${PORT_GEOCODER_APIS:-12008}:${PORT_GEOCODER_APIS:-12008}

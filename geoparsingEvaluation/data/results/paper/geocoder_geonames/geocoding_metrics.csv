@@ -1,0 +1,2 @@
+total_time,avg_time_per_item,num_items,host,port,endpoint,fuzzy_ratio,seed,valid_geoms,mean_distance_km,median_distance_km,ACC_161km,ACC_81km,ACC_41km,ACC_21km,ACC_11km,ACC_1km,AUC,ACC_BBOX,total_polygons,contained_polygons,model_name
+11062.71694612503,10.224322501039769,1082,localhost,12008,geocode_geonames,85,,2022,4090.8148987953423,11.210288630997542,0.5583580613254204,0.552917903066271,0.5420375865479723,0.5212660731948566,0.5,0.2888229475766568,0.5907821481055595,0.586472602739726,1168,685,geocoder_geonames

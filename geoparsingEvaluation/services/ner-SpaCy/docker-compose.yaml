@@ -1,0 +1,15 @@
+services:
+  ner-spacy:
+    container_name: ner-spacy
+    build:
+      context: .
+      args:
+        port: ${PORT_SPACY_NER:-12003}
+    environment:
+      - PORT=${PORT_SPACY_NER:-12003}
+    image: ner-spacy
+    volumes:
+      - .:/src
+      - ../utilities:/src/app/service_utilities
+    ports:
+      - ${PORT_SPACY_NER:-12003}:${PORT_SPACY_NER:-12003}

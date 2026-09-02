@@ -1,0 +1,143 @@
+experiment_name: "exp1_evaluate_models"
+description: "Evaluate model performance using baseline model."
+
+tgt_dataset:
+  name: "Synthetic Australia Geoparsing Dataset"
+  abbreviation: "SAGD_tgt"
+  path: "data/AUS_wiki.json"
+
+general_parameters:
+  text_key: "text"
+  fuzzy_ratio: 85
+
+models:
+  ner_llm_llama31_8b:
+    host: "localhost"
+    port: 12001
+    endpoint: "ollama_location_extraction"
+    endpoint_params:
+      model: "llama3.1:8b"
+      options:
+        temperature: 0.0
+      host: "host.docker.internal"
+      port: 11434
+    type: "NER"
+
+  ner_llm_llama32_3b:
+    host: "localhost"
+    port: 12001
+    endpoint: "ollama_location_extraction"
+    endpoint_params:
+      model: "llama3.2:latest"
+      options:
+        temperature: 0.0
+      host: "host.docker.internal"
+      port: 11434
+    type: "NER"
+
+  ner_llm_qwen3_14b:
+    host: "localhost"
+    port: 12001
+    endpoint: "ollama_location_extraction"
+    endpoint_params:
+      model: "qwen3:14b"
+      options:
+        temperature: 0.0
+      host: "host.docker.internal"
+      port: 11434
+    type: "NER"
+
+  ner_llm_deepseekr1_14b:
+    host: "localhost"
+    port: 12001
+    endpoint: "ollama_location_extraction"
+    endpoint_params:
+      model: "deepseek-r1:14b"
+      options:
+        temperature: 0.0
+      host: "host.docker.internal"
+      port: 11434
+    type: "NER"
+
+  ner_spacy_en_core_web_sm:
+    host: "localhost"
+    port: 12003
+    endpoint: "ner_locs"
+    endpoint_params:
+      model: "en_core_web_sm"
+    type: "NER"
+
+  ner_spacy_en_core_web_md:
+    host: "localhost"
+    port: 12003
+    endpoint: "ner_locs"
+    endpoint_params:
+      model: "en_core_web_md"
+    type: "NER"
+
+  ner_spacy_en_core_web_lg:
+    host: "localhost"
+    port: 12003
+    endpoint: "ner_locs"
+    endpoint_params:
+      model: "en_core_web_lg"
+    type: "NER"
+
+  ner_spacy_en_core_web_trf: # Aborts connection
+    host: "localhost"
+    port: 12003
+    endpoint: "ner_locs"
+    endpoint_params:
+      model: "en_core_web_trf"
+    type: "NER"
+
+  ner_stanford_3class:
+    host: "localhost"
+    port: 12002
+    endpoint: "ner_3_EN_locs"
+    endpoint_params:
+    type: "NER"
+
+  ner_stanford_4class:
+    host: "localhost"
+    port: 12002
+    endpoint: "ner_4_EN_locs"
+    endpoint_params:
+    type: "NER"
+
+  ner_stanford_7class:
+    host: "localhost"
+    port: 12002
+    endpoint: "ner_7_EN_locs"
+    endpoint_params:
+    type: "NER"
+
+  ner_roberta:
+    host: "localhost"
+    port: 12004
+    endpoint: "ner_locs"
+    endpoint_params:
+    type: "NER"
+
+  geocoder_pelias:
+    host: "localhost"
+    port: 12008
+    endpoint: "geocode_pelias"
+    endpoint_params:
+    type: "GEOCODER"
+
+  geocoder_nominatim:
+    host: "localhost"
+    port: 12008
+    endpoint: "geocode_nominatim"
+    endpoint_params:
+      user_agent: "APPLICATION <example.mail@gmail.com"
+    type: "GEOCODER"
+
+  geocoder_geonames:
+    host: "localhost"
+    port: 12008
+    endpoint: "geocode_geonames"
+    endpoint_params:
+      geonames_username: "YOUR_USERNAME"
+    type: "GEOCODER"

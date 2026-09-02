@@ -1,0 +1,2 @@
+total_time,avg_time_per_item,num_items,host,port,endpoint,fuzzy_ratio,seed,num_of_prd_locs,num_of_tgt_locs,num_of_distances,mean_distance_km,median_distance_km,ACC_161km,ACC_81km,ACC_41km,ACC_21km,ACC_11km,ACC_1km,AUC,ACC_BBOX,total_polygons,contained_polygons,model_name
+40.24209499359131,4.024209499359131,10,localhost,12008,geocode_nominatim,85,,20,20,20,2377.325985975029,0.052682188976599965,0.85,0.8,0.8,0.75,0.75,0.7,0.8111032566299425,0.7272727272727273,11,8.0,geocoder_nominatim

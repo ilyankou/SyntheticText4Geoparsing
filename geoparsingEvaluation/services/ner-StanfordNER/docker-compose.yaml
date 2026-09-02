@@ -1,0 +1,15 @@
+services:
+  ner-stanford:
+    container_name: ner-stanford
+    build:
+      context: .
+      args:
+        port: ${PORT_STANFORD_NER:-12002}
+    environment:
+      - PORT=${PORT_STANFORD_NER:-12002}
+    image: ner-stanford
+    volumes:
+      - .:/src
+      - ../utilities:/src/app/service_utilities
+    ports:
+      - ${PORT_STANFORD_NER:-12002}:${PORT_STANFORD_NER:-12002}
